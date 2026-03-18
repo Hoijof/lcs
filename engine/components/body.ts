@@ -1,4 +1,5 @@
 import { BodyPartFlag, BodyPartLocation, OrganFlag } from "@/engine/types/enums";
+import bodiesData from "@/data/bodies.json";
 
 // === Types ===
 
@@ -255,6 +256,143 @@ export function createHumanBody(): Body {
 				organs: [],
 			},
 		],
+	};
+}
+
+// === Data-Driven Body Factory ===
+
+/** Parse a count field that may be a number, string integer, or string range "min-max". Returns the minimum value. */
+function parseCount(count: number | string | undefined): number {
+	if (count === undefined || count === null) return 1;
+	if (typeof count === "number") return count;
+	const str = String(count);
+	const rangeParts = str.split("-");
+	if (rangeParts.length === 2) {
+		return parseInt(rangeParts[0], 10);
+	}
+	return parseInt(str, 10) || 1;
+}
+
+/** Data-driven body creation from bodies.json species definition */
+export function createBody(speciesId: string): Body {
+	const species = (bodiesData.species as Record<string, unknown>)[speciesId] as {
+		name: string;
+		oldAge: number;
+		parts: Array<{
+			id: string;
+			location: string;
+			count?: number | string;
+			prefix?: string;
+		}>;
+	} | undefined;
+
+	if (!species) {
+		throw new Error(`Unknown species: ${speciesId}`);
+	}
+
+	const parts: BodyPart[] = [];
+
+	for (const partRef of species.parts) {
+		const partDef = (bodiesData.bodyParts as Record<string, unknown>)[partRef.id] as {
+			name: string;
+			size: number;
+			severAmount: number;
+			flags: string[];
+			organs: Array<{
+				id: string;
+				count?: number | string;
+				prefix?: string;
+				names?: string;
+			}>;
+		} | undefined;
+
+		if (!partDef) continue;
+
+		const count = parseCount(partRef.count);
+		const prefixes = partRef.prefix ? partRef.prefix.split(",") : [];
+
+		for (let i = 0; i < count; i++) {
+			const prefix = prefixes[i] ?? "";
+
+			// Build organs for this body part
+			const organs: Organ[] = [];
+			for (const organRef of partDef.organs) {
+				const organDef = (bodiesData.organs as Record<string, unknown>)[organRef.id] as {
+					name: string;
+					bleed: number;
+					maxHealth: number;
+					fightPenalty: number;
+					clinicTime: number;
+					healDifficulty: number;
+					flags: string[];
+				} | undefined;
+
+				if (!organDef) continue;
+
+				const organCount = parseCount(organRef.count);
+				// 'names' gives per-organ distinct names; 'prefix' is for display only, not used in name
+				const organNames = organRef.names ? organRef.names.split(",") : [];
+
+				for (let j = 0; j < organCount; j++) {
+					const displayName = organNames[j] ?? organDef.name;
+
+					organs.push(
+						organ(displayName, {
+							bleed: organDef.bleed,
+							maxHealth: organDef.maxHealth,
+							fightPenalty: organDef.fightPenalty,
+							clinicTime: organDef.clinicTime,
+							healDifficulty: organDef.healDifficulty,
+							flags: organDef.flags
+								.map((f) => OrganFlag[f as keyof typeof OrganFlag])
+								.filter((f) => f !== undefined) as OrganFlag[],
+						}),
+					);
+				}
+			}
+
+			// Map body part location string to enum
+			const locationMap: Record<string, BodyPartLocation> = {
+				HIGH: BodyPartLocation.HIGH,
+				MID: BodyPartLocation.MID,
+				LOW: BodyPartLocation.LOW,
+			};
+
+			// Map body part flags to enum
+			const flagMap: Record<string, BodyPartFlag> = {
+				GRASP: BodyPartFlag.GRASP,
+				WALK: BodyPartFlag.WALK,
+				LIMB: BodyPartFlag.LIMB,
+				CORE: BodyPartFlag.CORE,
+				HEAD: BodyPartFlag.HEAD,
+			};
+
+			// Build part name: "LEFT_ARM", "RIGHT_ARM", or just "HEAD", "TORSO", "CHASSIS"
+			const partName = prefix
+				? `${prefix.toUpperCase().replace(/ /g, "_")}_${partDef.name.toUpperCase().replace(/ /g, "_")}`
+				: partDef.name.toUpperCase().replace(/ /g, "_");
+
+			parts.push({
+				name: partName,
+				location: locationMap[partRef.location] ?? BodyPartLocation.MID,
+				size: partDef.size,
+				severAmount: partDef.severAmount,
+				organs,
+				flags: new Set(
+					partDef.flags
+						.map((f) => flagMap[f])
+						.filter((f) => f !== undefined) as BodyPartFlag[],
+				),
+				severed: false,
+			});
+		}
+	}
+
+	return {
+		blood: 100,
+		alive: true,
+		badlyHurt: false,
+		parts,
 	};
 }
 
