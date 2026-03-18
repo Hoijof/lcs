@@ -1,0 +1,247 @@
+{
+  "vars": {
+    "MAXATTRIBUTE": 99,
+    "JUICEMIN": -50,
+    "JUICEMAX": 1000,
+    "STARTYEAR": 2017,
+    "FUTUREYEAR": 2100
+  },
+  "attributes": {
+    "HEART": {
+      "name": "Heart"
+    },
+    "WISDOM": {
+      "name": "Wisdom"
+    },
+    "HEALTH": {
+      "name": "Health"
+    },
+    "STRENGTH": {
+      "name": "Strength"
+    },
+    "AGILITY": {
+      "name": "Agility"
+    },
+    "INTELLIGENCE": {
+      "name": "Intelligence"
+    },
+    "CHARISMA": {
+      "name": "Charisma"
+    }
+  },
+  "skills": {
+    "ART": {
+      "name": "Art",
+      "category": "activism",
+      "associatedAttribute": "HEART",
+      "flags": [
+        "TRAINED_ONLY"
+      ]
+    },
+    "AXE": {
+      "name": "Axe",
+      "category": "combat",
+      "associatedAttribute": "STRENGTH",
+      "flags": []
+    },
+    "BUSINESS": {
+      "name": "Business",
+      "category": "activism",
+      "associatedAttribute": "INTELLIGENCE",
+      "flags": [
+        "TRAINED_ONLY",
+        "LEARN_FROM_RECRUITMENT"
+      ]
+    },
+    "CLUB": {
+      "name": "Club",
+      "category": "combat",
+      "associatedAttribute": "STRENGTH",
+      "flags": []
+    },
+    "COMPUTERS": {
+      "name": "Computers",
+      "category": "infiltration",
+      "associatedAttribute": "INTELLIGENCE",
+      "flags": [
+        "TRAINED_ONLY"
+      ]
+    },
+    "DISGUISE": {
+      "name": "Disguise",
+      "category": "infiltration",
+      "associatedAttribute": "CHARISMA",
+      "flags": []
+    },
+    "DODGE": {
+      "name": "Dodge",
+      "category": "combat",
+      "associatedAttribute": "AGILITY",
+      "flags": []
+    },
+    "DRIVING": {
+      "name": "Driving",
+      "category": "infiltration",
+      "associatedAttribute": "AGILITY",
+      "flags": []
+    },
+    "FIRST_AID": {
+      "name": "First Aid",
+      "category": "combat",
+      "associatedAttribute": "INTELLIGENCE",
+      "flags": [
+        "TRAINED_ONLY"
+      ]
+    },
+    "HEAVY_WEAPONS": {
+      "name": "Heavy Weapons",
+      "category": "combat",
+      "associatedAttribute": "STRENGTH",
+      "flags": []
+    },
+    "KNIFE": {
+      "name": "Knife",
+      "category": "combat",
+      "associatedAttribute": "AGILITY",
+      "flags": []
+    },
+    "LAW": {
+      "name": "Law",
+      "category": "activism",
+      "associatedAttribute": "INTELLIGENCE",
+      "flags": [
+        "TRAINED_ONLY",
+        "LEARN_FROM_RECRUITMENT"
+      ]
+    },
+    "MARTIAL_ARTS": {
+      "name": "Martial Arts",
+      "category": "combat",
+      "associatedAttribute": "AGILITY",
+      "flags": []
+    },
+    "MUSIC": {
+      "name": "Music",
+      "category": "activism",
+      "associatedAttribute": "HEART",
+      "flags": [
+        "TRAINED_ONLY"
+      ]
+    },
+    "PERSUASION": {
+      "name": "Persuasion",
+      "category": "activism",
+      "associatedAttribute": "CHARISMA",
+      "flags": []
+    },
+    "PISTOL": {
+      "name": "Pistol",
+      "category": "combat",
+      "associatedAttribute": "AGILITY",
+      "flags": []
+    },
+    "PSYCHOLOGY": {
+      "name": "Psychology",
+      "category": "infiltration",
+      "associatedAttribute": "INTELLIGENCE",
+      "flags": [
+        "TRAINED_ONLY"
+      ]
+    },
+    "RELIGION": {
+      "name": "Religion",
+      "category": "activism",
+      "associatedAttribute": "INTELLIGENCE",
+      "flags": [
+        "TRAINED_ONLY",
+        "LEARN_FROM_RECRUITMENT"
+      ]
+    },
+    "RIFLE": {
+      "name": "Rifle",
+      "category": "combat",
+      "associatedAttribute": "AGILITY",
+      "flags": []
+    },
+    "SCIENCE": {
+      "name": "Science",
+      "category": "activism",
+      "associatedAttribute": "INTELLIGENCE",
+      "flags": [
+        "TRAINED_ONLY",
+        "LEARN_FROM_RECRUITMENT"
+      ]
+    },
+    "SECURITY": {
+      "name": "Security",
+      "category": "infiltration",
+      "associatedAttribute": "INTELLIGENCE",
+      "flags": [
+        "TRAINED_ONLY",
+        "SPECIALTY"
+      ]
+    },
+    "SEDUCTION": {
+      "name": "Seduction",
+      "category": "infiltration",
+      "associatedAttribute": "CHARISMA",
+      "flags": []
+    },
+    "SHOTGUN": {
+      "name": "Shotgun",
+      "category": "combat",
+      "associatedAttribute": "AGILITY",
+      "flags": []
+    },
+    "SMG": {
+      "name": "SMG",
+      "category": "combat",
+      "associatedAttribute": "AGILITY",
+      "flags": []
+    },
+    "STEALTH": {
+      "name": "Stealth",
+      "category": "infiltration",
+      "associatedAttribute": "AGILITY",
+      "flags": []
+    },
+    "STREET_SENSE": {
+      "name": "Street Sense",
+      "category": "activism",
+      "associatedAttribute": "INTELLIGENCE",
+      "flags": []
+    },
+    "SWORD": {
+      "name": "Sword",
+      "category": "combat",
+      "associatedAttribute": "AGILITY",
+      "flags": []
+    },
+    "TAILORING": {
+      "name": "Tailoring",
+      "category": "infiltration",
+      "associatedAttribute": "INTELLIGENCE",
+      "flags": []
+    },
+    "TEACHING": {
+      "name": "Teaching",
+      "category": "activism",
+      "associatedAttribute": "INTELLIGENCE",
+      "flags": [
+        "TRAINED_ONLY"
+      ]
+    },
+    "THROWING": {
+      "name": "Throwing",
+      "category": "combat",
+      "associatedAttribute": "AGILITY",
+      "flags": []
+    },
+    "WRITING": {
+      "name": "Writing",
+      "category": "activism",
+      "associatedAttribute": "INTELLIGENCE",
+      "flags": []
+    }
+  }
+}

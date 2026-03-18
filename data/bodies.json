@@ -1,0 +1,787 @@
+{
+  "organs": {
+    "TOOTH": {
+      "name": "Tooth",
+      "bleed": 0,
+      "maxHealth": 100,
+      "fightPenalty": 0,
+      "clinicTime": 0,
+      "healDifficulty": 14,
+      "damageRequired": "NONE",
+      "flags": [
+        "SMALL"
+      ],
+      "pluralName": "Teeth",
+      "damagedAdjective": "Missing",
+      "damageVerbs": {
+        "DEFAULT": "knocked out",
+        "SHOOT": "shot out",
+        "BURN": "burned away",
+        "TEAR": "gouged out",
+        "CUT": "cut out"
+      },
+      "attributes": {
+        "CHARISMA": 1
+      }
+    },
+    "EYE": {
+      "name": "Eye",
+      "bleed": 0,
+      "maxHealth": 50,
+      "fightPenalty": 2,
+      "clinicTime": 0,
+      "healDifficulty": 14,
+      "damageRequired": "HEAVY",
+      "flags": [
+        "VISION"
+      ],
+      "pluralName": "Eyes",
+      "damagedAdjective": "Missing",
+      "damageVerbs": {
+        "DEFAULT": "removed",
+        "SHOOT": "blasted out",
+        "BURN": "burned away",
+        "TEAR": "torn out",
+        "CUT": "poked out"
+      },
+      "attributes": {
+        "CHARISMA": 2
+      }
+    },
+    "NOSE": {
+      "name": "Nose",
+      "bleed": 0,
+      "maxHealth": 50,
+      "fightPenalty": 0,
+      "clinicTime": 0,
+      "healDifficulty": 14,
+      "damageRequired": "HEAVY",
+      "flags": [
+        "SMELL"
+      ],
+      "pluralName": "Noses",
+      "damagedAdjective": "No",
+      "damageVerbs": {
+        "DEFAULT": "removed",
+        "SHOOT": "blasted off",
+        "BURN": "burned away",
+        "TEAR": "torn off",
+        "CUT": "cut off"
+      },
+      "attributes": {
+        "CHARISMA": 3
+      }
+    },
+    "TONGUE": {
+      "name": "Tongue",
+      "bleed": 0,
+      "maxHealth": 50,
+      "fightPenalty": 0,
+      "clinicTime": 0,
+      "healDifficulty": 14,
+      "damageRequired": "HEAVY",
+      "flags": [
+        "TASTE"
+      ],
+      "pluralName": "Tongues",
+      "damagedAdjective": "No",
+      "damageVerbs": {
+        "DEFAULT": "removed",
+        "SHOOT": "blasted off",
+        "BURN": "burned away",
+        "TEAR": "torn out",
+        "CUT": "cut off"
+      },
+      "attributes": {
+        "CHARISMA": 3
+      }
+    },
+    "LUNG": {
+      "name": "Lung",
+      "bleed": 1,
+      "maxHealth": 20,
+      "fightPenalty": 8,
+      "clinicTime": 1,
+      "healDifficulty": 14,
+      "damageRequired": "POKE",
+      "flags": [
+        "BREATH",
+        "VITAL"
+      ],
+      "pluralName": "Lungs",
+      "damagedAdjective": "Collapsed",
+      "damageVerbs": {
+        "DEFAULT": "punctured",
+        "SHOOT": "blasted",
+        "TEAR": "torn"
+      }
+    },
+    "HEART": {
+      "name": "Heart",
+      "bleed": 9,
+      "maxHealth": 15,
+      "fightPenalty": 10,
+      "clinicTime": 2,
+      "healDifficulty": 16,
+      "damageRequired": "POKE",
+      "flags": [
+        "VITAL"
+      ],
+      "pluralName": "Hearts",
+      "damagedAdjective": "Punctured",
+      "damageVerbs": {
+        "DEFAULT": "punctured",
+        "SHOOT": "blasted",
+        "TEAR": "torn"
+      },
+      "attributes": {
+        "HEART": 3
+      }
+    },
+    "LIVER": {
+      "name": "Liver",
+      "bleed": 1,
+      "maxHealth": 50,
+      "fightPenalty": 5,
+      "clinicTime": 1,
+      "healDifficulty": 14,
+      "damageRequired": "POKE",
+      "flags": [],
+      "pluralName": "Livers",
+      "damagedAdjective": "Damaged",
+      "damageVerbs": {
+        "DEFAULT": "punctured",
+        "SHOOT": "blasted",
+        "TEAR": "torn"
+      }
+    },
+    "STOMACH": {
+      "name": "Stomach",
+      "bleed": 1,
+      "maxHealth": 50,
+      "fightPenalty": 5,
+      "clinicTime": 1,
+      "healDifficulty": 14,
+      "damageRequired": "POKE",
+      "flags": [],
+      "pluralName": "Stomachs",
+      "damagedAdjective": "Injured",
+      "damageVerbs": {
+        "DEFAULT": "punctured",
+        "SHOOT": "blasted",
+        "TEAR": "torn"
+      }
+    },
+    "KIDNEY": {
+      "name": "Kidney",
+      "bleed": 1,
+      "maxHealth": 50,
+      "fightPenalty": 5,
+      "clinicTime": 1,
+      "healDifficulty": 14,
+      "damageRequired": "POKE",
+      "flags": [],
+      "pluralName": "Kidneys",
+      "damagedAdjective": "Damaged",
+      "damageVerbs": {
+        "DEFAULT": "punctured",
+        "SHOOT": "blasted",
+        "TEAR": "torn"
+      }
+    },
+    "SPLEEN": {
+      "name": "Spleen",
+      "bleed": 1,
+      "maxHealth": 50,
+      "fightPenalty": 4,
+      "clinicTime": 1,
+      "healDifficulty": 14,
+      "damageRequired": "POKE",
+      "flags": [],
+      "pluralName": "Spleens",
+      "damagedAdjective": "Ruptured",
+      "damageVerbs": {
+        "DEFAULT": "punctured",
+        "SHOOT": "blasted",
+        "TEAR": "torn"
+      }
+    },
+    "RIB": {
+      "name": "Rib",
+      "bleed": 0,
+      "maxHealth": 100,
+      "fightPenalty": 5,
+      "clinicTime": 1,
+      "healDifficulty": 14,
+      "damageRequired": "BREAK",
+      "flags": [
+        "SMALL",
+        "NO_DESTROY"
+      ],
+      "pluralName": "Ribs",
+      "damagedAdjective": "Broken",
+      "damageVerbs": {
+        "DEFAULT": "broken",
+        "SHOOT": "shot apart"
+      }
+    },
+    "NECK": {
+      "name": "Neck",
+      "bleed": 0,
+      "maxHealth": 20,
+      "fightPenalty": 300,
+      "clinicTime": 1,
+      "healDifficulty": 14,
+      "damageRequired": "BREAK",
+      "flags": [
+        "PARALYZE_QUAD"
+      ],
+      "pluralName": "Necks",
+      "damagedAdjective": "Broken",
+      "damageVerbs": {
+        "DEFAULT": "broken",
+        "SHOOT": "bones are shattered"
+      }
+    },
+    "SPINE_UPPER": {
+      "name": "Upper Spine",
+      "bleed": 0,
+      "maxHealth": 20,
+      "fightPenalty": 200,
+      "clinicTime": 1,
+      "healDifficulty": 14,
+      "damageRequired": "BREAK",
+      "flags": [
+        "PARALYZE_QUAD"
+      ],
+      "pluralName": "Upper Spines",
+      "damagedAdjective": "Broken",
+      "damageVerbs": {
+        "DEFAULT": "broken",
+        "SHOOT": "shattered"
+      }
+    },
+    "SPINE_LOWER": {
+      "name": "Lower Spine",
+      "bleed": 0,
+      "maxHealth": 20,
+      "fightPenalty": 100,
+      "clinicTime": 1,
+      "healDifficulty": 14,
+      "damageRequired": "BREAK",
+      "flags": [
+        "PARALYZE_PARA"
+      ],
+      "pluralName": "Lower Spines",
+      "damagedAdjective": "Broken",
+      "damageVerbs": {
+        "DEFAULT": "broken",
+        "SHOOT": "shattered"
+      }
+    },
+    "BRAIN": {
+      "name": "Brain",
+      "bleed": 5,
+      "maxHealth": 15,
+      "fightPenalty": 10,
+      "clinicTime": 2,
+      "healDifficulty": 14,
+      "damageRequired": "POKE",
+      "flags": [
+        "VITAL"
+      ],
+      "pluralName": "Brains",
+      "damagedAdjective": "Damaged",
+      "attributes": {
+        "INTELLIGENCE": 3,
+        "WISDOM": 3
+      }
+    },
+    "BONE": {
+      "name": "Bone",
+      "bleed": 0,
+      "maxHealth": 100,
+      "fightPenalty": 3,
+      "clinicTime": 1,
+      "healDifficulty": 14,
+      "damageRequired": "BREAK",
+      "flags": [],
+      "pluralName": "Bones",
+      "damagedAdjective": "Broken",
+      "damageVerbs": {
+        "DEFAULT": "broken",
+        "SHOOT": "shattered",
+        "TEAR": "cracked"
+      }
+    },
+    "TANK_OPTICS": {
+      "name": "Optic",
+      "bleed": 0,
+      "maxHealth": 100,
+      "fightPenalty": 2,
+      "clinicTime": 0,
+      "healDifficulty": 14,
+      "damageRequired": "HEAVY",
+      "flags": [
+        "VISION"
+      ],
+      "pluralName": "Optics",
+      "damagedAdjective": "Destroyed",
+      "damageVerbs": {
+        "DEFAULT": "destroyed",
+        "SHOOT": "shot",
+        "BURN": "cooked",
+        "TEAR": "torn out"
+      }
+    }
+  },
+  "bodyParts": {
+    "HUMAN_HEAD": {
+      "name": "Head",
+      "size": 1,
+      "severAmount": 100,
+      "flags": [
+        "HEAD"
+      ],
+      "organs": [
+        {
+          "id": "TOOTH",
+          "count": 32
+        },
+        {
+          "id": "EYE",
+          "count": 2,
+          "prefix": "Left,Right"
+        },
+        {
+          "id": "NOSE",
+          "count": 1
+        },
+        {
+          "id": "TONGUE",
+          "count": 1
+        },
+        {
+          "id": "NECK",
+          "count": 1
+        },
+        {
+          "id": "BRAIN",
+          "count": 1
+        }
+      ]
+    },
+    "HUMAN_TORSO": {
+      "name": "Torso",
+      "size": 4,
+      "severAmount": 1000,
+      "flags": [
+        "CORE"
+      ],
+      "sneakName": "Back",
+      "organs": [
+        {
+          "id": "LUNG",
+          "count": 2,
+          "prefix": "Left,Right"
+        },
+        {
+          "id": "HEART",
+          "count": 1
+        },
+        {
+          "id": "LIVER",
+          "count": 1
+        },
+        {
+          "id": "STOMACH",
+          "count": 1
+        },
+        {
+          "id": "KIDNEY",
+          "count": 2,
+          "prefix": "Left,Right"
+        },
+        {
+          "id": "SPLEEN",
+          "count": 1
+        },
+        {
+          "id": "RIB",
+          "count": 10
+        },
+        {
+          "id": "SPINE_UPPER",
+          "count": 1
+        },
+        {
+          "id": "SPINE_LOWER",
+          "count": 1
+        }
+      ]
+    },
+    "HUMAN_ARM": {
+      "name": "Arm",
+      "size": 2,
+      "severAmount": 200,
+      "flags": [
+        "GRASP",
+        "LIMB"
+      ],
+      "organs": [
+        {
+          "id": "BONE",
+          "count": 3,
+          "names": "Radius,Ulna,Humerus"
+        }
+      ]
+    },
+    "HUMAN_LEG": {
+      "name": "Leg",
+      "size": 2,
+      "severAmount": 400,
+      "flags": [
+        "WALK",
+        "LIMB"
+      ],
+      "organs": [
+        {
+          "id": "BONE",
+          "count": 3,
+          "names": "Tibia,Fibula,Femur"
+        }
+      ]
+    },
+    "DOG_LEG": {
+      "name": "Leg",
+      "size": 1,
+      "severAmount": 400,
+      "flags": [
+        "WALK",
+        "LIMB"
+      ],
+      "armorName": "HUMAN_LEG",
+      "organs": [
+        {
+          "id": "BONE",
+          "count": 3,
+          "names": "Tibia,Fibula,Femur"
+        }
+      ]
+    },
+    "DOG_TORSO": {
+      "name": "Torso",
+      "size": 4,
+      "severAmount": 1000,
+      "flags": [
+        "CORE"
+      ],
+      "armorName": "HUMAN_TORSO",
+      "organs": [
+        {
+          "id": "LUNG",
+          "count": 2,
+          "prefix": "Left,Right"
+        },
+        {
+          "id": "HEART",
+          "count": 1
+        },
+        {
+          "id": "LIVER",
+          "count": 1
+        },
+        {
+          "id": "STOMACH",
+          "count": 1
+        },
+        {
+          "id": "KIDNEY",
+          "count": 2,
+          "prefix": "Left,Right"
+        },
+        {
+          "id": "SPLEEN",
+          "count": 1
+        },
+        {
+          "id": "RIB",
+          "count": 10
+        },
+        {
+          "id": "SPINE_UPPER",
+          "count": 1
+        },
+        {
+          "id": "SPINE_LOWER",
+          "count": 1
+        }
+      ]
+    },
+    "DOG_HEAD": {
+      "name": "Head",
+      "size": 1,
+      "severAmount": 100,
+      "flags": [
+        "HEAD",
+        "GRASP"
+      ],
+      "armorName": "HUMAN_HEAD",
+      "organs": [
+        {
+          "id": "TOOTH",
+          "count": 42
+        },
+        {
+          "id": "EYE",
+          "count": 2,
+          "prefix": "Left,Right"
+        },
+        {
+          "id": "NOSE",
+          "count": 1
+        },
+        {
+          "id": "TONGUE",
+          "count": 1
+        },
+        {
+          "id": "NECK",
+          "count": 1
+        },
+        {
+          "id": "BRAIN",
+          "count": 1
+        }
+      ]
+    },
+    "TANK_TURRET": {
+      "name": "Turret",
+      "size": 2,
+      "severAmount": 100,
+      "flags": [
+        "HEAD",
+        "GRASP"
+      ],
+      "organs": [
+        {
+          "id": "TANK_OPTICS",
+          "count": 1
+        }
+      ]
+    },
+    "TANK_CHASSIS": {
+      "name": "Chassis",
+      "size": 6,
+      "severAmount": 1000,
+      "flags": [
+        "CORE"
+      ],
+      "organs": []
+    },
+    "TANK_TREAD": {
+      "name": "Tread",
+      "size": 3,
+      "severAmount": 400,
+      "flags": [
+        "LIMB",
+        "WALK"
+      ],
+      "organs": []
+    },
+    "MONSTER_TENTACLE": {
+      "name": "Tentacle",
+      "size": 2,
+      "severAmount": 200,
+      "flags": [
+        "GRASP",
+        "WALK",
+        "LIMB"
+      ],
+      "organs": []
+    }
+  },
+  "species": {
+    "HUMAN": {
+      "name": "Human",
+      "oldAge": 60,
+      "naturalWeapons": [
+        "WEAPON_NONE"
+      ],
+      "naturalArmors": [
+        "ARMOR_NONE"
+      ],
+      "parts": [
+        {
+          "id": "HUMAN_HEAD",
+          "location": "HIGH",
+          "count": "1"
+        },
+        {
+          "id": "HUMAN_TORSO",
+          "location": "MID",
+          "count": "1"
+        },
+        {
+          "id": "HUMAN_ARM",
+          "location": "MID",
+          "count": "2",
+          "prefix": "Left,Right"
+        },
+        {
+          "id": "HUMAN_LEG",
+          "location": "LOW",
+          "count": "2",
+          "prefix": "Left,Right"
+        }
+      ]
+    },
+    "HUMAN_MUTANT": {
+      "name": "Human",
+      "oldAge": 60,
+      "naturalWeapons": [
+        "WEAPON_NONE"
+      ],
+      "naturalArmors": [
+        "ARMOR_NONE"
+      ],
+      "parts": [
+        {
+          "id": "HUMAN_HEAD",
+          "location": "HIGH",
+          "count": "1"
+        },
+        {
+          "id": "HUMAN_TORSO",
+          "location": "MID",
+          "count": "1"
+        },
+        {
+          "id": "HUMAN_ARM",
+          "location": "MID",
+          "count": "2-4",
+          "prefix": "Left,Right"
+        },
+        {
+          "id": "HUMAN_LEG",
+          "location": "LOW",
+          "count": "2-3",
+          "prefix": "Left,Right"
+        }
+      ]
+    },
+    "DOG": {
+      "name": "Dog",
+      "oldAge": 9,
+      "naturalWeapons": [
+        "WEAPON_DOG"
+      ],
+      "naturalArmors": [
+        "ARMOR_DOG"
+      ],
+      "images": [
+        "DOG.png"
+      ],
+      "parts": [
+        {
+          "id": "DOG_HEAD",
+          "location": "HIGH",
+          "count": "1"
+        },
+        {
+          "id": "DOG_TORSO",
+          "location": "MID",
+          "count": "1"
+        },
+        {
+          "id": "DOG_LEG",
+          "location": "LOW",
+          "count": "4",
+          "prefix": "Left Front,Right Front,Left Hind,Right Hind"
+        }
+      ]
+    },
+    "TANK": {
+      "name": "Tank",
+      "oldAge": 60,
+      "naturalWeapons": [
+        "WEAPON_TANK"
+      ],
+      "naturalArmors": [
+        "ARMOR_TANK"
+      ],
+      "images": [
+        "TANK.png"
+      ],
+      "parts": [
+        {
+          "id": "TANK_TURRET",
+          "location": "MID",
+          "count": 1
+        },
+        {
+          "id": "TANK_CHASSIS",
+          "location": "MID",
+          "count": 1
+        },
+        {
+          "id": "TANK_TREAD",
+          "location": "MID",
+          "count": "2",
+          "prefix": "Left,Right"
+        }
+      ]
+    },
+    "MONSTER": {
+      "name": "Monster",
+      "oldAge": 9,
+      "naturalWeapons": [
+        "WEAPON_DOG",
+        "WEAPON_MONSTER_SUCK",
+        "WEAPON_MONSTER_FLAME"
+      ],
+      "naturalArmors": [
+        "ARMOR_MONSTER"
+      ],
+      "images": [
+        "MONSTER_1.png"
+      ],
+      "parts": [
+        {
+          "id": "DOG_LEG",
+          "location": "LOW",
+          "count": "0-6",
+          "prefix": "Left,Right"
+        },
+        {
+          "id": "DOG_HEAD",
+          "location": "MID",
+          "count": "0-3",
+          "prefix": "Left,Right,Middle"
+        },
+        {
+          "id": "HUMAN_ARM",
+          "location": "HIGH",
+          "count": "0-4",
+          "prefix": "Left,Right"
+        },
+        {
+          "id": "HUMAN_LEG",
+          "location": "HIGH",
+          "count": "0-4",
+          "prefix": "Left,Right"
+        },
+        {
+          "id": "MONSTER_TENTACLE",
+          "location": "LOW",
+          "count": "0-8"
+        },
+        {
+          "id": "DOG_TORSO",
+          "location": "MID",
+          "count": "1"
+        }
+      ]
+    }
+  }
+}

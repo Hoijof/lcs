@@ -1,0 +1,407 @@
+{
+  "GENERIC_FRONTDOOR": {
+    "elements": [
+      {
+        "type": "tile",
+        "name": "EXIT",
+        "xstart": -1,
+        "xend": 1,
+        "ystart": 0,
+        "yend": 1
+      },
+      {
+        "type": "tile",
+        "name": "FLOOR_PATH",
+        "x": 0,
+        "y": 1
+      },
+      {
+        "type": "tile",
+        "name": "WALL",
+        "xstart": -1,
+        "xend": 1,
+        "y": 2
+      },
+      {
+        "type": "tile",
+        "name": "DOOR",
+        "x": 0,
+        "y": 2
+      },
+      {
+        "type": "special",
+        "name": "START",
+        "x": 0,
+        "y": 1,
+        "z": 0
+      }
+    ]
+  },
+  "GENERIC_UNSECURE": {
+    "use": "GENERIC_FRONTDOOR",
+    "elements": [
+      {
+        "type": "script",
+        "name": "ROOM",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 3,
+        "yend": 15,
+        "arguments": {
+          "ROOMDIMENSION": 2
+        }
+      }
+    ]
+  },
+  "GENERIC_SECURE": {
+    "use": "GENERIC_UNSECURE",
+    "elements": [
+      {
+        "type": "special",
+        "name": "RESTRICTED",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15
+      }
+    ]
+  },
+  "GENERIC_UNSECURE_LARGEROOM": {
+    "use": "GENERIC_FRONTDOOR",
+    "elements": [
+      {
+        "type": "script",
+        "name": "ROOM",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 3,
+        "yend": 15,
+        "arguments": {
+          "ROOMDIMENSION": 4
+        }
+      }
+    ]
+  },
+  "GENERIC_SECURE_LARGEROOM": {
+    "use": "GENERIC_UNSECURE_LARGEROOM",
+    "elements": [
+      {
+        "type": "special",
+        "name": "RESTRICTED",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15
+      }
+    ]
+  },
+  "GENERIC_ONEROOM": {
+    "use": "GENERIC_FRONTDOOR",
+    "elements": [
+      {
+        "type": "tile",
+        "name": "WALL",
+        "overwrite": false,
+        "xstart": -5,
+        "xend": 5,
+        "ystart": 2,
+        "yend": 11
+      },
+      {
+        "type": "tile",
+        "name": "FLOOR_INDOOR",
+        "xstart": -4,
+        "xend": 4,
+        "ystart": 3,
+        "yend": 10
+      }
+    ]
+  },
+  "GENERIC_LOBBY": {
+    "use": "GENERIC_SECURE",
+    "elements": [
+      {
+        "type": "special",
+        "name": "!RESTRICTED",
+        "x": 0,
+        "y": 3
+      }
+    ]
+  },
+  "GOVERNMENT_POLICE_STATION": {
+    "use": "GENERIC_SECURE",
+    "elements": [
+      {
+        "type": "tile",
+        "name": "FLOOR_INDOOR",
+        "xstart": -2,
+        "xend": 2,
+        "ystart": 3,
+        "yend": 6
+      },
+      {
+        "type": "unique",
+        "name": "POLICESTATION_LOCKUP",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15
+      }
+    ]
+  },
+  "GOVERNMENT_COURTHOUSE": {
+    "use": "GENERIC_LOBBY",
+    "elements": [
+      {
+        "type": "unique",
+        "name": "COURTHOUSE_LOCKUP",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15
+      },
+      {
+        "type": "unique",
+        "name": "COURTHOUSE_JURYROOM",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15
+      }
+    ]
+  },
+  "GOVERNMENT_PRISON": {
+    "use": "GENERIC_LOBBY",
+    "elements": [
+      {
+        "type": "script",
+        "name": "ROOM",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 3,
+        "yend": 15,
+        "zstart": 1,
+        "zend": 2
+      },
+      {
+        "type": "special",
+        "name": "RESTRICTED",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 3,
+        "yend": 15,
+        "zstart": 1,
+        "zend": 2
+      },
+      {
+        "type": "unique",
+        "name": "PRISON_CONTROL_LOW",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15,
+        "z": 0
+      },
+      {
+        "type": "unique",
+        "name": "PRISON_CONTROL_MEDIUM",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15,
+        "z": 1
+      },
+      {
+        "type": "unique",
+        "name": "PRISON_CONTROL_HIGH",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15,
+        "z": 2
+      }
+    ]
+  },
+  "MEDIA_AM_RADIO": {
+    "use": "GENERIC_SECURE",
+    "elements": [
+      {
+        "type": "unique",
+        "name": "RADIO_BROADCASTSTUDIO",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15
+      }
+    ]
+  },
+  "MEDIA_CABLE_NEWS": {
+    "use": "GENERIC_SECURE",
+    "elements": [
+      {
+        "type": "unique",
+        "name": "NEWS_BROADCASTSTUDIO",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15
+      }
+    ]
+  },
+  "INDUSTRY_SWEATSHOP": {
+    "use": "GENERIC_SECURE_LARGEROOM",
+    "elements": [
+      {
+        "type": "nonunique",
+        "name": "SWEATSHOP_EQUIPMENT",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15,
+        "freq": 10
+      }
+    ]
+  },
+  "INDUSTRY_POLLUTER": {
+    "use": "GENERIC_SECURE_LARGEROOM",
+    "elements": [
+      {
+        "type": "nonunique",
+        "name": "POLLUTER_EQUIPMENT",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15,
+        "freq": 10
+      }
+    ]
+  },
+  "BUSINESS_CAFE": {
+    "use": "GENERIC_ONEROOM",
+    "elements": [
+      {
+        "type": "nonunique",
+        "name": "RESTAURANT_TABLE",
+        "xstart": -4,
+        "xend": 4,
+        "ystart": 3,
+        "yend": 10,
+        "freq": 10
+      }
+    ]
+  },
+  "BUSINESS_INTERNETCAFE": {
+    "use": "BUSINESS_CAFE",
+    "elements": [
+      {
+        "type": "nonunique",
+        "name": "CAFE_COMPUTER",
+        "xstart": -4,
+        "xend": 4,
+        "ystart": 3,
+        "yend": 10,
+        "freq": 10
+      }
+    ]
+  },
+  "BUSINESS_RESTRICTEDCAFE": {
+    "use": "BUSINESS_CAFE",
+    "elements": [
+      {
+        "type": "special",
+        "name": "RESTRICTED",
+        "xstart": -4,
+        "xend": 4,
+        "ystart": 2,
+        "yend": 10
+      },
+      {
+        "type": "unique",
+        "name": "CLUB_BOUNCER",
+        "y": 1,
+        "z": 0,
+        "x": 0
+      }
+    ]
+  },
+  "INDUSTRY_NUCLEAR": {
+    "use": "GENERIC_SECURE",
+    "elements": [
+      {
+        "type": "unique",
+        "name": "NUCLEAR_ONOFF",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15
+      }
+    ]
+  },
+  "GOVERNMENT_INTELLIGENCEHQ": {
+    "use": "GENERIC_SECURE",
+    "elements": [
+      {
+        "type": "unique",
+        "name": "INTEL_SUPERCOMPUTER",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15
+      }
+    ]
+  },
+  "GOVERNMENT_ARMYBASE": {
+    "use": "GENERIC_SECURE",
+    "elements": [
+      {
+        "type": "unique",
+        "name": "ARMORY",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15
+      }
+    ]
+  },
+  "CORPORATE_HEADQUARTERS": {
+    "use": "GENERIC_SECURE",
+    "elements": [
+      {
+        "type": "unique",
+        "name": "CORPORATE_FILES",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15
+      }
+    ]
+  },
+  "LABORATORY_GENETIC": {
+    "use": "GENERIC_SECURE",
+    "elements": [
+      {
+        "type": "nonunique",
+        "name": "LAB_GENETIC_CAGEDANIMALS",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15,
+        "freq": 10
+      }
+    ]
+  },
+  "LABORATORY_COSMETICS": {
+    "use": "GENERIC_SECURE",
+    "elements": [
+      {
+        "type": "nonunique",
+        "name": "LAB_COSMETICS_CAGEDANIMALS",
+        "xstart": -12,
+        "xend": 12,
+        "ystart": 2,
+        "yend": 15,
+        "freq": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,3178 @@
+{
+  "CCS": {
+    "name": "SYSTEM",
+    "shortName": "SYS"
+  },
+  "WEAPON_NONE": {
+    "name": "None",
+    "shortName": "None",
+    "icon": "weapon_none.png",
+    "weapon": {
+      "legality": 2,
+      "size": 0,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "UNARMED"
+      ],
+      "flags": [
+        "NOT_SUSPICIOUS"
+      ]
+    }
+  },
+  "WEAPON_VOICE": {
+    "name": "Compelling Voice",
+    "shortName": "Voice",
+    "icon": "weapon_voice.png",
+    "weapon": {
+      "legality": 2,
+      "size": 0,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "PERSUASION"
+      ],
+      "flags": [
+        "NOT_SUSPICIOUS"
+      ]
+    }
+  },
+  "WEAPON_DOG": {
+    "name": "Teeth",
+    "shortName": "Teeth",
+    "weapon": {
+      "legality": 2,
+      "size": 0,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "DOG_BITE"
+      ],
+      "flags": [
+        "NOT_SUSPICIOUS",
+        "THREATENING"
+      ]
+    }
+  },
+  "WEAPON_MONSTER_SUCK": {
+    "name": "Proboscis",
+    "shortName": "Proboscis",
+    "weapon": {
+      "legality": 2,
+      "size": 0,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "MONSTER_SUCK"
+      ],
+      "flags": [
+        "NOT_SUSPICIOUS",
+        "THREATENING"
+      ]
+    }
+  },
+  "WEAPON_MONSTER_FLAME": {
+    "name": "Flaming Breath",
+    "shortName": "Breath",
+    "weapon": {
+      "legality": 2,
+      "size": 0,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "MONSTER_FLAME"
+      ],
+      "flags": [
+        "NOT_SUSPICIOUS",
+        "THREATENING"
+      ]
+    }
+  },
+  "WEAPON_TANK": {
+    "name": "Main Cannon",
+    "shortName": "Cannon",
+    "weapon": {
+      "legality": 2,
+      "size": 15,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "TANK_CANNON"
+      ],
+      "flags": [
+        "NOT_SUSPICIOUS",
+        "THREATENING"
+      ]
+    }
+  },
+  "WEAPON_REVOLVER_38": {
+    "name": ".38 Revolver",
+    "shortName": ".38 Rev",
+    "icon": "weapon_revolver_38.png",
+    "weapon": {
+      "legality": 1,
+      "size": 5,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "SHOOT_38_REVOLVER",
+        "PISTOL_WHIP"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING"
+      ],
+      "defaultClip": "CLIP_38"
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_REVOLVER_44": {
+    "name": ".44 Magnum",
+    "shortName": ".44 Mag",
+    "icon": "weapon_revolver_44.png",
+    "weapon": {
+      "legality": -1,
+      "size": 5,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "SHOOT_44_REVOLVER",
+        "PISTOL_WHIP"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING"
+      ],
+      "defaultClip": "CLIP_44"
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_SEMIPISTOL_9MM": {
+    "name": "9mm Semiauto",
+    "shortName": "9mm Semi",
+    "icon": "weapon_semipistol_9mm.png",
+    "weapon": {
+      "legality": 0,
+      "size": 5,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "SHOOT_9MM_PISTOL",
+        "PISTOL_WHIP"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING"
+      ],
+      "defaultClip": "CLIP_9"
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_SEMIPISTOL_45": {
+    "name": ".45 Semiauto",
+    "shortName": ".45 Semi",
+    "icon": "weapon_semipistol_45.png",
+    "weapon": {
+      "legality": 0,
+      "size": 5,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "SHOOT_45_PISTOL",
+        "PISTOL_WHIP"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING"
+      ],
+      "defaultClip": "CLIP_45"
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_SMG_MP5": {
+    "name": "MP5 SMG",
+    "shortName": "MP5",
+    "icon": "weapon_smg_mp5.png",
+    "weapon": {
+      "legality": -2,
+      "size": 10,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "SHOOT_SMG_MP5",
+        "SMG_BASH"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING"
+      ],
+      "defaultClip": "CLIP_SMG"
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_SHOTGUN_PUMP": {
+    "name": "Shotgun",
+    "shortName": "Shotgun",
+    "icon": "weapon_shotgun_pump.png",
+    "weapon": {
+      "legality": 2,
+      "size": 10,
+      "bashStrengthMod": 125,
+      "attacks": [
+        "SHOOT_PUMP_SHOTGUN",
+        "RIFLE_BASH"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING"
+      ],
+      "defaultClip": "CLIP_BUCKSHOT"
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_SHOTGUN_AA12": {
+    "name": "AA-12 Auto Shotgun",
+    "shortName": "AA-12",
+    "icon": "weapon_shotgun_aa12.png",
+    "weapon": {
+      "legality": -1,
+      "size": 10,
+      "bashStrengthMod": 125,
+      "attacks": [
+        "SHOOT_AA12_SHOTGUN",
+        "RIFLE_BASH"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING"
+      ],
+      "defaultClip": "CLIP_BUCKSHOT"
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_AUTORIFLE_AK47": {
+    "name": "AK-47",
+    "shortName": "AK-47",
+    "icon": "weapon_autorifle_ak47.png",
+    "weapon": {
+      "legality": -2,
+      "size": 15,
+      "bashStrengthMod": 125,
+      "attacks": [
+        "SHOOT_AK47",
+        "RIFLE_BASH"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING"
+      ],
+      "defaultClip": "CLIP_ASSAULT"
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_SEMIRIFLE_AR15": {
+    "name": "AR-15",
+    "shortName": "AR-15",
+    "icon": "weapon_semirifle_ar15.png",
+    "weapon": {
+      "legality": -1,
+      "size": 15,
+      "bashStrengthMod": 125,
+      "attacks": [
+        "SHOOT_AR15",
+        "RIFLE_BASH"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING"
+      ],
+      "defaultClip": "CLIP_ASSAULT_CIVILIAN"
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_DESERT_EAGLE": {
+    "name": "Desert Eagle",
+    "shortName": "Deagle",
+    "icon": "weapon_desert_eagle.png",
+    "weapon": {
+      "legality": -1,
+      "size": 5,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "SHOOT_DEAGLE",
+        "PISTOL_WHIP"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING",
+        "ALWAYS_LOADED"
+      ],
+      "defaultClip": "CLIP_50AE"
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_FLAMETHROWER": {
+    "name": "M2 Flamethrower",
+    "shortName": "M2A1-7",
+    "icon": "weapon_flamethrower.png",
+    "weapon": {
+      "legality": -3,
+      "size": 15,
+      "bashStrengthMod": 125,
+      "attacks": [
+        "SHOOT_FLAMETHROWER",
+        "HW_BASH"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING",
+        "ALWAYS_LOADED"
+      ],
+      "defaultClip": "CLIP_GASOLINE"
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_CARBINE_M4": {
+    "name": "M4 Carbine",
+    "shortName": "M4",
+    "icon": "weapon_carbine_m4.png",
+    "weapon": {
+      "legality": -2,
+      "size": 15,
+      "bashStrengthMod": 125,
+      "attacks": [
+        "SHOOT_M4",
+        "RIFLE_BASH"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING"
+      ],
+      "defaultClip": "CLIP_ASSAULT"
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_AUTORIFLE_M16": {
+    "name": "M16",
+    "shortName": "M16",
+    "icon": "weapon_autorifle_m16.png",
+    "weapon": {
+      "legality": -2,
+      "size": 15,
+      "bashStrengthMod": 125,
+      "attacks": [
+        "SHOOT_M16",
+        "RIFLE_BASH"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING"
+      ],
+      "defaultClip": "CLIP_ASSAULT"
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_M249_MACHINEGUN": {
+    "name": "M249 Machine Gun",
+    "shortName": "M249",
+    "icon": "weapon_m249_machinegun.png",
+    "weapon": {
+      "legality": -2,
+      "size": 15,
+      "bashStrengthMod": 125,
+      "attacks": [
+        "SHOOT_M249",
+        "HW_BASH"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING"
+      ],
+      "defaultClip": "CLIP_DRUM"
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_MOLOTOV": {
+    "name": "Molotov Cocktail",
+    "shortName": "Molotov",
+    "icon": "weapon_molotov.png",
+    "weapon": {
+      "legality": 2,
+      "size": 15,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "THROW_MOLOTOV"
+      ],
+      "flags": [
+        "THREATENING",
+        "THROWN"
+      ]
+    },
+    "clip": {
+      "ammoType": "AMMO_MOLOTOV",
+      "ammo": 1,
+      "legality": 2
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_MEGAPHONE": {
+    "name": "Police Megaphone",
+    "shortName": "Megaphone",
+    "icon": "weapon_megaphone.png",
+    "weapon": {
+      "legality": 2,
+      "size": 5,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "PERSUASION_MEGAPHONE"
+      ],
+      "flags": [
+        "NOT_SUSPICIOUS"
+      ]
+    }
+  },
+  "WEAPON_GAVEL": {
+    "name": "Gavel",
+    "shortName": "Gavel",
+    "icon": "weapon_gavel.png",
+    "weapon": {
+      "legality": 2,
+      "size": 5,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "WEAK_BASH"
+      ],
+      "flags": [
+        "NOT_SUSPICIOUS"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_SPRAYCAN": {
+    "name": "Spraypaint",
+    "shortName": "Spraypaint",
+    "icon": "weapon_spraycan.png",
+    "weapon": {
+      "legality": 2,
+      "size": 5,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "WEAK_BASH"
+      ],
+      "flags": [
+        "GRAFFITI",
+        "NOT_SUSPICIOUS"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_NIGHTSTICK": {
+    "name": "Nightstick",
+    "shortName": "Nightstick",
+    "icon": "weapon_nightstick.png",
+    "weapon": {
+      "legality": 2,
+      "size": 15,
+      "bashStrengthMod": 125,
+      "attacks": [
+        "MID_BASH"
+      ],
+      "flags": [
+        "NOT_SUSPICIOUS",
+        "THREATENING"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_SYRINGE": {
+    "name": "Syringe",
+    "shortName": "Syringe",
+    "icon": "weapon_syringe.png",
+    "weapon": {
+      "legality": 2,
+      "size": 5,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "SYRINGE"
+      ],
+      "flags": [
+        "NOT_SUSPICIOUS",
+        "TAKE_HOSTAGE"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_AXE": {
+    "name": "Axe",
+    "shortName": "Axe",
+    "icon": "weapon_axe.png",
+    "weapon": {
+      "legality": 2,
+      "size": 15,
+      "bashStrengthMod": 200,
+      "attacks": [
+        "AXE"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_BASEBALLBAT": {
+    "name": "Baseball Bat",
+    "shortName": "Baseball Bat",
+    "icon": "weapon_baseballbat.png",
+    "weapon": {
+      "legality": 2,
+      "size": 15,
+      "bashStrengthMod": 150,
+      "attacks": [
+        "MID_BASH"
+      ],
+      "flags": [
+        "THREATENING"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_CHAIN": {
+    "name": "Chain",
+    "shortName": "Chain",
+    "icon": "weapon_chain.png",
+    "weapon": {
+      "legality": 2,
+      "size": 5,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "WEAK_BASH"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "NOT_SUSPICIOUS"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_COMBATKNIFE": {
+    "name": "Combat Knife",
+    "shortName": "Combat Knife",
+    "icon": "weapon_combatknife.png",
+    "weapon": {
+      "legality": 2,
+      "size": 4,
+      "bashStrengthMod": 105,
+      "attacks": [
+        "KNIFE"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_CROSS": {
+    "name": "Silver Cross",
+    "shortName": "Cross",
+    "icon": "weapon_cross.png",
+    "weapon": {
+      "legality": 2,
+      "size": 5,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "WEAK_BASH"
+      ],
+      "flags": [
+        "NOT_SUSPICIOUS"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_CROWBAR": {
+    "name": "Crowbar",
+    "shortName": "Crowbar",
+    "icon": "weapon_crowbar.png",
+    "weapon": {
+      "legality": 2,
+      "size": 15,
+      "bashStrengthMod": 200,
+      "attacks": [
+        "WEAK_BASH"
+      ],
+      "flags": [
+        "THREATENING",
+        "BREAK_LOCK"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_DAGGER": {
+    "name": "Dagger",
+    "shortName": "Dagger",
+    "icon": "weapon_dagger.png",
+    "weapon": {
+      "legality": 2,
+      "size": 5,
+      "bashStrengthMod": 105,
+      "attacks": [
+        "KNIFE"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_DAISHO": {
+    "name": "Daisho",
+    "shortName": "Daisho",
+    "icon": "weapon_daisho.png",
+    "weapon": {
+      "legality": 2,
+      "size": 15,
+      "bashStrengthMod": 150,
+      "attacks": [
+        "SWORD"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_GUITAR": {
+    "name": "Guitar",
+    "shortName": "Guitar",
+    "icon": "weapon_guitar.png",
+    "weapon": {
+      "legality": 2,
+      "size": 15,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "GUITAR"
+      ],
+      "flags": [
+        "INSTRUMENT",
+        "NOT_SUSPICIOUS"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_HAMMER": {
+    "name": "\"Dwarven\" Hammer",
+    "shortName": "Hammer",
+    "icon": "weapon_hammer.png",
+    "weapon": {
+      "legality": 2,
+      "size": 15,
+      "bashStrengthMod": 150,
+      "attacks": [
+        "STRONG_BASH"
+      ],
+      "flags": [
+        "THREATENING"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_MAUL": {
+    "name": "Maul of Anrin",
+    "shortName": "Maul",
+    "icon": "weapon_maul.png",
+    "weapon": {
+      "legality": 2,
+      "size": 15,
+      "bashStrengthMod": 150,
+      "attacks": [
+        "HEAVY_BASH"
+      ],
+      "flags": [
+        "THREATENING"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_PITCHFORK": {
+    "name": "Pitchfork",
+    "shortName": "Pitchfork",
+    "icon": "weapon_pitchfork.png",
+    "weapon": {
+      "legality": 2,
+      "size": 15,
+      "bashStrengthMod": 125,
+      "attacks": [
+        "PITCHFORK"
+      ],
+      "flags": [
+        "THREATENING"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_SHANK": {
+    "name": "Shank",
+    "shortName": "Shank",
+    "icon": "weapon_shank.png",
+    "weapon": {
+      "legality": 2,
+      "size": 5,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "KNIFE"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_STAFF": {
+    "name": "Wizard's Staff",
+    "shortName": "Staff",
+    "icon": "weapon_staff.png",
+    "weapon": {
+      "legality": 2,
+      "size": 15,
+      "bashStrengthMod": 125,
+      "attacks": [
+        "MID_BASH"
+      ],
+      "flags": [
+        "THREATENING"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_SWORD": {
+    "name": "Sword of Morfiegor",
+    "shortName": "Sword",
+    "icon": "weapon_sword.png",
+    "weapon": {
+      "legality": 2,
+      "size": 15,
+      "bashStrengthMod": 150,
+      "attacks": [
+        "SWORD"
+      ],
+      "flags": [
+        "TAKE_HOSTAGE",
+        "THREATENING"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "WEAPON_TORCH": {
+    "name": "Torch",
+    "shortName": "Torch",
+    "icon": "weapon_torch.png",
+    "weapon": {
+      "legality": 2,
+      "size": 15,
+      "bashStrengthMod": 100,
+      "attacks": [
+        "TORCH"
+      ],
+      "flags": [
+        "THREATENING"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "CLIP_38": {
+    "name": ".38 Speedloader",
+    "shortName": ".38 Clip",
+    "icon": "clip_38.png",
+    "clip": {
+      "ammoType": "AMMO_38_REVOLVER",
+      "ammo": 6,
+      "legality": 1
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "CLIP_44": {
+    "name": ".44 Speedloader",
+    "shortName": ".44 Clip",
+    "icon": "clip_44.png",
+    "clip": {
+      "ammoType": "AMMO_44_REVOLVER",
+      "ammo": 6,
+      "legality": -1
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "CLIP_45": {
+    "name": ".45 Pistol Mag",
+    "shortName": ".45 Mag",
+    "icon": "clip_45.png",
+    "clip": {
+      "ammoType": "AMMO_45_PISTOL",
+      "ammo": 7,
+      "legality": 0
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "CLIP_45_EXTENDED": {
+    "name": ".45 Extended Pistol Mag",
+    "shortName": ".45 E.Mag",
+    "icon": "clip_45_extended.png",
+    "clip": {
+      "ammoType": "AMMO_45_PISTOL",
+      "ammo": 15,
+      "legality": -1
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "CLIP_9": {
+    "name": "9mm Pistol Mag",
+    "shortName": "9mm Mag",
+    "icon": "clip_9.png",
+    "clip": {
+      "ammoType": "AMMO_9MM_PISTOL",
+      "ammo": 15,
+      "legality": 0
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "CLIP_BUCKSHOT": {
+    "name": "Shotgun Shells",
+    "shortName": "Shells",
+    "icon": "clip_buckshot.png",
+    "clip": {
+      "ammoType": "AMMO_SHOTGUN",
+      "ammo": 8,
+      "legality": 2
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "CLIP_SMG": {
+    "name": "9mm SMG Mag",
+    "shortName": "9mm SMG Mag",
+    "icon": "clip_smg.png",
+    "clip": {
+      "ammoType": "AMMO_9MM_SMG",
+      "ammo": 15,
+      "legality": -2
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "CLIP_50AE": {
+    "name": ".50AE Pistol Mag",
+    "shortName": ".50AE Pistol Mag",
+    "icon": "clip_50AE.png",
+    "clip": {
+      "ammoType": "AMMO_50AE",
+      "ammo": 7,
+      "legality": -1
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "CLIP_ASSAULT": {
+    "name": "Aslt/Rifle Mag",
+    "shortName": "Aslt/Rifle Mag",
+    "icon": "clip_assault.png",
+    "clip": {
+      "ammoType": "AMMO_RIFLE",
+      "ammo": 30,
+      "legality": -2
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "CLIP_ASSAULT_CIVILIAN": {
+    "name": "Aslt/Rifle Mag (civ)",
+    "shortName": "Aslt/Rifle Mag (civ)",
+    "icon": "clip_assault_civilian.png",
+    "clip": {
+      "ammoType": "AMMO_RIFLE",
+      "ammo": 10,
+      "legality": -1
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "CLIP_GASOLINE": {
+    "name": "Gas Tank",
+    "shortName": "Gas Tank",
+    "icon": "clip_gasoline.png",
+    "clip": {
+      "ammoType": "AMMO_GASOLINE",
+      "ammo": 2,
+      "legality": -3
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "CLIP_DRUM": {
+    "name": "MachineGun Drum",
+    "shortName": "MachineGun Drum",
+    "icon": "clip_drum.png",
+    "clip": {
+      "ammoType": "AMMO_MACHINEGUN",
+      "ammo": 100,
+      "legality": -2
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_NONE": {
+    "name": "Naked",
+    "shortName": "Naked",
+    "icon": "armor_none.png",
+    "armor": {
+      "makeDifficulty": 0,
+      "makePrice": 0,
+      "stealthValue": 0,
+      "professionalism": 0,
+      "concealWeaponSize": 0,
+      "qualityLevels": 4,
+      "durability": 10,
+      "flags": [
+        "NO_BLOODY",
+        "NO_DAMAGE"
+      ],
+      "bodyCovering": [],
+      "interrogation": {
+        "basePower": 0,
+        "assaultBonus": 0,
+        "drugBonus": 1
+      }
+    }
+  },
+  "ARMOR_DOG": {
+    "name": "Dog",
+    "shortName": "Dog",
+    "armor": {
+      "makeDifficulty": 0,
+      "makePrice": 0,
+      "stealthValue": 0,
+      "professionalism": 0,
+      "concealWeaponSize": 0,
+      "qualityLevels": 4,
+      "durability": 10,
+      "flags": [
+        "NO_BLOODY",
+        "NO_DAMAGE"
+      ],
+      "bodyCovering": [],
+      "interrogation": {
+        "basePower": 0,
+        "assaultBonus": 1,
+        "drugBonus": 1
+      }
+    }
+  },
+  "ARMOR_TANK": {
+    "name": "Tank",
+    "shortName": "Tank",
+    "armor": {
+      "makeDifficulty": 0,
+      "makePrice": 0,
+      "stealthValue": 0,
+      "professionalism": 0,
+      "concealWeaponSize": 0,
+      "qualityLevels": 4,
+      "durability": 10,
+      "flags": [
+        "NO_BLOODY",
+        "NO_DAMAGE",
+        "FIRE_VULN"
+      ],
+      "bodyCovering": [
+        "TANK_TURRET",
+        "TANK_CHASSIS",
+        "TANK_TREAD"
+      ],
+      "protection": {
+        "TANK_TURRET": 10,
+        "TANK_CHASSIS": 15,
+        "TANK_TREAD": 8
+      }
+    }
+  },
+  "ARMOR_MONSTER": {
+    "name": "Monster",
+    "shortName": "Monster",
+    "armor": {
+      "makeDifficulty": 0,
+      "makePrice": 0,
+      "stealthValue": 0,
+      "professionalism": 0,
+      "concealWeaponSize": 0,
+      "qualityLevels": 4,
+      "durability": 10,
+      "flags": [
+        "NO_BLOODY",
+        "NO_DAMAGE",
+        "FIRE_PROTECTION"
+      ],
+      "bodyCovering": [
+        "DOG_TORSO"
+      ],
+      "protection": {
+        "DOG_TORSO": 3
+      },
+      "interrogation": {
+        "basePower": 0,
+        "assaultBonus": 0,
+        "drugBonus": 6
+      }
+    }
+  },
+  "ARMOR_CLOTHES": {
+    "name": "Clothes",
+    "shortName": "Clothes",
+    "icon": "armor_clothes.png",
+    "armor": {
+      "makeDifficulty": 4,
+      "makePrice": 10,
+      "stealthValue": 1,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 2,
+      "durability": 10,
+      "flags": [
+        "DATE_APPROPRIATE"
+      ],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_BLACKROBE": {
+    "name": "Black Robe",
+    "shortName": "B. Robe",
+    "icon": "armor_blackrobe.png",
+    "armor": {
+      "makeDifficulty": 5,
+      "makePrice": 20,
+      "stealthValue": 2,
+      "professionalism": 2,
+      "concealWeaponSize": 5,
+      "qualityLevels": 2,
+      "durability": 10,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "interrogation": {
+        "basePower": 2,
+        "assaultBonus": 0,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_BLACKSUIT": {
+    "name": "Black Suit",
+    "shortName": "Black Suit",
+    "icon": "armor_blacksuit.png",
+    "armor": {
+      "makeDifficulty": 12,
+      "makePrice": 60,
+      "stealthValue": 2,
+      "professionalism": 3,
+      "concealWeaponSize": 5,
+      "qualityLevels": 2,
+      "durability": 10,
+      "flags": [
+        "DATE_APPROPRIATE"
+      ],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "interrogation": {
+        "basePower": 4,
+        "assaultBonus": 4,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_BLACKDRESS": {
+    "name": "Black Dress",
+    "shortName": "Black Dress",
+    "icon": "armor_blackdress.png",
+    "armor": {
+      "makeDifficulty": 12,
+      "makePrice": 60,
+      "stealthValue": 2,
+      "professionalism": 3,
+      "concealWeaponSize": 5,
+      "qualityLevels": 2,
+      "durability": 10,
+      "flags": [
+        "DATE_APPROPRIATE"
+      ],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "interrogation": {
+        "basePower": 6,
+        "assaultBonus": 4,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_CHEAPSUIT": {
+    "name": "Cheap Suit",
+    "shortName": "Cheap Suit",
+    "icon": "armor_cheapsuit.png",
+    "armor": {
+      "makeDifficulty": 9,
+      "makePrice": 50,
+      "stealthValue": 1,
+      "professionalism": 3,
+      "concealWeaponSize": 5,
+      "qualityLevels": 2,
+      "durability": 10,
+      "flags": [
+        "DATE_APPROPRIATE"
+      ],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "interrogation": {
+        "basePower": 4,
+        "assaultBonus": 0,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_CHEAPDRESS": {
+    "name": "Cheap Dress",
+    "shortName": "Cheap Dress",
+    "icon": "armor_cheapdress.png",
+    "armor": {
+      "makeDifficulty": 6,
+      "makePrice": 20,
+      "stealthValue": 1,
+      "professionalism": 3,
+      "concealWeaponSize": 5,
+      "qualityLevels": 2,
+      "durability": 10,
+      "flags": [
+        "DATE_APPROPRIATE"
+      ],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "interrogation": {
+        "basePower": 4,
+        "assaultBonus": 0,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_EXPENSIVESUIT": {
+    "name": "Expensive Suit",
+    "shortName": "Exp. Suit",
+    "icon": "armor_expensivesuit.png",
+    "armor": {
+      "makeDifficulty": 14,
+      "makePrice": 200,
+      "stealthValue": 1,
+      "professionalism": 4,
+      "concealWeaponSize": 5,
+      "qualityLevels": 2,
+      "durability": 10,
+      "flags": [
+        "DATE_APPROPRIATE"
+      ],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "interrogation": {
+        "basePower": 6,
+        "assaultBonus": 0,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_EXPENSIVEDRESS": {
+    "name": "Expensive Dress",
+    "shortName": "Exp. Dress",
+    "icon": "armor_expensivedress.png",
+    "armor": {
+      "makeDifficulty": 14,
+      "makePrice": 200,
+      "stealthValue": 1,
+      "professionalism": 4,
+      "concealWeaponSize": 5,
+      "qualityLevels": 2,
+      "durability": 10,
+      "flags": [
+        "DATE_APPROPRIATE"
+      ],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "interrogation": {
+        "basePower": 6,
+        "assaultBonus": 0,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_PRISONER": {
+    "name": "Orange Jumpsuit",
+    "shortName": "O. Jumpsuit",
+    "icon": "armor_prisoner.png",
+    "armor": {
+      "makeDifficulty": 5,
+      "makePrice": 20,
+      "stealthValue": 0,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 1,
+      "durability": 10,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_POLICEARMOR": {
+    "name": "Police Body Armor",
+    "shortName": "Pol. Armor",
+    "icon": "armor_policearmor.png",
+    "armor": {
+      "makeDifficulty": 11,
+      "makePrice": 1000,
+      "stealthValue": 1,
+      "professionalism": 2,
+      "concealWeaponSize": 5,
+      "qualityLevels": 5,
+      "durability": 10,
+      "flags": [
+        "POLICE"
+      ],
+      "bodyCovering": [
+        "HUMAN_TORSO"
+      ],
+      "protection": {
+        "HUMAN_TORSO": 7
+      },
+      "appropriateWeapons": [
+        "WEAPON_REVOLVER_38",
+        "WEAPON_REVOVLER_44",
+        "WEAPON_DESERT_EAGLE",
+        "WEAPON_PISTOL_9MM",
+        "WEAPON_PISTOL_45",
+        "WEAPON_NIGHTSTICK",
+        "WEAPON_SHOTGUN_PUMP"
+      ],
+      "interrogation": {
+        "basePower": 6,
+        "assaultBonus": 4,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_POLICEUNIFORM": {
+    "name": "Police Uniform",
+    "shortName": "Police Uniform",
+    "icon": "armor_policeuniform.png",
+    "armor": {
+      "makeDifficulty": 8,
+      "makePrice": 40,
+      "stealthValue": 1,
+      "professionalism": 2,
+      "concealWeaponSize": 5,
+      "qualityLevels": 1,
+      "durability": 10,
+      "flags": [
+        "POLICE"
+      ],
+      "bodyCovering": [
+        "HUMAN_HEAD",
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "appropriateWeapons": [
+        "WEAPON_REVOLVER_38",
+        "WEAPON_REVOVLER_44",
+        "WEAPON_DESERT_EAGLE",
+        "WEAPON_PISTOL_9MM",
+        "WEAPON_PISTOL_45",
+        "WEAPON_NIGHTSTICK",
+        "WEAPON_SHOTGUN_PUMP"
+      ],
+      "interrogation": {
+        "basePower": 6,
+        "assaultBonus": 4,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_DEATHSQUADUNIFORM": {
+    "name": "Death Squad Uniform",
+    "shortName": "DSquad Uniform",
+    "icon": "armor_deathsquaduniform.png",
+    "armor": {
+      "makeDifficulty": 9,
+      "makePrice": 40,
+      "stealthValue": 1,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 1,
+      "durability": 10,
+      "flags": [
+        "DEATHSQUAD",
+        "CONCEAL_FACE"
+      ],
+      "bodyCovering": [
+        "HUMAN_HEAD",
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "appropriateWeapons": [
+        "WEAPON_SMG_MP5",
+        "WEAPON_CARBINE_M4",
+        "WEAPON_AUTORIFLE_M16",
+        "WEAPON_SEMIRIFLE_AR15"
+      ],
+      "interrogation": {
+        "basePower": 8,
+        "assaultBonus": 6,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_SWATARMOR": {
+    "name": "Tactical SWAT Armor",
+    "shortName": "SWAT Armor",
+    "icon": "armor_swatarmor.png",
+    "armor": {
+      "makeDifficulty": 14,
+      "makePrice": 2000,
+      "stealthValue": 1,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 5,
+      "durability": 10,
+      "flags": [
+        "SWAT"
+      ],
+      "bodyCovering": [
+        "HUMAN_HEAD",
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "protection": {
+        "HUMAN_TORSO": 7,
+        "HUMAN_HEAD": 5,
+        "HUMAN_ARM": 2,
+        "HUMAN_LEG": 2
+      },
+      "appropriateWeapons": [
+        "WEAPON_SMG_MP5",
+        "WEAPON_CARBINE_M4"
+      ],
+      "interrogation": {
+        "basePower": 4,
+        "assaultBonus": 0,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_LABCOAT": {
+    "name": "Lab Coat",
+    "shortName": "Lab Coat",
+    "icon": "armor_labcoat.png",
+    "armor": {
+      "makeDifficulty": 6,
+      "makePrice": 20,
+      "stealthValue": 1,
+      "professionalism": 2,
+      "concealWeaponSize": 5,
+      "qualityLevels": 3,
+      "durability": 10,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "appropriateWeapons": [
+        "WEAPON_SYRINGE"
+      ],
+      "interrogation": {
+        "basePower": 6,
+        "assaultBonus": 0,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_PRISONGUARD": {
+    "name": "Guard Uniform",
+    "shortName": "Guard Uniform",
+    "icon": "armor_prisonguard.png",
+    "armor": {
+      "makeDifficulty": 8,
+      "makePrice": 40,
+      "stealthValue": 1,
+      "professionalism": 2,
+      "concealWeaponSize": 5,
+      "qualityLevels": 2,
+      "durability": 10,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "appropriateWeapons": [
+        "WEAPON_SMG_MP5",
+        "WEAPON_SHOTGUN_PUMP",
+        "WEAPON_NIGHTSTICK"
+      ],
+      "interrogation": {
+        "basePower": 6,
+        "assaultBonus": 4,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_SECURITYUNIFORM": {
+    "name": "Security Uniform",
+    "shortName": "Security Unif.",
+    "icon": "armor_securityuniform.png",
+    "armor": {
+      "makeDifficulty": 8,
+      "makePrice": 40,
+      "stealthValue": 1,
+      "professionalism": 2,
+      "concealWeaponSize": 5,
+      "qualityLevels": 2,
+      "durability": 10,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_HEAD",
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "appropriateWeapons": [
+        "WEAPON_REVOLVER_38",
+        "WEAPON_REVOVLER_44",
+        "WEAPON_DESERT_EAGLE",
+        "WEAPON_PISTOL_9MM",
+        "WEAPON_PISTOL_45",
+        "WEAPON_NIGHTSTICK",
+        "WEAPON_SMG_MP5",
+        "WEAPON_CARBINE_M4"
+      ],
+      "interrogation": {
+        "basePower": 2,
+        "assaultBonus": 0,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_ARMYARMOR": {
+    "name": "Army Body Armor",
+    "shortName": "Army BodyArmor",
+    "icon": "armor_armyarmor.png",
+    "armor": {
+      "makeDifficulty": 14,
+      "makePrice": 2000,
+      "stealthValue": 1,
+      "professionalism": 2,
+      "concealWeaponSize": 5,
+      "qualityLevels": 6,
+      "durability": 10,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_HEAD",
+        "HUMAN_TORSO"
+      ],
+      "protection": {
+        "HUMAN_HEAD": 6,
+        "HUMAN_TORSO": 8
+      },
+      "appropriateWeapons": [
+        "WEAPON_SMG_MP5",
+        "WEAPON_CARBINE_M4",
+        "WEAPON_AUTORIFLE_M16",
+        "WEAPON_SEMIRIFLE_AR15"
+      ],
+      "interrogation": {
+        "basePower": 6,
+        "assaultBonus": 4,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_MILITARY": {
+    "name": "Army Uniform",
+    "shortName": "Army Uniform",
+    "icon": "armor_military.png",
+    "armor": {
+      "makeDifficulty": 8,
+      "makePrice": 40,
+      "stealthValue": 1,
+      "professionalism": 2,
+      "concealWeaponSize": 5,
+      "qualityLevels": 2,
+      "durability": 10,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_HEAD",
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "appropriateWeapons": [
+        "WEAPON_SMG_MP5",
+        "WEAPON_CARBINE_M4",
+        "WEAPON_AUTORIFLE_M16",
+        "WEAPON_SEMIRIFLE_AR15"
+      ],
+      "interrogation": {
+        "basePower": 6,
+        "assaultBonus": 4,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_CATSUIT": {
+    "name": "Black Catsuit",
+    "shortName": "Black Catsuit",
+    "icon": "armor_catsuit.png",
+    "armor": {
+      "makeDifficulty": 7,
+      "makePrice": 150,
+      "stealthValue": 3,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 3,
+      "durability": 10,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "interrogation": {
+        "basePower": 4,
+        "assaultBonus": 2,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_LEATHER": {
+    "name": "Dark Leather Armor",
+    "shortName": "Black Leather",
+    "icon": "armor_leather.png",
+    "armor": {
+      "makeDifficulty": 7,
+      "makePrice": 300,
+      "stealthValue": 3,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 3,
+      "durability": 20,
+      "flags": [
+        "DATE_APPROPRIATE"
+      ],
+      "bodyCovering": [
+        "HUMAN_TORSO"
+      ],
+      "protection": {
+        "HUMAN_TORSO": 3,
+        "HUMAN_ARM": 2,
+        "HUMAN_LEG": 2
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_BLACKCLOTHES": {
+    "name": "Black Turtleneck",
+    "shortName": "Bl. Turtleneck",
+    "icon": "armor_blackclothes.png",
+    "armor": {
+      "makeDifficulty": 4,
+      "makePrice": 15,
+      "stealthValue": 2,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 2,
+      "durability": 10,
+      "flags": [
+        "DATE_APPROPRIATE"
+      ],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_CIVILIANARMOR": {
+    "name": "Body Armor",
+    "shortName": "Body Armor",
+    "icon": "armor_civilianarmor.png",
+    "armor": {
+      "makeDifficulty": 8,
+      "makePrice": 500,
+      "stealthValue": 1,
+      "professionalism": 2,
+      "concealWeaponSize": 5,
+      "qualityLevels": 4,
+      "durability": 10,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_TORSO"
+      ],
+      "protection": {
+        "HUMAN_TORSO": 5
+      },
+      "interrogation": {
+        "basePower": 2,
+        "assaultBonus": 0,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_BONDAGEGEAR": {
+    "name": "Bondage Gear",
+    "shortName": "Bondage Gear",
+    "icon": "armor_bondagegear.png",
+    "armor": {
+      "makeDifficulty": 7,
+      "makePrice": 30,
+      "stealthValue": 1,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 2,
+      "durability": 10,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_HEAD",
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "interrogation": {
+        "basePower": 6,
+        "assaultBonus": 4,
+        "drugBonus": 4
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_BUNKERGEAR": {
+    "name": "Anti-Fire Bunker Gear",
+    "shortName": "Bunker Gear",
+    "icon": "armor_bunkergear.png",
+    "armor": {
+      "makeDifficulty": 13,
+      "makePrice": 500,
+      "stealthValue": 0,
+      "professionalism": 2,
+      "concealWeaponSize": 5,
+      "qualityLevels": 2,
+      "durability": 25,
+      "flags": [
+        "FIRE_PROTECTION"
+      ],
+      "bodyCovering": [
+        "HUMAN_HEAD",
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "protection": {
+        "HUMAN_TORSO": 2,
+        "HUMAN_HEAD": 2,
+        "HUMAN_ARM": 2,
+        "HUMAN_LEG": 2
+      },
+      "appropriateWeapons": [
+        "WEAPON_AXE",
+        "WEAPON_FLAMETHROWER"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_CLOWNSUIT": {
+    "name": "Clown Suit",
+    "shortName": "Clown Suit",
+    "icon": "armor_clownsuit.png",
+    "armor": {
+      "makeDifficulty": 7,
+      "makePrice": 20,
+      "stealthValue": 0,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 1,
+      "durability": 10,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "interrogation": {
+        "basePower": 0,
+        "assaultBonus": 4,
+        "drugBonus": 4
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_DONKEYSUIT": {
+    "name": "Donkey Suit",
+    "shortName": "Donkey Suit",
+    "icon": "armor_donkeysuit.png",
+    "armor": {
+      "makeDifficulty": 10,
+      "makePrice": 300,
+      "stealthValue": 0,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 1,
+      "durability": 10,
+      "flags": [
+        "CONCEAL_FACE"
+      ],
+      "bodyCovering": [
+        "HUMAN_HEAD",
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "interrogation": {
+        "basePower": 0,
+        "assaultBonus": 4,
+        "drugBonus": 4
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_ELEPHANTSUIT": {
+    "name": "Elephant Suit",
+    "shortName": "Elephant Suit",
+    "icon": "armor_elephantsuit.png",
+    "armor": {
+      "makeDifficulty": 10,
+      "makePrice": 300,
+      "stealthValue": 0,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 1,
+      "durability": 10,
+      "flags": [
+        "CONCEAL_FACE"
+      ],
+      "bodyCovering": [
+        "HUMAN_HEAD",
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "interrogation": {
+        "basePower": 0,
+        "assaultBonus": 4,
+        "drugBonus": 4
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_HEAVYARMOR": {
+    "name": "Heavy Ceramic Armor",
+    "shortName": "HeavyArmor",
+    "icon": "armor_heavyarmor.png",
+    "armor": {
+      "makeDifficulty": 17,
+      "makePrice": 5000,
+      "stealthValue": 0,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 7,
+      "durability": 10,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_HEAD",
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "protection": {
+        "HUMAN_TORSO": 10,
+        "HUMAN_HEAD": 8,
+        "HUMAN_ARM": 4,
+        "HUMAN_LEG": 4
+      },
+      "interrogation": {
+        "basePower": 2,
+        "assaultBonus": 0,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_MASK": {
+    "name": "Mask",
+    "shortName": "Mask",
+    "armor": {
+      "makeDifficulty": 0,
+      "makePrice": 0,
+      "stealthValue": 1,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 1,
+      "durability": 10,
+      "flags": [
+        "CONCEAL_FACE"
+      ],
+      "bodyCovering": [
+        "HUMAN_HEAD"
+      ],
+      "interrogation": {
+        "basePower": 4,
+        "assaultBonus": 4,
+        "drugBonus": 4
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_MITHRIL": {
+    "name": "Mithril Mail",
+    "shortName": "Mithril Mail",
+    "icon": "armor_mithril.png",
+    "armor": {
+      "makeDifficulty": 0,
+      "makePrice": 0,
+      "stealthValue": 0,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 1,
+      "durability": 30,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_HEAD"
+      ],
+      "protection": {
+        "HUMAN_TORSO": 1,
+        "HUMAN_HEAD": 1
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_NINJASUIT": {
+    "name": "Ninja Costume",
+    "shortName": "Ninja Costume",
+    "icon": "armor_ninjasuit.png",
+    "armor": {
+      "makeDifficulty": 7,
+      "makePrice": 200,
+      "stealthValue": 3,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 4,
+      "durability": 10,
+      "flags": [
+        "CONCEAL_FACE"
+      ],
+      "bodyCovering": [
+        "HUMAN_HEAD",
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "interrogation": {
+        "basePower": 0,
+        "assaultBonus": 0,
+        "drugBonus": 4
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_OVERALLS": {
+    "name": "Overalls",
+    "shortName": "Overalls",
+    "icon": "armor_overalls.png",
+    "armor": {
+      "makeDifficulty": 4,
+      "makePrice": 10,
+      "stealthValue": 1,
+      "professionalism": 2,
+      "concealWeaponSize": 5,
+      "qualityLevels": 1,
+      "durability": 10,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_LEG"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_SEALSUIT": {
+    "name": "SEAL Stealth Armor",
+    "shortName": "SEAL Suit",
+    "icon": "armor_sealsuit.png",
+    "armor": {
+      "makeDifficulty": 16,
+      "makePrice": 3000,
+      "stealthValue": 3,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 6,
+      "durability": 10,
+      "flags": [
+        "CONCEAL_FACE"
+      ],
+      "bodyCovering": [
+        "HUMAN_HEAD",
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "protection": {
+        "HUMAN_HEAD": 6,
+        "HUMAN_TORSO": 8
+      },
+      "appropriateWeapons": [
+        "WEAPON_SMG_MP5",
+        "WEAPON_CARBINE_M4",
+        "WEAPON_AUTORIFLE_M16",
+        "WEAPON_SEMIRIFLE_AR15"
+      ],
+      "interrogation": {
+        "basePower": 6,
+        "assaultBonus": 6,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_SERVANTUNIFORM": {
+    "name": "Servant Uniform",
+    "shortName": "Servant Unif.",
+    "icon": "armor_servantuniform.png",
+    "armor": {
+      "makeDifficulty": 7,
+      "makePrice": 20,
+      "stealthValue": 2,
+      "professionalism": 2,
+      "concealWeaponSize": 5,
+      "qualityLevels": 3,
+      "durability": 10,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_TOGA": {
+    "name": "Toga",
+    "shortName": "Toga",
+    "icon": "armor_toga.png",
+    "armor": {
+      "makeDifficulty": 2,
+      "makePrice": 5,
+      "stealthValue": 0,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 2,
+      "durability": 10,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_TORSO"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_TRENCHCOAT": {
+    "name": "Trenchcoat",
+    "shortName": "Trenchcoat",
+    "icon": "armor_trenchcoat.png",
+    "armor": {
+      "makeDifficulty": 6,
+      "makePrice": 20,
+      "stealthValue": 2,
+      "professionalism": 2,
+      "concealWeaponSize": 10,
+      "qualityLevels": 3,
+      "durability": 10,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "interrogation": {
+        "basePower": 2,
+        "assaultBonus": 0,
+        "drugBonus": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_HARDHAT": {
+    "name": "Safety Vest & Hardhat",
+    "shortName": "Vest&Hardhat",
+    "icon": "armor_hardhat.png",
+    "armor": {
+      "makeDifficulty": 6,
+      "makePrice": 100,
+      "stealthValue": 0,
+      "professionalism": 2,
+      "concealWeaponSize": 5,
+      "qualityLevels": 1,
+      "durability": 20,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_HEAD",
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ],
+      "protection": {
+        "HUMAN_HEAD": 2
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_WIFEBEATER": {
+    "name": "Wife Beater",
+    "shortName": "Wife Beater",
+    "icon": "armor_wifebeater.png",
+    "armor": {
+      "makeDifficulty": 2,
+      "makePrice": 5,
+      "stealthValue": 0,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 1,
+      "durability": 30,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_TORSO"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_WORKCLOTHES": {
+    "name": "Work Clothes",
+    "shortName": "Work Clothes",
+    "icon": "armor_workclothes.png",
+    "armor": {
+      "makeDifficulty": 4,
+      "makePrice": 10,
+      "stealthValue": 1,
+      "professionalism": 2,
+      "concealWeaponSize": 5,
+      "qualityLevels": 2,
+      "durability": 10,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_TORSO",
+        "HUMAN_ARM",
+        "HUMAN_LEG"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "ARMOR_HOSPITALGOWN": {
+    "name": "Hospital Gown",
+    "shortName": "H. Gown",
+    "icon": "armor_hospitalgown.png",
+    "armor": {
+      "makeDifficulty": 2,
+      "makePrice": 5,
+      "stealthValue": 0,
+      "professionalism": 1,
+      "concealWeaponSize": 5,
+      "qualityLevels": 1,
+      "durability": 30,
+      "flags": [],
+      "bodyCovering": [
+        "HUMAN_TORSO"
+      ]
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_CHEAPJEWELERY": {
+    "name": "Cheap Jewelry",
+    "shortName": "Cheap Jewelry",
+    "icon": "loot_cheapjewelery.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_FAMILYPHOTO": {
+    "name": "Family Photos",
+    "shortName": "Family Photos",
+    "icon": "loot_familyphoto.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_DIRTYSOCK": {
+    "name": "Dirty Sock",
+    "shortName": "Dirty Sock",
+    "icon": "loot_dirtysock.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_FINECLOTH": {
+    "name": "Fine Cloth",
+    "shortName": "Fine Cloth",
+    "icon": "loot_finecloth.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_EXPENSIVEJEWELERY": {
+    "name": "Fine Jewelery",
+    "shortName": "Fine Jewelery",
+    "icon": "loot_expensivejewelery.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_TRINKET": {
+    "name": "Kitschy Trinket",
+    "shortName": "Kitschy Trinket",
+    "icon": "loot_trinket.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_LABEQUIPMENT": {
+    "name": "Lab Equipment",
+    "shortName": "Lab Equipment",
+    "icon": "loot_labequipment.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_COMPUTER": {
+    "name": "Laptop",
+    "shortName": "Laptop",
+    "icon": "loot_computer.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_KIDART": {
+    "name": "Macaroni Art",
+    "shortName": "Macaroni Art",
+    "icon": "loot_kidart.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_MICROPHONE": {
+    "name": "Microphone",
+    "shortName": "Microphone",
+    "icon": "loot_microphone.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_SILVERWARE": {
+    "name": "Silverware",
+    "shortName": "Silverware",
+    "icon": "loot_silverware.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_CELLPHONE": {
+    "name": "Smartphone",
+    "shortName": "Smartphone",
+    "icon": "loot_cellphone.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_PDA": {
+    "name": "Tablet",
+    "shortName": "Tablet",
+    "icon": "loot_pda.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_WATCH": {
+    "name": "Watch",
+    "shortName": "Watch",
+    "icon": "loot_watch.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_CHEMICAL": {
+    "name": "Weird Chemical",
+    "shortName": "Weird Chemical",
+    "icon": "loot_chemical.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_AMRADIOFILES": {
+    "name": "AM Radio Memos",
+    "shortName": "AM Radio Memos",
+    "icon": "loot_evidence.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_CABLENEWSFILES": {
+    "name": "Cable News Memos",
+    "shortName": "Cable News Memos",
+    "icon": "loot_evidence.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_CCS_BACKERLIST": {
+    "name": "CCS Backer List",
+    "shortName": "CCS Backer List",
+    "icon": "loot_evidence.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_CEOLOVELETTERS": {
+    "name": "CEO Love Letters",
+    "shortName": "CEO Love Letters",
+    "icon": "loot_ceoloveletters.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_CEOPHOTOS": {
+    "name": "CEO Photos",
+    "shortName": "CEO Photos",
+    "icon": "loot_ceophotos.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_CEOTAXPAPERS": {
+    "name": "CEO Tax Papers",
+    "shortName": "CEO Tax Papers",
+    "icon": "loot_evidence.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_INTHQDISK": {
+    "name": "Intel. HQ Data Disk",
+    "shortName": "Intel. HQ Data Disk",
+    "icon": "loot_inthqdisk.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_JUDGEFILES": {
+    "name": "Judge Corrupt. Evidence",
+    "shortName": "Judge Corrupt. Evidence",
+    "icon": "loot_evidence.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_POLICERECORDS": {
+    "name": "Police Records",
+    "shortName": "Police Records",
+    "icon": "loot_evidence.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_PRISONFILES": {
+    "name": "Prison Records",
+    "shortName": "Prison Records",
+    "icon": "loot_evidence.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_RESEARCHFILES": {
+    "name": "Research Papers",
+    "shortName": "Research Papers",
+    "icon": "loot_evidence.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_CORPFILES": {
+    "name": "Secret Corporate Files",
+    "shortName": "Secret Corporate Files",
+    "icon": "loot_evidence.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "LOOT_SECRETDOCUMENTS": {
+    "name": "Secret Documents",
+    "shortName": "Secret Documents",
+    "icon": "loot_evidence.png",
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "VEHICLE_BUG": {
+    "name": "Bug",
+    "shortName": "Bug",
+    "icon": "vehicle_bug.png",
+    "vehicle": {
+      "year": [
+        1969,
+        6
+      ],
+      "colors": [
+        "RED",
+        "WHITE",
+        "BLUE",
+        "TAN",
+        "BLACK"
+      ],
+      "driveBonus": {
+        "base": 6,
+        "skillFactor": 0.5,
+        "softLimit": 7,
+        "hardLimit": 10
+      },
+      "dodgeBonus": {
+        "base": 3,
+        "skillFactor": 0.5,
+        "softLimit": 4,
+        "hardLimit": 6
+      },
+      "attackBonus": {
+        "driver": -3,
+        "passenger": -2
+      },
+      "armor": [
+        "6",
+        "0",
+        60
+      ],
+      "stealing": {
+        "difficulty": 2,
+        "juice": 0,
+        "heat": 0,
+        "senseAlarm": 1,
+        "touchAlarm": 10
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "VEHICLE_HMMWV": {
+    "name": "HMMWV",
+    "shortName": "Humvee",
+    "vehicle": {
+      "year": [
+        0,
+        -10
+      ],
+      "colors": [
+        "TAN",
+        "GREEN"
+      ],
+      "driveBonus": {
+        "base": 1,
+        "skillFactor": 1,
+        "softLimit": 6,
+        "hardLimit": 12
+      },
+      "dodgeBonus": {
+        "base": 0,
+        "skillFactor": 1,
+        "softLimit": 5,
+        "hardLimit": 12
+      },
+      "attackBonus": {
+        "driver": -2,
+        "passenger": 1
+      },
+      "armor": [
+        "6-8",
+        "0-2",
+        90
+      ],
+      "stealing": {
+        "difficulty": 10,
+        "juice": 0,
+        "heat": 0,
+        "senseAlarm": 0,
+        "touchAlarm": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "VEHICLE_JEEP": {
+    "name": "Jeep",
+    "shortName": "Jeep",
+    "icon": "vehicle_jeep.png",
+    "vehicle": {
+      "year": [
+        0,
+        -41
+      ],
+      "colors": [
+        "RED",
+        "WHITE",
+        "BLUE",
+        "TAN",
+        "BLACK"
+      ],
+      "driveBonus": {
+        "base": 2,
+        "skillFactor": 1,
+        "softLimit": 6,
+        "hardLimit": 15
+      },
+      "dodgeBonus": {
+        "base": 3,
+        "skillFactor": 0.67,
+        "softLimit": 6,
+        "hardLimit": 15
+      },
+      "attackBonus": {
+        "driver": -1,
+        "passenger": 2
+      },
+      "armor": [
+        "2-6",
+        "0",
+        30
+      ],
+      "stealing": {
+        "difficulty": 6,
+        "juice": 0,
+        "heat": 0,
+        "senseAlarm": 1,
+        "touchAlarm": 10
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "VEHICLE_PICKUP": {
+    "name": "Pickup Truck",
+    "shortName": "Pickup",
+    "icon": "vehicle_pickup.png",
+    "vehicle": {
+      "year": [
+        0,
+        -41
+      ],
+      "colors": [
+        "RED",
+        "WHITE",
+        "BLUE",
+        "TAN",
+        "BLACK"
+      ],
+      "driveBonus": {
+        "base": 3,
+        "skillFactor": 0.67,
+        "softLimit": 6,
+        "hardLimit": 15
+      },
+      "dodgeBonus": {
+        "base": 2,
+        "skillFactor": 1,
+        "softLimit": 6,
+        "hardLimit": 15
+      },
+      "attackBonus": {
+        "driver": -1,
+        "passenger": -1
+      },
+      "armor": [
+        "4-6",
+        "0-2",
+        65
+      ],
+      "stealing": {
+        "difficulty": 1,
+        "juice": 0,
+        "heat": 0,
+        "senseAlarm": 1,
+        "touchAlarm": 10
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "VEHICLE_POLICECAR": {
+    "name": "Police Cruiser",
+    "shortName": "Cruiser",
+    "icon": "vehicle_policecar.png",
+    "vehicle": {
+      "year": [
+        0,
+        -21
+      ],
+      "colors": [
+        "POLICE"
+      ],
+      "driveBonus": {
+        "base": 1,
+        "skillFactor": 1.5,
+        "softLimit": 11,
+        "hardLimit": 99
+      },
+      "dodgeBonus": {
+        "base": 1,
+        "skillFactor": 1.5,
+        "softLimit": 8,
+        "hardLimit": 99
+      },
+      "attackBonus": {
+        "driver": -2,
+        "passenger": 0
+      },
+      "armor": [
+        "5-7",
+        "1-3",
+        50
+      ],
+      "stealing": {
+        "difficulty": 7,
+        "juice": 2,
+        "heat": 16,
+        "senseAlarm": 0,
+        "touchAlarm": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "VEHICLE_AGENTCAR": {
+    "name": "Sportscar",
+    "shortName": "Sport",
+    "icon": "vehicle_sportscar.png",
+    "vehicle": {
+      "year": [
+        0,
+        -11
+      ],
+      "colors": [
+        "BLACK"
+      ],
+      "driveBonus": {
+        "base": 0,
+        "skillFactor": 2,
+        "softLimit": 15,
+        "hardLimit": 99
+      },
+      "dodgeBonus": {
+        "base": 0,
+        "skillFactor": 2,
+        "softLimit": 15,
+        "hardLimit": 99
+      },
+      "attackBonus": {
+        "driver": -1,
+        "passenger": 0
+      },
+      "armor": [
+        "6-8",
+        "2-4",
+        30
+      ],
+      "stealing": {
+        "difficulty": 10,
+        "juice": 0,
+        "heat": 0,
+        "senseAlarm": 0,
+        "touchAlarm": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "VEHICLE_SPORTSCAR": {
+    "name": "Sportscar",
+    "shortName": "Sport",
+    "icon": "vehicle_sportscar.png",
+    "vehicle": {
+      "year": [
+        0,
+        -21
+      ],
+      "colors": [
+        "RED",
+        "WHITE",
+        "BLUE",
+        "TAN",
+        "BLACK"
+      ],
+      "driveBonus": {
+        "base": -4,
+        "skillFactor": 2,
+        "softLimit": 15,
+        "hardLimit": 99
+      },
+      "dodgeBonus": {
+        "base": -4,
+        "skillFactor": 2,
+        "softLimit": 15,
+        "hardLimit": 99
+      },
+      "attackBonus": {
+        "driver": 0,
+        "passenger": 3
+      },
+      "armor": [
+        "2-5",
+        "0",
+        30
+      ],
+      "stealing": {
+        "difficulty": 3,
+        "juice": 0,
+        "heat": 5,
+        "senseAlarm": 15,
+        "touchAlarm": 95
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "VEHICLE_STATIONWAGON": {
+    "name": "Station Wagon",
+    "shortName": "Wagon",
+    "icon": "vehicle_stationwagon.png",
+    "vehicle": {
+      "year": [
+        0,
+        -41
+      ],
+      "colors": [
+        "RED",
+        "WHITE",
+        "BLUE",
+        "TAN",
+        "BLACK"
+      ],
+      "driveBonus": {
+        "base": 5,
+        "skillFactor": 0.5,
+        "softLimit": 7,
+        "hardLimit": 10
+      },
+      "dodgeBonus": {
+        "base": 0,
+        "skillFactor": 0.5,
+        "softLimit": 4,
+        "hardLimit": 9
+      },
+      "attackBonus": {
+        "driver": -2,
+        "passenger": 1
+      },
+      "armor": [
+        "4-6",
+        "0-2",
+        60
+      ],
+      "stealing": {
+        "difficulty": 1,
+        "juice": 0,
+        "heat": 0,
+        "senseAlarm": 1,
+        "touchAlarm": 10
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "VEHICLE_SUV": {
+    "name": "SUV",
+    "shortName": "SUV",
+    "icon": "vehicle_suv.png",
+    "vehicle": {
+      "year": [
+        1995,
+        0
+      ],
+      "colors": [
+        "RED",
+        "WHITE",
+        "BLUE",
+        "TAN",
+        "BLACK"
+      ],
+      "driveBonus": {
+        "base": 2,
+        "skillFactor": 1,
+        "softLimit": 3,
+        "hardLimit": 12
+      },
+      "dodgeBonus": {
+        "base": 1,
+        "skillFactor": 1,
+        "softLimit": 4,
+        "hardLimit": 12
+      },
+      "attackBonus": {
+        "driver": -2,
+        "passenger": 0
+      },
+      "armor": [
+        "5-7",
+        "0-2",
+        50
+      ],
+      "stealing": {
+        "difficulty": 1,
+        "juice": 2,
+        "heat": 0,
+        "senseAlarm": 4,
+        "touchAlarm": 85
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "VEHICLE_TAXICAB": {
+    "name": "Taxicab",
+    "shortName": "Taxicab",
+    "icon": "vehicle_taxicab.png",
+    "vehicle": {
+      "year": [
+        0,
+        -41
+      ],
+      "colors": [
+        "YELLOW"
+      ],
+      "driveBonus": {
+        "base": 2,
+        "skillFactor": 1.34,
+        "softLimit": 4,
+        "hardLimit": 12
+      },
+      "dodgeBonus": {
+        "base": 2,
+        "skillFactor": 1.34,
+        "softLimit": 6,
+        "hardLimit": 12
+      },
+      "attackBonus": {
+        "driver": -2,
+        "passenger": 0
+      },
+      "armor": [
+        "4-6",
+        "0-2",
+        50
+      ],
+      "stealing": {
+        "difficulty": 8,
+        "juice": 0,
+        "heat": 0,
+        "senseAlarm": 0,
+        "touchAlarm": 0
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  },
+  "VEHICLE_VAN": {
+    "name": "Van",
+    "shortName": "Van",
+    "icon": "vehicle_van.png",
+    "vehicle": {
+      "year": [
+        0,
+        -41
+      ],
+      "colors": [
+        "RED",
+        "WHITE",
+        "BLUE",
+        "TAN",
+        "BLACK"
+      ],
+      "driveBonus": {
+        "base": 2,
+        "skillFactor": 1,
+        "softLimit": 4,
+        "hardLimit": 7
+      },
+      "dodgeBonus": {
+        "base": 0,
+        "skillFactor": 1,
+        "softLimit": 0,
+        "hardLimit": 6
+      },
+      "attackBonus": {
+        "driver": -4,
+        "passenger": 3
+      },
+      "armor": [
+        "6-9",
+        "3-5",
+        95
+      ],
+      "stealing": {
+        "difficulty": 2,
+        "juice": 0,
+        "heat": 0,
+        "senseAlarm": 1,
+        "touchAlarm": 10
+      }
+    },
+    "loot": {
+      "fenceValue": 0,
+      "flags": []
+    }
+  }
+}

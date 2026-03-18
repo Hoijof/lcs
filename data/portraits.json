@@ -1,0 +1,1202 @@
+[
+  {
+    "idName": "EYE_1",
+    "class": "EYE",
+    "imagesets": [
+      {
+        "image": "EYE_1.png",
+        "mask": "EYE_1_MASK.png"
+      }
+    ],
+    "accessories": [
+      {
+        "idName": "FACE_TATTOO_TRIBAL",
+        "imagesets": [
+          {
+            "image": "FACE_TATTOO_TRIBAL.png",
+            "image2": "BLANK.png"
+          },
+          {
+            "image": "BLANK.png",
+            "image2": "FACE_TATTOO_TRIBAL.png"
+          }
+        ],
+        "extraFlags": [
+          "FACE_TATTOO"
+        ]
+      },
+      {
+        "idName": "FACE_TATTOO_TEARDROP",
+        "imagesets": [
+          {
+            "image": "EYE_TEARDROP_TATTOO.png",
+            "image2": "BLANK.png"
+          },
+          {
+            "image": "EYE_TEARDROP_TATTOO_2.png",
+            "image2": "BLANK.png"
+          }
+        ],
+        "flags": [
+          "PRISON"
+        ],
+        "extraFlags": [
+          "FACE_TATTOO",
+          "GANG_TATTOO"
+        ]
+      },
+      {
+        "idName": "FACE_TATTOO_THUGLIFE",
+        "imagesets": [
+          {
+            "image": "EYE_TATTOO_THUG.png",
+            "image2": "EYE_TATTOO_LIFE.png"
+          }
+        ],
+        "flags": [
+          "PRISON"
+        ],
+        "extraFlags": [
+          "GANG_TATTOO"
+        ]
+      },
+      {
+        "idName": "MONACLE",
+        "imagesets": [
+          {
+            "image": "EYE_MONACLE.png",
+            "image2": "BLANK.png"
+          },
+          {
+            "image": "BLANK.png",
+            "image2": "EYE_MONACLE.png"
+          }
+        ],
+        "flags": [
+          "NON_LIBERAL",
+          "NOT_YOUNG"
+        ],
+        "extraFlags": [
+          "RICH"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "EYE_2",
+    "class": "EYE",
+    "imagesets": [
+      {
+        "image": "EYE_2.png",
+        "mask": "EYE_2_MASK.png"
+      }
+    ],
+    "accessories": [
+      {
+        "idName": "FACE_TATTOO_TRIBAL",
+        "imagesets": [
+          {
+            "image": "FACE_TATTOO_TRIBAL.png",
+            "image2": "BLANK.png"
+          },
+          {
+            "image": "BLANK.png",
+            "image2": "FACE_TATTOO_TRIBAL.png"
+          }
+        ],
+        "extraFlags": [
+          "FACE_TATTOO"
+        ]
+      },
+      {
+        "idName": "FACE_TATTOO_TEARDROP",
+        "imagesets": [
+          {
+            "image": "EYE_TEARDROP_TATTOO.png",
+            "image2": "BLANK.png"
+          },
+          {
+            "image": "EYE_TEARDROP_TATTOO_2.png",
+            "image2": "BLANK.png"
+          }
+        ],
+        "flags": [
+          "PRISON"
+        ],
+        "extraFlags": [
+          "FACE_TATTOO",
+          "GANG_TATTOO"
+        ]
+      },
+      {
+        "idName": "FACE_TATTOO_THUGLIFE",
+        "imagesets": [
+          {
+            "image": "EYE_TATTOO_THUG.png",
+            "image2": "EYE_TATTOO_LIFE.png"
+          }
+        ],
+        "flags": [
+          "PRISON"
+        ],
+        "extraFlags": [
+          "GANG_TATTOO"
+        ]
+      },
+      {
+        "idName": "MONACLE",
+        "imagesets": [
+          {
+            "image": "EYE_MONACLE.png",
+            "image2": "BLANK.png"
+          },
+          {
+            "image": "BLANK.png",
+            "image2": "EYE_MONACLE.png"
+          }
+        ],
+        "flags": [
+          "NON_LIBERAL",
+          "NOT_YOUNG"
+        ],
+        "extraFlags": [
+          "RICH",
+          "~ACCESSORY_GLASSES_1",
+          "~ACCESSORY_GLASSES_2",
+          "~ACCESSORY_GLASSES_AVIATOR"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "EYEBROW_1",
+    "class": "EYEBROW",
+    "imagesets": [
+      {
+        "image": "EYEBROW_1.png"
+      }
+    ],
+    "accessories": [
+      {
+        "idName": "ACCESSORY_1",
+        "imagesets": [
+          {
+            "image": "EYEBROW_1_ACCESSORY_1.png",
+            "image2": "BLANK.png"
+          },
+          {
+            "image": "BLANK.png",
+            "image2": "EYEBROW_1_ACCESSORY_1.png"
+          }
+        ],
+        "extraFlags": [
+          "PUNK"
+        ]
+      },
+      {
+        "idName": "ACCESSORY_1_LIB",
+        "imagesets": [
+          {
+            "image": "EYEBROW_1_ACCESSORY_1.png",
+            "image2": "BLANK.png"
+          },
+          {
+            "image": "BLANK.png",
+            "image2": "EYEBROW_1_ACCESSORY_1.png"
+          }
+        ],
+        "flags": [
+          "LIBERAL_ONLY",
+          "NOT_OLD"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "EYEBROW_2",
+    "class": "EYEBROW",
+    "imagesets": [
+      {
+        "image": "EYEBROW_2.png"
+      }
+    ],
+    "accessories": [
+      {
+        "idName": "ACCESSORY_1",
+        "imagesets": [
+          {
+            "image": "EYEBROW_2_ACCESSORY_1.png",
+            "image2": "BLANK.png"
+          },
+          {
+            "image": "BLANK.png",
+            "image2": "EYEBROW_2_ACCESSORY_1.png"
+          }
+        ],
+        "extraFlags": [
+          "PUNK"
+        ]
+      },
+      {
+        "idName": "ACCESSORY_1_LIB",
+        "imagesets": [
+          {
+            "image": "EYEBROW_2_ACCESSORY_1.png",
+            "image2": "BLANK.png"
+          },
+          {
+            "image": "BLANK.png",
+            "image2": "EYEBROW_2_ACCESSORY_1.png"
+          }
+        ],
+        "flags": [
+          "LIBERAL_ONLY",
+          "NOT_OLD"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "NOSE_1",
+    "class": "NOSE",
+    "imagesets": [
+      {
+        "image": "NOSE_1.png"
+      }
+    ],
+    "accessories": [
+      {
+        "idName": "NOSE_STUD",
+        "imagesets": [
+          {
+            "image": "NOSE_2_STUD.png"
+          },
+          {
+            "image": "NOSE_2_STUD_2.png"
+          }
+        ],
+        "flags": [
+          "FEMININE"
+        ],
+        "extraFlags": [
+          "PUNK"
+        ]
+      },
+      {
+        "idName": "NOSE_STUD_LIB",
+        "imagesets": [
+          {
+            "image": "NOSE_2_STUD.png"
+          },
+          {
+            "image": "NOSE_2_STUD_2.png"
+          }
+        ],
+        "flags": [
+          "LIBERAL_ONLY",
+          "NOT_OLD"
+        ]
+      },
+      {
+        "idName": "NOSE_RING",
+        "imagesets": [
+          {
+            "image": "NOSE_1_RING.png"
+          },
+          {
+            "image": "NOSE_1_RING_2.png"
+          }
+        ],
+        "extraFlags": [
+          "PUNK"
+        ]
+      },
+      {
+        "idName": "NOSE_RING_LIB",
+        "imagesets": [
+          {
+            "image": "NOSE_1_RING.png"
+          },
+          {
+            "image": "NOSE_1_RING_2.png"
+          }
+        ],
+        "flags": [
+          "LIBERAL_ONLY",
+          "NOT_OLD"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "NOSE_2",
+    "class": "NOSE",
+    "imagesets": [
+      {
+        "image": "NOSE_2.png"
+      }
+    ],
+    "accessories": [
+      {
+        "idName": "NOSE_2_STUD",
+        "imagesets": [
+          {
+            "image": "NOSE_2_STUD.png"
+          },
+          {
+            "image": "NOSE_2_STUD_2.png"
+          }
+        ],
+        "flags": [
+          "FEMININE"
+        ],
+        "extraFlags": [
+          "PUNK"
+        ]
+      },
+      {
+        "idName": "NOSE_2_STUD_LIB",
+        "imagesets": [
+          {
+            "image": "NOSE_2_STUD.png"
+          },
+          {
+            "image": "NOSE_2_STUD_2.png"
+          }
+        ]
+      },
+      {
+        "idName": "NOSE_2_BULLRING",
+        "imagesets": [
+          {
+            "image": "NOSE_2_BULLRING.png"
+          }
+        ],
+        "extraFlags": [
+          "PUNK"
+        ]
+      },
+      {
+        "idName": "NOSE_2_BULLRING_LIB",
+        "imagesets": [
+          {
+            "image": "NOSE_2_BULLRING.png"
+          }
+        ],
+        "flags": [
+          "LIBERAL_ONLY",
+          "NOT_OLD"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "MOUTH_1",
+    "class": "MOUTH",
+    "imagesets": [
+      {
+        "image": "MOUTH_1.png"
+      }
+    ],
+    "accessories": [
+      {
+        "idName": "LIPSTICK_PLAIN",
+        "imagesets": [
+          {
+            "image": "MOUTH_1_LIPSTICK_RED.png"
+          }
+        ],
+        "flags": [
+          "FEMININE"
+        ],
+        "extraFlags": [
+          "!DEATHSQUAD"
+        ]
+      },
+      {
+        "idName": "LIPSTICK_EXOTIC",
+        "weight": 10,
+        "imagesets": [
+          {
+            "image": "MOUTH_1_LIPSTICK_PURPLE.png"
+          },
+          {
+            "image": "MOUTH_1_LIPSTICK_BLUE.png"
+          },
+          {
+            "image": "MOUTH_1_LIPSTICK_BLACK.png"
+          }
+        ],
+        "flags": [
+          "FEMININE",
+          "LIBERAL_ONLY"
+        ]
+      },
+      {
+        "idName": "LIPSTICK_EXOTIC_PUNK",
+        "weight": 10,
+        "imagesets": [
+          {
+            "image": "MOUTH_1_LIPSTICK_PURPLE.png"
+          },
+          {
+            "image": "MOUTH_1_LIPSTICK_BLUE.png"
+          },
+          {
+            "image": "MOUTH_1_LIPSTICK_BLACK.png"
+          }
+        ],
+        "flags": [
+          "FEMININE"
+        ],
+        "extraFlags": [
+          "PUNK"
+        ]
+      },
+      {
+        "idName": "LIPSTICK_BLACK",
+        "imagesets": [
+          {
+            "image": "MOUTH_1_LIPSTICK_BLACK.png"
+          }
+        ],
+        "extraFlags": [
+          "DEATHSQUAD"
+        ]
+      },
+      {
+        "idName": "BEAUTY_MARK",
+        "imagesets": [
+          {
+            "image": "MOUTH_BEAUTY_MARK.png"
+          }
+        ],
+        "flags": [
+          "FEMININE"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "MOUTH_2",
+    "class": "MOUTH",
+    "imagesets": [
+      {
+        "image": "MOUTH_2.png"
+      }
+    ],
+    "flags": [
+      "FEMININE"
+    ],
+    "accessories": [
+      {
+        "idName": "LIPSTICK_PLAIN",
+        "imagesets": [
+          {
+            "image": "MOUTH_2_LIPSTICK_RED.png"
+          }
+        ],
+        "extraFlags": [
+          "!DEATHSQUAD"
+        ]
+      },
+      {
+        "idName": "LIPSTICK_EXOTIC",
+        "weight": 10,
+        "imagesets": [
+          {
+            "image": "MOUTH_2_LIPSTICK_PURPLE.png"
+          },
+          {
+            "image": "MOUTH_2_LIPSTICK_BLUE.png"
+          },
+          {
+            "image": "MOUTH_2_LIPSTICK_BLACK.png"
+          }
+        ],
+        "flags": [
+          "LIBERAL_ONLY"
+        ]
+      },
+      {
+        "idName": "LIPSTICK_EXOTIC_PUNK",
+        "weight": 10,
+        "imagesets": [
+          {
+            "image": "MOUTH_2_LIPSTICK_PURPLE.png"
+          },
+          {
+            "image": "MOUTH_2_LIPSTICK_BLUE.png"
+          },
+          {
+            "image": "MOUTH_2_LIPSTICK_BLACK.png"
+          }
+        ],
+        "extraFlags": [
+          "PUNK"
+        ]
+      },
+      {
+        "idName": "LIPSTICK_BLACK",
+        "imagesets": [
+          {
+            "image": "MOUTH_2_LIPSTICK_BLACK.png"
+          }
+        ],
+        "extraFlags": [
+          "DEATHSQUAD"
+        ]
+      },
+      {
+        "idName": "BEAUTY_MARK",
+        "imagesets": [
+          {
+            "image": "MOUTH_BEAUTY_MARK.png"
+          }
+        ],
+        "flags": [
+          "FEMININE"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "JAW_1",
+    "class": "JAW",
+    "imagesets": [
+      {
+        "image": "JAW_1.png",
+        "mask": "JAW_1_MASK.png"
+      }
+    ],
+    "flags": [
+      "FEMININE"
+    ]
+  },
+  {
+    "idName": "JAW_2",
+    "class": "JAW",
+    "imagesets": [
+      {
+        "image": "JAW_2.png",
+        "mask": "JAW_2_MASK.png"
+      }
+    ],
+    "flags": [
+      "MASCULINE"
+    ]
+  },
+  {
+    "idName": "JAW_3",
+    "class": "JAW",
+    "imagesets": [
+      {
+        "image": "JAW_3.png",
+        "mask": "JAW_3_MASK.png"
+      }
+    ]
+  },
+  {
+    "idName": "EAR_1",
+    "class": "EAR",
+    "imagesets": [
+      {
+        "image": "EAR_1.png"
+      }
+    ],
+    "accessories": [
+      {
+        "idName": "HOOP_EARRING",
+        "imagesets": [
+          {
+            "image": "EAR_1_HOOP_EARRING.png"
+          }
+        ],
+        "flags": [
+          "FEMININE"
+        ]
+      },
+      {
+        "idName": "MULTI_PIERCING",
+        "imagesets": [
+          {
+            "image": "BLANK.png",
+            "image2": "EAR_1_MULTI.png"
+          },
+          {
+            "image": "EAR_1_MULTI.png",
+            "image2": "BLANK.png"
+          },
+          {
+            "image": "EAR_1_MULTI.png"
+          }
+        ],
+        "extraFlags": [
+          "PUNK"
+        ]
+      },
+      {
+        "idName": "MULTI_PIERCING_LIB",
+        "imagesets": [
+          {
+            "image": "BLANK.png",
+            "image2": "EAR_1_MULTI.png"
+          },
+          {
+            "image": "EAR_1_MULTI.png",
+            "image2": "BLANK.png"
+          }
+        ],
+        "flags": [
+          "LIBERAL_ONLY",
+          "NOT_OLD"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "HAIR_1",
+    "class": "HAIR",
+    "imagesets": [
+      {
+        "image": "HAIR_1.png"
+      }
+    ],
+    "accessories": [
+      {
+        "idName": "DYE_FULL",
+        "weight": 10,
+        "imagesets": [
+          {
+            "image": "HAIR_1.png"
+          }
+        ],
+        "flags": [
+          "DYE",
+          "LIBERAL_ONLY",
+          "NOT_OLD"
+        ]
+      },
+      {
+        "idName": "DYE_FULL_PUNK",
+        "weight": 10,
+        "imagesets": [
+          {
+            "image": "HAIR_1.png"
+          }
+        ],
+        "flags": [
+          "DYE"
+        ],
+        "extraFlags": [
+          "PUNK"
+        ]
+      },
+      {
+        "idName": "HIPPIE_HEADBAND",
+        "imagesets": [
+          {
+            "image": "HAIR_HIPPIE_HEADBAND.png"
+          }
+        ],
+        "extraFlags": [
+          "HIPPIE"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "HAIR_1_FEMININE",
+    "class": "HAIR",
+    "imagesets": [
+      {
+        "image": "HAIR_1.png",
+        "image2": "HAIR_1_BACK.png"
+      }
+    ],
+    "flags": [
+      "FEMININE"
+    ],
+    "accessories": [
+      {
+        "idName": "DYE_FULL",
+        "weight": 10,
+        "imagesets": [
+          {
+            "image": "HAIR_1.png",
+            "image2": "HAIR_1_BACK.png"
+          }
+        ],
+        "flags": [
+          "DYE",
+          "LIBERAL_ONLY",
+          "NOT_OLD"
+        ]
+      },
+      {
+        "idName": "DYE_FULL_PUNK",
+        "weight": 10,
+        "imagesets": [
+          {
+            "image": "HAIR_1.png",
+            "image2": "HAIR_1_BACK.png"
+          }
+        ],
+        "flags": [
+          "DYE"
+        ],
+        "extraFlags": [
+          "PUNK"
+        ]
+      },
+      {
+        "idName": "HIPPIE_HEADBAND",
+        "imagesets": [
+          {
+            "image": "HAIR_HIPPIE_HEADBAND.png"
+          }
+        ],
+        "extraFlags": [
+          "HIPPIE"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "HAIR_2",
+    "class": "HAIR",
+    "imagesets": [
+      {
+        "image": "HAIR_2.png"
+      }
+    ],
+    "accessories": [
+      {
+        "idName": "DYE_FULL",
+        "weight": 10,
+        "imagesets": [
+          {
+            "image": "HAIR_2.png"
+          }
+        ],
+        "flags": [
+          "DYE",
+          "LIBERAL_ONLY",
+          "NOT_OLD"
+        ]
+      },
+      {
+        "idName": "DYE_FULL_PUNK",
+        "weight": 10,
+        "imagesets": [
+          {
+            "image": "HAIR_2.png"
+          }
+        ],
+        "flags": [
+          "DYE"
+        ],
+        "extraFlags": [
+          "PUNK"
+        ]
+      },
+      {
+        "idName": "HIPPIE_HEADBAND",
+        "imagesets": [
+          {
+            "image": "HAIR_2_HIPPIE_HEADBAND.png"
+          }
+        ],
+        "extraFlags": [
+          "HIPPIE"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "HAIR_2_FEMININE",
+    "class": "HAIR",
+    "imagesets": [
+      {
+        "image": "HAIR_2.png",
+        "image2": "HAIR_2_BACK.png"
+      }
+    ],
+    "flags": [
+      "FEMININE"
+    ],
+    "accessories": [
+      {
+        "idName": "DYE_FULL",
+        "weight": 10,
+        "imagesets": [
+          {
+            "image": "HAIR_2.png",
+            "image2": "HAIR_2_BACK.png"
+          }
+        ],
+        "flags": [
+          "DYE",
+          "LIBERAL_ONLY",
+          "NOT_OLD"
+        ]
+      },
+      {
+        "idName": "DYE_FULL_PUNK",
+        "weight": 10,
+        "imagesets": [
+          {
+            "image": "HAIR_2.png",
+            "image2": "HAIR_2_BACK.png"
+          }
+        ],
+        "flags": [
+          "DYE"
+        ],
+        "extraFlags": [
+          "PUNK"
+        ]
+      },
+      {
+        "idName": "HIPPIE_HEADBAND",
+        "imagesets": [
+          {
+            "image": "HAIR_2_HIPPIE_HEADBAND.png"
+          }
+        ],
+        "extraFlags": [
+          "HIPPIE"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "HAIR_3",
+    "class": "HAIR",
+    "weight": 10,
+    "imagesets": [
+      {
+        "image": "HAIR_3.png"
+      },
+      {
+        "image": "HAIR_3.png",
+        "image2": "HAIR_2_BACK.png"
+      }
+    ],
+    "flags": [
+      "NON_CONSERVATIVE",
+      "FEMININE",
+      "YOUNG_ONLY"
+    ],
+    "accessories": [
+      {
+        "idName": "DYE_FRINGE",
+        "imagesets": [
+          {
+            "image": "HAIR_3_DYE.png"
+          }
+        ],
+        "flags": [
+          "DYE"
+        ]
+      },
+      {
+        "idName": "HIPPIE_HEADBAND",
+        "imagesets": [
+          {
+            "image": "HAIR_3_HIPPIE_HEADBAND.png"
+          }
+        ],
+        "extraFlags": [
+          "HIPPIE"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "HAIR_3_LIB",
+    "class": "HAIR",
+    "weight": 10,
+    "imagesets": [
+      {
+        "image": "HAIR_3.png"
+      }
+    ],
+    "flags": [
+      "LIBERAL_ONLY",
+      "NOT_OLD"
+    ],
+    "accessories": [
+      {
+        "idName": "DYE_FRINGE",
+        "imagesets": [
+          {
+            "image": "HAIR_3_DYE.png"
+          }
+        ],
+        "flags": [
+          "DYE"
+        ]
+      },
+      {
+        "idName": "HIPPIE_HEADBAND",
+        "imagesets": [
+          {
+            "image": "HAIR_3_HIPPIE_HEADBAND.png"
+          }
+        ],
+        "extraFlags": [
+          "HIPPIE"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "HAIR_4",
+    "class": "HAIR",
+    "weight": 10,
+    "imagesets": [
+      {
+        "image": "HAIR_4.png"
+      }
+    ],
+    "flags": [
+      "NOT_OLD",
+      "MASCULINE"
+    ],
+    "extraFlags": [
+      "!RICH"
+    ],
+    "accessories": [
+      {
+        "idName": "HIPPIE_HEADBAND",
+        "imagesets": [
+          {
+            "image": "HAIR_HIPPIE_HEADBAND.png"
+          }
+        ],
+        "extraFlags": [
+          "HIPPIE"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "HAIR_4_LIB",
+    "class": "HAIR",
+    "weight": 10,
+    "imagesets": [
+      {
+        "image": "HAIR_4.png"
+      }
+    ],
+    "flags": [
+      "NOT_OLD",
+      "LIBERAL_ONLY"
+    ],
+    "accessories": [
+      {
+        "idName": "HIPPIE_HEADBAND",
+        "imagesets": [
+          {
+            "image": "HAIR_HIPPIE_HEADBAND.png"
+          }
+        ],
+        "extraFlags": [
+          "HIPPIE"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "HAIR_5",
+    "class": "HAIR",
+    "imagesets": [
+      {
+        "image": "HAIR_5.png"
+      }
+    ],
+    "flags": [
+      "MASCULINE",
+      "NOT_YOUNG"
+    ],
+    "accessories": [
+      {
+        "idName": "HIPPIE_HEADBAND",
+        "imagesets": [
+          {
+            "image": "HAIR_HIPPIE_HEADBAND.png"
+          }
+        ],
+        "extraFlags": [
+          "HIPPIE"
+        ]
+      }
+    ]
+  },
+  {
+    "idName": "HAIR_FACIAL_1",
+    "class": "HAIR_FACIAL",
+    "imagesets": [
+      {
+        "image": "HAIR_FACIAL_1.png"
+      }
+    ]
+  },
+  {
+    "idName": "HAIR_FACIAL_1_BEARD",
+    "class": "HAIR_FACIAL",
+    "imagesets": [
+      {
+        "image": "HAIR_FACIAL_1.png",
+        "image2": "HAIR_FACIAL_1_BEARD.png"
+      }
+    ],
+    "extraFlags": [
+      "!COP"
+    ]
+  },
+  {
+    "idName": "ACCESSORY_NECKALCE_1",
+    "class": "NECK_ACCESSORY",
+    "imagesets": [
+      {
+        "image": "ACCESSORY_NECKLACE_1.png"
+      }
+    ],
+    "flags": [
+      "FEMININE"
+    ],
+    "extraFlags": [
+      "RICH"
+    ]
+  },
+  {
+    "idName": "ACCESSORY_NECK_TATTOO_CROSS",
+    "class": "NECK_ACCESSORY",
+    "imagesets": [
+      {
+        "image": "ACCESSORY_NECK_TATTOO_CROSS.png"
+      }
+    ],
+    "flags": [
+      "PRISON"
+    ],
+    "extraFlags": [
+      "GANG_TATTOO"
+    ]
+  },
+  {
+    "idName": "ACCESSORY_GLASSES_1",
+    "class": "FACE_ACCESSORY",
+    "imagesets": [
+      {
+        "image": "ACCESSORY_GLASSES_1_BLACK.png"
+      },
+      {
+        "image": "ACCESSORY_GLASSES_1_RED.png"
+      },
+      {
+        "image": "ACCESSORY_GLASSES_1_BLUE.png"
+      },
+      {
+        "image": "ACCESSORY_GLASSES_1_WHITE.png"
+      }
+    ],
+    "extraFlags": [
+      "NERD",
+      "~MONACLE"
+    ]
+  },
+  {
+    "idName": "ACCESSORY_GLASSES_2",
+    "class": "FACE_ACCESSORY",
+    "imagesets": [
+      {
+        "image": "ACCESSORY_GLASSES_2.png"
+      }
+    ],
+    "extraFlags": [
+      "!PUNK",
+      "!COP",
+      "!DEATHSQUAD",
+      "~MONACLE"
+    ]
+  },
+  {
+    "idName": "ACCESSORY_GLASSES_AVIATOR",
+    "class": "FACE_ACCESSORY",
+    "imagesets": [
+      {
+        "image": "ACCESSORY_GLASSES_AVIATOR.png"
+      }
+    ],
+    "extraFlags": [
+      "COP",
+      "~MONACLE"
+    ]
+  },
+  {
+    "idName": "ACCESSORY_FACE_DEATHSQUAD",
+    "class": "FACE_ACCESSORY",
+    "imagesets": [
+      {
+        "image": "ACCESSORY_FACE_DEATHSQUAD.png"
+      }
+    ],
+    "extraFlags": [
+      "DEATHSQUAD"
+    ]
+  },
+  {
+    "idName": "ACCESSORY_FACE_GLASSES_HIPPIE",
+    "class": "FACE_ACCESSORY",
+    "imagesets": [
+      {
+        "image": "ACCESSORY_GLASSES_HIPPIE.png"
+      }
+    ],
+    "flags": [
+      "NON_CONSERVATIVE"
+    ]
+  },
+  {
+    "idName": "FRECKLES",
+    "class": "FACE_ACCESSORY",
+    "imagesets": [
+      {
+        "image": "FACE_FRECKLES.png"
+      }
+    ]
+  },
+  {
+    "idName": "SCAR_CHEEK",
+    "class": "SCAR",
+    "imagesets": [
+      {
+        "image": "SCAR_CHEEK_1.png"
+      },
+      {
+        "image": "SCAR_CHEEK_2.png"
+      },
+      {
+        "image": "SCAR_CHEEK_3.png"
+      }
+    ]
+  },
+  {
+    "idName": "SCAR_NOSE",
+    "class": "SCAR",
+    "imagesets": [
+      {
+        "image": "SCAR_NOSE_1.png"
+      },
+      {
+        "image": "SCAR_NOSE_2.png"
+      },
+      {
+        "image": "SCAR_NOSE_3.png"
+      }
+    ]
+  }
+]

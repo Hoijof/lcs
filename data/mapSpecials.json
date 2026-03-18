@@ -1,0 +1,174 @@
+{
+  "LAB_COSMETICS_CAGEDANIMALS": {
+    "interact": {
+      "prompt": {
+        "text": "You see fluffy white rabbits in a locked cage.\\nFree them?",
+        "skillcheck": {
+          "type": "SECURITY",
+          "difficulty": "VERYEASY",
+          "effect": {
+            "juice": "3,100",
+            "suspiciontime": "20-29",
+            "story": "FREE_RABBITS",
+            "crime": [
+              "VANDALISM"
+            ],
+            "sitecrime": 1
+          }
+        }
+      }
+    }
+  },
+  "LAB_GENETIC_CAGEDANIMALS": {
+    "interact": {
+      "prompt": {
+        "text": "You see horrible misshapen creatures in a sealed cage.\\nFree them?",
+        "skillcheck": {
+          "type": "SECURITY",
+          "difficulty": "AVERAGE",
+          "effect": [
+            {
+              "juice": "5,200",
+              "suspiciontime": "20-29",
+              "story": "FREE_BEASTS",
+              "crime": [
+                "VANDALISM"
+              ],
+              "sitecrime": 1
+            },
+            {
+              "logtext": "Uh, maybe that idea was Conservative in retrospect...",
+              "encounter": [
+                {
+                  "count": "1-6",
+                  "creature": "GENETIC"
+                }
+              ],
+              "@_chance": "50"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "POLICESTATION_LOCKUP": {
+    "interact": {
+      "prompt": {
+        "text": "You see prisoners in the detention room.\\nFree them?",
+        "skillcheck": {
+          "type": "SECURITY",
+          "difficulty": "FORMIDABLE",
+          "effect": {
+            "juice": "50,1000",
+            "suspiciontime": "20-29",
+            "story": "POLICE_LOCKUP",
+            "crime": [
+              "HELPESCAPE"
+            ],
+            "sitecrime": 22,
+            "special": [
+              "RESCUE_POLICE"
+            ],
+            "encounter": [
+              {
+                "count": "2-9",
+                "creature": "PRISONER"
+              }
+            ]
+          },
+          "faileffect": {
+            "sitecrime": 2,
+            "story": "POLICE_LOCKUP",
+            "crime": [
+              "HELPESCAPE"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "COURTHOUSE_LOCKUP": {
+    "interact": {
+      "prompt": {
+        "text": "You see prisoners in the Courthouse jail.\\nFree them?",
+        "skillcheck": {
+          "type": "SECURITY",
+          "difficulty": "FORMIDABLE",
+          "effect": {
+            "juice": "50,1000",
+            "suspiciontime": "20-29",
+            "story": "COURTHOUSE_LOCKUP",
+            "crime": [
+              "HELPESCAPE"
+            ],
+            "sitecrime": 23,
+            "special": [
+              "RESCUE_COURTHOUSE"
+            ],
+            "encounter": [
+              {
+                "count": "2-9",
+                "creature": "PRISONER"
+              }
+            ]
+          },
+          "faileffect": {
+            "sitecrime": 3,
+            "story": "COURTHOUSE_LOCKUP",
+            "crime": [
+              "HELPESCAPE"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "COURTHOUSE_JURYROOM": {
+    "entry": {
+      "effect": {
+        "logtext": "It appears as if this room has been vacated in a hurry.",
+        "@_condition": "VAR:alarmTriggered:=:true"
+      },
+      "prompt": {
+        "text": "You've found a Jury in deliberations!\\nAttempt to influence them?",
+        "skillcheck": {
+          "type": "INFLUENCE_JURY"
+        },
+        "@_condition": "VAR:alarmTriggered:=:true"
+      }
+    }
+  },
+  "PRISON_CONTROL": {},
+  "PRISON_CONTROL_LOW": {},
+  "PRISON_CONTROL_MEDIUM": {},
+  "PRISON_CONTROL_HIGH": {},
+  "INTEL_SUPERCOMPUTER": {},
+  "SWEATSHOP_EQUIPMENT": {},
+  "POLLUTER_EQUIPMENT": {},
+  "NUCLEAR_ONOFF": {},
+  "HOUSE_PHOTOS": {},
+  "HOUSE_CEO": {},
+  "CORPORATE_FILES": {},
+  "RADIO_BROADCASTSTUDIO": {},
+  "NEWS_BROADCASTSTUDIO": {},
+  "APARTMENT_LANDLORD": {},
+  "SIGN_ONE": {},
+  "RESTAURANT_TABLE": {},
+  "CAFE_COMPUTER": {},
+  "PARK_BENCH": {},
+  "STAIRS_UP": {},
+  "STAIRS_DOWN": {},
+  "CLUB_BOUNCER": {},
+  "CLUB_BOUNCER_SECONDVISIT": {},
+  "ARMORY": {},
+  "DISPLAY_CASE": {},
+  "SIGN_TWO": {},
+  "SIGN_THREE": {},
+  "SECURITY_CHECKPOINT": {},
+  "SECURITY_METALDETECTORS": {},
+  "SECURITY_SECONDVISIT": {},
+  "BANK_VAULT": {},
+  "BANK_TELLER": {},
+  "BANK_MONEY": {},
+  "CCS_BOSS": {}
+}

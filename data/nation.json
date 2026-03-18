@@ -1,0 +1,610 @@
+{
+  "name": "United States of America",
+  "shortName": "USA",
+  "adjective": "American",
+  "capital": "Washington D.C.",
+  "supremeCourtSeats": 9,
+  "parties": {
+    "ARCHCONSERVATIVE": "$$ U.S.A. Flag Eagle $$",
+    "CONSERVATIVE": "Conservative",
+    "MODERATE": "Moderate",
+    "LIBERAL": "Liberal",
+    "ELITE_LIBERAL": "Progressive Elite Social Liberal"
+  },
+  "states": [
+    {
+      "name": "Alabama",
+      "shortName": "AL",
+      "congress": 7,
+      "electoralVotes": 9,
+      "alignment": -3,
+      "population": 48,
+      "voteOrder": 1,
+      "flags": []
+    },
+    {
+      "name": "Alaska",
+      "shortName": "AK",
+      "congress": 1,
+      "electoralVotes": 3,
+      "alignment": -4,
+      "population": 7,
+      "voteOrder": 7,
+      "flags": []
+    },
+    {
+      "name": "Arizona",
+      "shortName": "AZ",
+      "congress": 9,
+      "electoralVotes": 11,
+      "alignment": -2,
+      "population": 64,
+      "voteOrder": 5,
+      "flags": []
+    },
+    {
+      "name": "Arkansas",
+      "shortName": "AR",
+      "congress": 4,
+      "electoralVotes": 6,
+      "alignment": -1,
+      "population": 29,
+      "voteOrder": 4,
+      "flags": []
+    },
+    {
+      "name": "California",
+      "shortName": "CA",
+      "congress": 53,
+      "electoralVotes": 55,
+      "alignment": 4,
+      "population": 373,
+      "voteOrder": 7,
+      "flags": []
+    },
+    {
+      "name": "Colorado",
+      "shortName": "CO",
+      "congress": 7,
+      "electoralVotes": 9,
+      "alignment": 0,
+      "population": 50,
+      "voteOrder": 5,
+      "flags": []
+    },
+    {
+      "name": "Connecticut",
+      "shortName": "CT",
+      "congress": 5,
+      "electoralVotes": 7,
+      "alignment": 3,
+      "population": 36,
+      "voteOrder": 3,
+      "flags": []
+    },
+    {
+      "name": "Delaware",
+      "shortName": "DE",
+      "congress": 1,
+      "electoralVotes": 3,
+      "alignment": 3,
+      "population": 9,
+      "voteOrder": 3,
+      "flags": []
+    },
+    {
+      "name": "Florida",
+      "shortName": "FL",
+      "congress": 27,
+      "electoralVotes": 29,
+      "alignment": 0,
+      "population": 188,
+      "voteOrder": 1,
+      "flags": []
+    },
+    {
+      "name": "Georgia",
+      "shortName": "GA",
+      "congress": 14,
+      "electoralVotes": 16,
+      "alignment": -2,
+      "population": 97,
+      "voteOrder": 1,
+      "flags": []
+    },
+    {
+      "name": "Hawaii",
+      "shortName": "HI",
+      "congress": 2,
+      "electoralVotes": 4,
+      "alignment": 4,
+      "population": 14,
+      "voteOrder": 7,
+      "flags": []
+    },
+    {
+      "name": "Idaho",
+      "shortName": "ID",
+      "congress": 2,
+      "electoralVotes": 4,
+      "alignment": -5,
+      "population": 16,
+      "voteOrder": 6,
+      "flags": []
+    },
+    {
+      "name": "Illinois",
+      "shortName": "IL",
+      "congress": 18,
+      "electoralVotes": 20,
+      "alignment": 4,
+      "population": 128,
+      "voteOrder": 3,
+      "flags": []
+    },
+    {
+      "name": "Indiana",
+      "shortName": "IN",
+      "congress": 9,
+      "electoralVotes": 11,
+      "alignment": -1,
+      "population": 65,
+      "voteOrder": 0,
+      "flags": []
+    },
+    {
+      "name": "Iowa",
+      "shortName": "IA",
+      "congress": 4,
+      "electoralVotes": 6,
+      "alignment": 1,
+      "population": 30,
+      "voteOrder": 6,
+      "flags": []
+    },
+    {
+      "name": "Kansas",
+      "shortName": "KS",
+      "congress": 4,
+      "electoralVotes": 6,
+      "alignment": -3,
+      "population": 29,
+      "voteOrder": 3,
+      "flags": []
+    },
+    {
+      "name": "Kentucky",
+      "shortName": "KY",
+      "congress": 6,
+      "electoralVotes": 8,
+      "alignment": -3,
+      "population": 43,
+      "voteOrder": 0,
+      "flags": []
+    },
+    {
+      "name": "Louisiana",
+      "shortName": "LA",
+      "congress": 6,
+      "electoralVotes": 8,
+      "alignment": -1,
+      "population": 45,
+      "voteOrder": 5,
+      "flags": []
+    },
+    {
+      "name": "Maine",
+      "shortName": "ME",
+      "congress": 2,
+      "electoralVotes": 4,
+      "alignment": 2,
+      "population": 13,
+      "voteOrder": 3,
+      "flags": [
+        "PROPORTIONAL_ELECTORAL_VOTES"
+      ]
+    },
+    {
+      "name": "Maryland",
+      "shortName": "MD",
+      "congress": 8,
+      "electoralVotes": 10,
+      "alignment": 3,
+      "population": 58,
+      "voteOrder": 3,
+      "flags": []
+    },
+    {
+      "name": "Massachusetts",
+      "shortName": "MA",
+      "congress": 9,
+      "electoralVotes": 11,
+      "alignment": 6,
+      "population": 65,
+      "voteOrder": 3,
+      "flags": []
+    },
+    {
+      "name": "Michigan",
+      "shortName": "MI",
+      "congress": 14,
+      "electoralVotes": 16,
+      "alignment": 2,
+      "population": 99,
+      "voteOrder": 3,
+      "flags": []
+    },
+    {
+      "name": "Minnesota",
+      "shortName": "MN",
+      "congress": 8,
+      "electoralVotes": 10,
+      "alignment": 2,
+      "population": 53,
+      "voteOrder": 5,
+      "flags": []
+    },
+    {
+      "name": "Mississippi",
+      "shortName": "MS",
+      "congress": 4,
+      "electoralVotes": 6,
+      "alignment": -4,
+      "population": 30,
+      "voteOrder": 3,
+      "flags": []
+    },
+    {
+      "name": "Missouri",
+      "shortName": "MO",
+      "congress": 8,
+      "electoralVotes": 10,
+      "alignment": -1,
+      "population": 60,
+      "voteOrder": 3,
+      "flags": []
+    },
+    {
+      "name": "Montana",
+      "shortName": "MT",
+      "congress": 1,
+      "electoralVotes": 3,
+      "alignment": -2,
+      "population": 10,
+      "voteOrder": 6,
+      "flags": []
+    },
+    {
+      "name": "Nebraska",
+      "shortName": "NE",
+      "congress": 3,
+      "electoralVotes": 5,
+      "alignment": -3,
+      "population": 18,
+      "voteOrder": 5,
+      "flags": [
+        "PROPORTIONAL_ELECTORAL_VOTES"
+      ]
+    },
+    {
+      "name": "Nevada",
+      "shortName": "NV",
+      "congress": 4,
+      "electoralVotes": 6,
+      "alignment": 0,
+      "population": 27,
+      "voteOrder": 6,
+      "flags": []
+    },
+    {
+      "name": "New Hampshire",
+      "shortName": "NH",
+      "congress": 2,
+      "electoralVotes": 4,
+      "alignment": 1,
+      "population": 13,
+      "voteOrder": 1,
+      "flags": []
+    },
+    {
+      "name": "New Jersey",
+      "shortName": "NJ",
+      "congress": 12,
+      "electoralVotes": 14,
+      "alignment": 3,
+      "population": 88,
+      "voteOrder": 3,
+      "flags": []
+    },
+    {
+      "name": "New Mexico",
+      "shortName": "NM",
+      "congress": 3,
+      "electoralVotes": 5,
+      "alignment": 1,
+      "population": 21,
+      "voteOrder": 5,
+      "flags": []
+    },
+    {
+      "name": "New York",
+      "shortName": "NY",
+      "congress": 27,
+      "electoralVotes": 29,
+      "alignment": 5,
+      "population": 194,
+      "voteOrder": 5,
+      "flags": []
+    },
+    {
+      "name": "North Carolina",
+      "shortName": "NC",
+      "congress": 13,
+      "electoralVotes": 15,
+      "alignment": -1,
+      "population": 95,
+      "voteOrder": 2,
+      "flags": []
+    },
+    {
+      "name": "North Dakota",
+      "shortName": "ND",
+      "congress": 1,
+      "electoralVotes": 3,
+      "alignment": -3,
+      "population": 7,
+      "voteOrder": 3,
+      "flags": []
+    },
+    {
+      "name": "Ohio",
+      "shortName": "OH",
+      "congress": 16,
+      "electoralVotes": 18,
+      "alignment": 0,
+      "population": 115,
+      "voteOrder": 2,
+      "flags": []
+    },
+    {
+      "name": "Oklahoma",
+      "shortName": "OK",
+      "congress": 5,
+      "electoralVotes": 7,
+      "alignment": -4,
+      "population": 38,
+      "voteOrder": 3,
+      "flags": []
+    },
+    {
+      "name": "Oregon",
+      "shortName": "OR",
+      "congress": 5,
+      "electoralVotes": 7,
+      "alignment": 3,
+      "population": 38,
+      "voteOrder": 6,
+      "flags": []
+    },
+    {
+      "name": "Pennsylvania",
+      "shortName": "PA",
+      "congress": 18,
+      "electoralVotes": 20,
+      "alignment": 2,
+      "population": 127,
+      "voteOrder": 3,
+      "flags": []
+    },
+    {
+      "name": "Rhode Island",
+      "shortName": "RI",
+      "congress": 2,
+      "electoralVotes": 4,
+      "alignment": 4,
+      "population": 11,
+      "voteOrder": 3,
+      "flags": []
+    },
+    {
+      "name": "South Carolina",
+      "shortName": "SC",
+      "congress": 7,
+      "electoralVotes": 9,
+      "alignment": -5,
+      "population": 46,
+      "voteOrder": 1,
+      "flags": []
+    },
+    {
+      "name": "South Dakota",
+      "shortName": "SD",
+      "congress": 1,
+      "electoralVotes": 3,
+      "alignment": -3,
+      "population": 8,
+      "voteOrder": 3,
+      "flags": []
+    },
+    {
+      "name": "Tennessee",
+      "shortName": "TN",
+      "congress": 9,
+      "electoralVotes": 11,
+      "alignment": -2,
+      "population": 63,
+      "voteOrder": 3,
+      "flags": []
+    },
+    {
+      "name": "Texas",
+      "shortName": "TX",
+      "congress": 36,
+      "electoralVotes": 38,
+      "alignment": -4,
+      "population": 251,
+      "voteOrder": 3,
+      "flags": []
+    },
+    {
+      "name": "Utah",
+      "shortName": "UT",
+      "congress": 4,
+      "electoralVotes": 6,
+      "alignment": -6,
+      "population": 27,
+      "voteOrder": 6,
+      "flags": []
+    },
+    {
+      "name": "Vermont",
+      "shortName": "VT",
+      "congress": 1,
+      "electoralVotes": 3,
+      "alignment": 5,
+      "population": 6,
+      "voteOrder": 1,
+      "flags": []
+    },
+    {
+      "name": "Virginia",
+      "shortName": "VA",
+      "congress": 11,
+      "electoralVotes": 13,
+      "alignment": 0,
+      "population": 80,
+      "voteOrder": 1,
+      "flags": []
+    },
+    {
+      "name": "Washington",
+      "shortName": "WA",
+      "congress": 10,
+      "electoralVotes": 12,
+      "alignment": 3,
+      "population": 67,
+      "voteOrder": 7,
+      "flags": []
+    },
+    {
+      "name": "West Virginia",
+      "shortName": "WV",
+      "congress": 3,
+      "electoralVotes": 5,
+      "alignment": -2,
+      "population": 19,
+      "voteOrder": 2,
+      "flags": []
+    },
+    {
+      "name": "Wisconsin",
+      "shortName": "WI",
+      "congress": 8,
+      "electoralVotes": 10,
+      "alignment": 2,
+      "population": 57,
+      "voteOrder": 5,
+      "flags": []
+    },
+    {
+      "name": "Wyoming",
+      "shortName": "WY",
+      "congress": 1,
+      "electoralVotes": 3,
+      "alignment": -5,
+      "population": 6,
+      "voteOrder": 5,
+      "flags": []
+    },
+    {
+      "name": "District of Columbia",
+      "shortName": "DC",
+      "congress": 0,
+      "electoralVotes": 3,
+      "alignment": 3,
+      "population": 6,
+      "voteOrder": 3,
+      "flags": [
+        "NONSTATE"
+      ]
+    }
+  ],
+  "cities": [
+    {
+      "idName": "DC",
+      "name": "Washington D.C.",
+      "shortName": "D.C.",
+      "districts": [
+        {
+          "name": "Downtown",
+          "sites": [
+            "RESIDENTIAL_APARTMENT_UPSCALE",
+            "GOVERNMENT_POLICE_STATION",
+            "GOVERNMENT_COURTHOUSE",
+            "BUSINESS_BANK",
+            "GOVERNMENT_FIRE_STATION",
+            "MEDIA_AM_RADIO",
+            "MEDIA_CABLE_NEWS",
+            "BUSINESS_CIGARBAR",
+            "BUSINESS_LATTESTAND",
+            "CCS_BAR"
+          ],
+          "flags": []
+        },
+        {
+          "name": "Commercial District",
+          "sites": [
+            "BUSINESS_DEPTSTORE",
+            "BUSINESS_PAWNSHOP",
+            "BUSINESS_HALLOWEEN",
+            "BUSINESS_CAR_DEALERSHIP"
+          ],
+          "flags": []
+        },
+        {
+          "name": "University District",
+          "sites": [
+            "RESIDENTIAL_APARTMENT",
+            "HOSPITAL_UNIVERSITY",
+            "HOSPITAL_CLINIC",
+            "LABORATORY_GENETIC",
+            "LABORATORY_COSMETICS",
+            "BUSINESS_VEGANCOOP",
+            "BUSINESS_JUICEBAR",
+            "BUSINESS_INTERNETCAFE",
+            "OUTDOOR_PUBLICPARK"
+          ],
+          "flags": []
+        },
+        {
+          "name": "Industrial District",
+          "sites": [
+            "RESIDENTIAL_SHELTER",
+            "INDUSTRY_WAREHOUSE",
+            "RESIDENTIAL_TENEMENT",
+            "INDUSTRY_POLLUTER",
+            "INDUSTRY_SWEATSHOP",
+            "BUSINESS_CRACKHOUSE",
+            "CCS_BOMBSHELTER"
+          ],
+          "flags": []
+        },
+        {
+          "name": "Outskirts",
+          "sites": [
+            "GOVERNMENT_PRISON",
+            "GOVERNMENT_INTELLIGENCEHQ",
+            "INDUSTRY_NUCLEAR",
+            "CORPORATE_HEADQUARTERS",
+            "CORPORATE_HOUSE",
+            "GOVERNMENT_ARMYBASE",
+            "CCS_BUNKER"
+          ],
+          "flags": [
+            "NEED_VEHICLE"
+          ]
+        }
+      ]
+    }
+  ]
+}

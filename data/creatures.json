@@ -1,0 +1,5815 @@
+{
+  "FOUNDER": {
+    "typeName": "Revolutionary",
+    "encounterNames": [
+      "Revolutionary"
+    ],
+    "alignment": "LIBERAL",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [],
+    "armor": null,
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "SUPREME_COURT_CONSERVATIVE": {
+    "typeName": "Judge",
+    "encounterNames": [
+      "Judge"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "WHITEMALEPATRIARCH",
+    "age": "MIDDLEAGED",
+    "species": "HUMAN",
+    "money": [
+      20,
+      60
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "HEART": [
+        1,
+        1
+      ],
+      "INTELLIGENCE": [
+        5,
+        10
+      ],
+      "WISDOM": [
+        10,
+        10
+      ]
+    },
+    "skills": {
+      "LAW": 10,
+      "WRITING": 3
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_GAVEL"
+      },
+      {
+        "type": "WEAPON_NONE"
+      }
+    ],
+    "armor": "ARMOR_BLACKROBE",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      100,
+      150
+    ],
+    "infiltration": [
+      50,
+      80
+    ],
+    "portrait": {
+      "flags": [
+        "RICH"
+      ]
+    }
+  },
+  "SUPREME_COURT_MODERATE": {
+    "typeName": "Judge",
+    "encounterNames": [
+      "Judge"
+    ],
+    "alignment": "MODERATE",
+    "gender": "RANDOM",
+    "age": "MIDDLEAGED",
+    "species": "HUMAN",
+    "money": [
+      20,
+      60
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "INTELLIGENCE": [
+        5,
+        10
+      ]
+    },
+    "skills": {
+      "LAW": 10,
+      "WRITING": 3
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_GAVEL"
+      },
+      {
+        "type": "WEAPON_NONE"
+      }
+    ],
+    "armor": "ARMOR_BLACKROBE",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      100,
+      150
+    ],
+    "infiltration": [
+      50,
+      80
+    ],
+    "portrait": {
+      "flags": [
+        "RICH"
+      ]
+    }
+  },
+  "SUPREME_COURT_LIBERAL": {
+    "typeName": "Judge",
+    "encounterNames": [
+      "Judge"
+    ],
+    "alignment": "LIBERAL",
+    "gender": "RANDOM",
+    "age": "MIDDLEAGED",
+    "species": "HUMAN",
+    "money": [
+      20,
+      60
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "HEART": [
+        10,
+        10
+      ],
+      "INTELLIGENCE": [
+        5,
+        10
+      ]
+    },
+    "skills": {
+      "LAW": 10,
+      "WRITING": 3
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_GAVEL"
+      },
+      {
+        "type": "WEAPON_NONE"
+      }
+    ],
+    "armor": "ARMOR_BLACKROBE",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      100,
+      150
+    ],
+    "infiltration": [
+      50,
+      80
+    ],
+    "portrait": {
+      "flags": [
+        "RICH"
+      ]
+    }
+  },
+  "EXECUTIVE_ARCHCONSERVATIVE": {
+    "typeName": "Politician",
+    "encounterNames": [
+      "Politician"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "WHITEMALEPATRIARCH",
+    "age": "MIDDLEAGED",
+    "species": "HUMAN",
+    "money": [
+      40,
+      80
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "WISDOM": [
+        6,
+        10
+      ]
+    },
+    "skills": {
+      "LAW": 7,
+      "PERSUASION": 8
+    },
+    "weapons": [],
+    "armor": "ARMOR_EXPENSIVESUIT",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      400,
+      800
+    ],
+    "infiltration": [
+      80,
+      95
+    ],
+    "portrait": {
+      "flags": [
+        "RICH"
+      ]
+    }
+  },
+  "EXECUTIVE_CONSERVATIVE": {
+    "typeName": "Politician",
+    "encounterNames": [
+      "Politician"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE",
+    "age": "MIDDLEAGED",
+    "species": "HUMAN",
+    "money": [
+      40,
+      80
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "WISDOM": [
+        6,
+        10
+      ]
+    },
+    "skills": {
+      "LAW": 7,
+      "PERSUASION": 8
+    },
+    "weapons": [],
+    "armor": "ARMOR_EXPENSIVESUIT",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      400,
+      800
+    ],
+    "infiltration": [
+      80,
+      95
+    ],
+    "portrait": {
+      "flags": [
+        "RICH"
+      ]
+    }
+  },
+  "EXECUTIVE_NONCONSERVATIVE": {
+    "typeName": "Politician",
+    "encounterNames": [
+      "Politician"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "MIDDLEAGED",
+    "species": "HUMAN",
+    "money": [
+      40,
+      80
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "LAW": 7,
+      "PERSUASION": 8
+    },
+    "weapons": [],
+    "armor": "ARMOR_EXPENSIVESUIT",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      400,
+      800
+    ],
+    "infiltration": [
+      80,
+      95
+    ],
+    "portrait": {
+      "flags": [
+        "RICH"
+      ]
+    }
+  },
+  "GENERIC": {
+    "typeName": "Unremarkable",
+    "encounterNames": [
+      "Nondescript Individual"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [],
+    "armor": null,
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "JUDGE_CONSERVATIVE": {
+    "typeName": "Judge",
+    "encounterNames": [
+      "Hangin' Judge"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MIDDLEAGED",
+    "species": "HUMAN",
+    "money": [
+      20,
+      60
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "HEART": [
+        1,
+        1
+      ],
+      "INTELLIGENCE": [
+        5,
+        10
+      ],
+      "WISDOM": [
+        10,
+        10
+      ]
+    },
+    "skills": {
+      "LAW": 10,
+      "WRITING": 3
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_REVOLVER_44",
+        "condition": "LAW:GUN_CONTROL:=:-2",
+        "weight": 4,
+        "ammoCount": 4,
+        "clipType": "CLIP_44"
+      },
+      {
+        "type": "WEAPON_GAVEL"
+      },
+      {
+        "type": "WEAPON_NONE"
+      }
+    ],
+    "armor": "ARMOR_BLACKROBE",
+    "flags": [
+      "ARCHCONSERVATIVE",
+      "DEBATE_LAW"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "HARD",
+    "juice": [
+      100,
+      150
+    ],
+    "infiltration": [
+      50,
+      80
+    ],
+    "workLocations": [
+      "GOVERNMENT_COURTHOUSE"
+    ],
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "JUSTICES",
+        "FREE_SPEECH",
+        "INTELLIGENCE",
+        "POLICE",
+        "DEATH_PENALTY",
+        "GUN_CONTROL",
+        "DRUGS"
+      ],
+      "bonusSkills": [
+        "LAW",
+        "WRITING"
+      ],
+      "snoopLoot": [
+        {
+          "item": "LOOT_JUDGEFILES",
+          "condition": "DEATH_PENALTY"
+        }
+      ]
+    }
+  },
+  "POLITICIAN": {
+    "typeName": "Politician",
+    "encounterNames": [
+      "Politician"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MIDDLEAGED",
+    "species": "HUMAN",
+    "money": [
+      40,
+      80
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "WISDOM": [
+        6,
+        10
+      ]
+    },
+    "skills": {
+      "LAW": 7,
+      "PERSUASION": 8
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_EXPENSIVESUIT",
+    "flags": [
+      "DEBATE_POLITICS"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      400,
+      800
+    ],
+    "infiltration": [
+      80,
+      95
+    ],
+    "workLocations": [
+      "GOVERNMENT_COURTHOUSE"
+    ],
+    "portrait": {
+      "flags": [
+        "RICH"
+      ]
+    },
+    "sleeper": {
+      "power": 20,
+      "embezzle": 5000,
+      "views": [],
+      "bonusSkills": [],
+      "snoopLoot": [
+        {
+          "item": "LOOT_SECRETDOCUMENTS",
+          "condition": "PRIVACY"
+        }
+      ]
+    }
+  },
+  "COP": {
+    "typeName": "Police Officer",
+    "encounterNames": [
+      "Police Officer"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        3,
+        10
+      ],
+      "HEALTH": [
+        3,
+        10
+      ],
+      "STRENGTH": [
+        3,
+        10
+      ],
+      "WISDOM": [
+        4,
+        4
+      ]
+    },
+    "skills": {
+      "DRIVING": 2,
+      "PSYCHOLOGY": 3,
+      "PISTOL": 4,
+      "SHOTGUN": 3,
+      "CLUB": 2,
+      "MARTIAL_ARTS": 2
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_SMG_MP5",
+        "condition": "LAW:GUN_CONTROL:=:-2",
+        "weight": 2,
+        "ammoCount": 4,
+        "clipType": "CLIP_SMG"
+      },
+      {
+        "type": "WEAPON_SEMIPISTOL_9MM",
+        "weight": 3,
+        "ammoCount": 4,
+        "clipType": "CLIP_9"
+      },
+      {
+        "type": "WEAPON_SHOTGUN_PUMP",
+        "weight": 2,
+        "ammoCount": 4,
+        "clipType": "CLIP_BUCKSHOT"
+      },
+      {
+        "type": "WEAPON_NIGHTSTICK"
+      }
+    ],
+    "armor": "ARMOR_POLICEARMOR",
+    "flags": [
+      "KIDNAP_RESIST",
+      "SNITCH",
+      "POLICE",
+      "BRAVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      10,
+      60
+    ],
+    "infiltration": [
+      30,
+      60
+    ],
+    "workLocations": [
+      "GOVERNMENT_POLICE_STATION"
+    ],
+    "portrait": {
+      "flags": [
+        "COP",
+        "FORCE_FACE_ACC",
+        "FORCE_FACIAL_HAIR"
+      ]
+    },
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "POLICE",
+        "DRUGS",
+        "TORTURE",
+        "GUN_CONTROL"
+      ],
+      "bonusSkills": [],
+      "snoopLoot": [
+        {
+          "item": "LOOT_POLICERECORDS",
+          "condition": "POLICE"
+        }
+      ]
+    }
+  },
+  "NEGOTIATOR": {
+    "typeName": "Police Negotiator",
+    "encounterNames": [
+      "Police Negotiator"
+    ],
+    "alignment": "MODERATE",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        3,
+        10
+      ],
+      "HEALTH": [
+        3,
+        10
+      ],
+      "STRENGTH": [
+        3,
+        10
+      ],
+      "HEART": [
+        4,
+        4
+      ]
+    },
+    "skills": {
+      "PISTOL": 3,
+      "PERSUASION": 4
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_MEGAPHONE"
+      }
+    ],
+    "armor": "ARMOR_POLICEARMOR",
+    "flags": [
+      "KIDNAP_RESIST",
+      "SNITCH",
+      "POLICE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      10,
+      60
+    ],
+    "infiltration": [
+      30,
+      60
+    ],
+    "workLocations": [
+      "GOVERNMENT_POLICE_STATION"
+    ],
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "POLICE",
+        "DRUGS",
+        "TORTURE",
+        "GUN_CONTROL"
+      ],
+      "bonusSkills": []
+    }
+  },
+  "GANGUNIT": {
+    "typeName": "Police Gang Unit",
+    "encounterNames": [
+      "Police Gang Unit"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "YOUNGADULT",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        3,
+        10
+      ],
+      "HEALTH": [
+        3,
+        10
+      ],
+      "STRENGTH": [
+        3,
+        10
+      ],
+      "WISDOM": [
+        5,
+        10
+      ]
+    },
+    "skills": {
+      "DRIVING": 2,
+      "MARTIAL_ARTS": 2,
+      "PISTOL": 4,
+      "PSYCHOLOGY": 5,
+      "RIFLE": 3,
+      "SHOTGUN": 3
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_SMG_MP5",
+        "ammoCount": 4,
+        "clipType": "CLIP_SMG"
+      },
+      {
+        "type": "WEAPON_SHOTGUN_PUMP",
+        "ammoCount": 4,
+        "clipType": "CLIP_BUCKSHOT"
+      },
+      {
+        "type": "WEAPON_SEMIPISTOL_9MM",
+        "ammoCount": 4,
+        "clipType": "CLIP_9"
+      }
+    ],
+    "armor": "ARMOR_POLICEARMOR",
+    "flags": [
+      "KIDNAP_RESIST",
+      "SNITCH",
+      "POLICE",
+      "BRAVE",
+      "HARDCORE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      40,
+      90
+    ],
+    "infiltration": [
+      30,
+      60
+    ],
+    "workLocations": [
+      "GOVERNMENT_POLICE_STATION"
+    ],
+    "portrait": {
+      "flags": [
+        "COP",
+        "FORCE_FACE_ACC",
+        "FORCE_FACIAL_HAIR"
+      ]
+    },
+    "sleeper": {
+      "power": 4,
+      "embezzle": 500,
+      "views": [
+        "POLICE",
+        "DRUGS",
+        "TORTURE",
+        "GUN_CONTROL"
+      ],
+      "bonusSkills": [],
+      "snoopLoot": [
+        {
+          "item": "LOOT_POLICERECORDS",
+          "condition": "POLICE"
+        }
+      ]
+    }
+  },
+  "SECURITYGUARD": {
+    "typeName": "Security Guard",
+    "encounterNames": [
+      "Security Guard"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        3,
+        10
+      ],
+      "HEALTH": [
+        3,
+        10
+      ],
+      "STRENGTH": [
+        2,
+        10
+      ]
+    },
+    "skills": {
+      "PISTOL": 3
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_SMG_MP5",
+        "condition": "LAW:GUN_CONTROL:=:-2",
+        "ammoCount": 4,
+        "clipType": "CLIP_SMG"
+      },
+      {
+        "type": "WEAPON_REVOLVER_38",
+        "condition": "LAW:GUN_CONTROL:<:2",
+        "ammoCount": 4,
+        "clipType": "CLIP_38"
+      },
+      {
+        "type": "WEAPON_NIGHTSTICK",
+        "condition": "LAW:GUN_CONTROL:=:2"
+      }
+    ],
+    "armor": "ARMOR_SECURITYUNIFORM",
+    "flags": [],
+    "stealthDifficulty": "AVERAGE",
+    "disguiseDifficulty": "EASY",
+    "infiltration": [
+      0,
+      20
+    ],
+    "workLocations": [
+      "LABORATORY_COSMETICS",
+      "LABORATORY_GENETIC",
+      "GOVERNMENT_COURTHOUSE",
+      "GOVERNMENT_INTELLIGENCEHQ",
+      "INDUSTRY_SWEATSHOP",
+      "INDUSTRY_POLLUTER",
+      "INDUSTRY_NUCLEAR",
+      "CORPORATE_HEADQUARTERS",
+      "CORPORATE_HOUSE",
+      "MEDIA_AM_RADIO",
+      "MEDIA_CABLENEWS",
+      "BUSINESS_CIGARBAR",
+      "BUSINESS_BANK",
+      "RESIDENTIAL_TENEMENT",
+      "RESIDENTIAL_APARTMENT",
+      "RESIDENTIAL_APARTMENT_UPSCALE"
+    ]
+  },
+  "SCIENTIST_LABTECH": {
+    "typeName": "Lab Tech",
+    "encounterNames": [
+      "Lab Tech"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "INTELLIGENCE": [
+        5,
+        10
+      ]
+    },
+    "skills": {
+      "COMPUTERS": 2,
+      "SCIENCE": 6
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      },
+      {
+        "type": "WEAPON_SYRINGE"
+      }
+    ],
+    "armor": "ARMOR_LABCOAT",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "infiltration": [
+      0,
+      30
+    ],
+    "workLocations": [
+      "LABORATORY_COSMETICS",
+      "LABORATORY_GENETIC",
+      "INDUSTRY_NUCLEAR"
+    ],
+    "portrait": {
+      "flags": [
+        "NERD"
+      ]
+    },
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "NUCLEAR_POWER",
+        "ANIMAL_RESEARCH",
+        "GENETICS"
+      ],
+      "bonusSkills": [
+        "SCIENCE"
+      ],
+      "snoopLoot": [
+        {
+          "item": "LOOT_RESEARCHFILES",
+          "condition": "ANIMAL_RESEARCH"
+        }
+      ]
+    }
+  },
+  "CORPORATE_MANAGER": {
+    "typeName": "Corporate Manager",
+    "encounterNames": [
+      "Corporate Manager"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      40,
+      80
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "CHARISMA": [
+        5,
+        10
+      ],
+      "INTELLIGENCE": [
+        4,
+        10
+      ],
+      "WISDOM": [
+        5,
+        10
+      ]
+    },
+    "skills": {
+      "BUSINESS": 6
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CHEAPSUIT",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "infiltration": [
+      0,
+      50
+    ],
+    "workLocations": [
+      "LABORATORY_COSMETICS",
+      "LABORATORY_GENETIC",
+      "INDUSTRY_SWEATSHOP",
+      "INDUSTRY_POLLUTER",
+      "INDUSTRY_NUCLEAR",
+      "CORPORATE_HEADQUARTERS",
+      "MEDIA_AM_RADIO",
+      "MEDIA_CABLENEWS"
+    ],
+    "portrait": {
+      "flags": [
+        "RICH"
+      ]
+    },
+    "sleeper": {
+      "power": 2,
+      "embezzle": 5000,
+      "views": [
+        "WOMEN",
+        "TAXES",
+        "CORPORATE_CULTURE",
+        "SWEATSHOPS",
+        "POLLUTION",
+        "CIVIL_RIGHTS"
+      ],
+      "bonusSkills": [
+        "BUSINESS"
+      ],
+      "snoopLoot": [
+        {
+          "item": "LOOT_CORPFILES",
+          "condition": "CORPORATE"
+        }
+      ]
+    }
+  },
+  "WORKER_JANITOR": {
+    "typeName": "Janitor",
+    "encounterNames": [
+      "Janitor"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "RESIDENTIAL_TENEMENT",
+      "RESIDENTIAL_APARTMENT",
+      "RESIDENTIAL_APARTMENT_UPSCALE",
+      "LABORATORY_COSMETICS",
+      "LABORATORY_GENETIC",
+      "HOSPITAL_CLINIC",
+      "HOSPITAL_UNIVERSITY",
+      "GOVERNMENT_POLICESTATION",
+      "GOVERNMENT_COURTHOUSE",
+      "GOVERNMENT_PRISON",
+      "GOVERNMENT_INTELLIGENCEHQ",
+      "INDUSTRY_POLLUTER",
+      "INDUSTRY_NUCLEAR",
+      "CORPORATE_HEADQUARTERS",
+      "MEDIA_AM_RADIO",
+      "MEDIA_CABLENEWS",
+      "BUSINESS_PAWNSHOP",
+      "BUSINESS_CRACKHOUSE",
+      "BUSINESS_JUICEBAR",
+      "BUSINESS_CIGARBAR",
+      "BUSINESS_LATTESTAND",
+      "BUSINESS_VEGANCOOP",
+      "BUSINESS_INTERNETCAFE",
+      "BUSINESS_DEPTSTORE",
+      "BUSINESS_HALLOWEEN",
+      "GOVERNMENT_FIRESTATION"
+    ]
+  },
+  "WORKER_SECRETARY": {
+    "typeName": "Secretary",
+    "encounterNames": [
+      "Secretary"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "INTELLIGENCE": [
+        2,
+        10
+      ]
+    },
+    "skills": {
+      "WRITING": 2
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "LABORATORY_COSMETICS",
+      "LABORATORY_GENETIC",
+      "HOSPITAL_CLINIC",
+      "HOSPITAL_UNIVERSITY",
+      "GOVERNMENT_POLICESTATION",
+      "GOVERNMENT_COURTHOUSE",
+      "GOVERNMENT_INTELLIGENCEHQ",
+      "INDUSTRY_POLLUTER",
+      "INDUSTRY_NUCLEAR",
+      "CORPORATE_HEADQUARTERS",
+      "CORPORATE_HOUSE",
+      "MEDIA_AM_RADIO",
+      "MEDIA_CABLENEWS",
+      "GOVERNMENT_FIRESTATION"
+    ]
+  },
+  "BOUNCER": {
+    "typeName": "Club Security",
+    "encounterNames": [
+      "Club Security"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        3,
+        10
+      ],
+      "HEALTH": [
+        3,
+        10
+      ],
+      "STRENGTH": [
+        4,
+        10
+      ]
+    },
+    "skills": {
+      "MARTIAL_ARTS": 3,
+      "CLUB": 5
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_SMG_MP5",
+        "condition": "LAW:GUN_CONTROL:=:-2",
+        "ammoCount": 4,
+        "clipType": "CLIP_SMG"
+      },
+      {
+        "type": "WEAPON_REVOLVER_44",
+        "condition": "LAW:GUN_CONTROL:=:-1",
+        "ammoCount": 4,
+        "clipType": "CLIP_44"
+      },
+      {
+        "type": "WEAPON_REVOLVER_38",
+        "condition": "LAW:GUN_CONTROL:=:0",
+        "ammoCount": 4,
+        "clipType": "CLIP_38"
+      },
+      {
+        "type": "WEAPON_NIGHTSTICK"
+      }
+    ],
+    "armor": "ARMOR_CHEAPSUIT",
+    "flags": [],
+    "stealthDifficulty": "AVERAGE",
+    "disguiseDifficulty": "EASY",
+    "infiltration": [
+      10,
+      40
+    ],
+    "workLocations": [
+      "BUSINESS_CIGARBAR"
+    ]
+  },
+  "SCIENTIST_EMINENT": {
+    "typeName": "Eminent Scientist",
+    "encounterNames": [
+      "Eminent Scientist"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MIDDLEAGED",
+    "species": "HUMAN",
+    "money": [
+      20,
+      60
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "INTELLIGENCE": [
+        10,
+        10
+      ],
+      "WISDOM": [
+        6,
+        10
+      ]
+    },
+    "skills": {
+      "SCIENCE": 11,
+      "WRITING": 3
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      },
+      {
+        "type": "WEAPON_SYRINGE"
+      }
+    ],
+    "armor": "ARMOR_LABCOAT",
+    "flags": [
+      "ARCHCONSERVATIVE",
+      "DEBATE_SCIENCE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "HARD",
+    "juice": [
+      100,
+      150
+    ],
+    "infiltration": [
+      50,
+      80
+    ],
+    "workLocations": [
+      "LABORATORY_COSMETICS",
+      "LABORATORY_GENETIC",
+      "INDUSTRY_NUCLEAR"
+    ],
+    "portrait": {
+      "flags": [
+        "RICH",
+        "NERD"
+      ]
+    },
+    "sleeper": {
+      "power": 20,
+      "embezzle": 5000,
+      "views": [
+        "POLLUTION",
+        "NUCLEAR_POWER",
+        "ANIMAL_RESEARCH",
+        "GENETICS"
+      ],
+      "bonusSkills": [
+        "SCIENCE"
+      ],
+      "snoopLoot": [
+        {
+          "item": "LOOT_RESEARCHFILES",
+          "condition": "ANIMAL_RESEARCH"
+        }
+      ]
+    }
+  },
+  "CORPORATE_CEO": {
+    "typeName": "Corporate CEO",
+    "encounterNames": [
+      "Corporate CEO"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MIDDLEAGED",
+    "species": "HUMAN",
+    "money": [
+      1000,
+      2000
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "CHARISMA": [
+        7,
+        10
+      ],
+      "INTELLIGENCE": [
+        7,
+        10
+      ],
+      "WISDOM": [
+        12,
+        12
+      ]
+    },
+    "skills": {
+      "BUSINESS": 15,
+      "DODGE": 15,
+      "PISTOL": 15
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_DESERT_EAGLE",
+        "ammoCount": 4,
+        "clipType": "CLIP_50AE"
+      }
+    ],
+    "armor": "ARMOR_EXPENSIVESUIT",
+    "flags": [
+      "ARCHCONSERVATIVE",
+      "DEBATE_BUSINESS"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "HARD",
+    "juice": [
+      1000,
+      1000
+    ],
+    "infiltration": [
+      100,
+      100
+    ],
+    "workLocations": [
+      "CORPORATE_HEADQUARTERS"
+    ],
+    "portrait": {
+      "flags": [
+        "RICH"
+      ]
+    },
+    "sleeper": {
+      "power": 20,
+      "embezzle": 50000,
+      "views": [
+        "CEO_SALARY",
+        "WOMEN",
+        "TAXES",
+        "CORPORATE_CULTURE",
+        "SWEATSHOPS",
+        "POLLUTION",
+        "CIVIL_RIGHTS"
+      ],
+      "bonusSkills": [
+        "BUSINESS"
+      ],
+      "snoopLoot": [
+        {
+          "item": "LOOT_CORPFILES",
+          "condition": "CORPORATE"
+        }
+      ]
+    }
+  },
+  "WORKER_SERVANT": {
+    "typeName": "Servant",
+    "encounterNames": [
+      "Servant"
+    ],
+    "alignment": "LIBERAL",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [],
+    "armor": "ARMOR_SERVANTUNIFORM",
+    "flags": [
+      "TALK_RECEPTIVE",
+      "FREEABLE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "CORPORATE_HOUSE"
+    ]
+  },
+  "WORKER_SWEATSHOP": {
+    "typeName": "Sweatshop Worker",
+    "encounterNames": [
+      "Sweatshop Worker"
+    ],
+    "alignment": "LIBERAL",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "TAILORING": 5
+    },
+    "weapons": [],
+    "armor": null,
+    "flags": [
+      "ILLEGAL_ALIEN",
+      "TALK_RECEPTIVE",
+      "FREEABLE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      -20,
+      -20
+    ],
+    "workLocations": [
+      "INDUSTRY_SWEATSHOP"
+    ],
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "IMMIGRATION",
+        "SWEATSHOPS"
+      ],
+      "bonusSkills": []
+    }
+  },
+  "WORKER_FACTORY_NONUNION": {
+    "typeName": "Factory Worker",
+    "encounterNames": [
+      "Nonunion Worker"
+    ],
+    "alignment": "NON_LIBERAL",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "STRENGTH": [
+        5,
+        10
+      ]
+    },
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      },
+      {
+        "type": "WEAPON_CHAIN"
+      }
+    ],
+    "armor": "ARMOR_WORKCLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "INDUSTRY_POLLUTER"
+    ]
+  },
+  "WORKER_FACTORY_CHILD": {
+    "typeName": "Child Worker",
+    "encounterNames": [
+      "Child Worker"
+    ],
+    "alignment": "LIBERAL",
+    "gender": "RANDOM",
+    "age": "CHILD",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "HEART": [
+        8,
+        10
+      ]
+    },
+    "skills": {},
+    "weapons": [
+      {
+        "type": "WEAPON_CHAIN"
+      }
+    ],
+    "armor": "ARMOR_WORKCLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE",
+      "FREEABLE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "INDUSTRY_POLLUTER"
+    ],
+    "sleeper": {
+      "power": 0,
+      "embezzle": 500,
+      "views": [],
+      "bonusSkills": []
+    }
+  },
+  "WORKER_FACTORY_UNION": {
+    "typeName": "Factory Worker",
+    "encounterNames": [
+      "Union Worker"
+    ],
+    "alignment": "LIBERAL",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "STRENGTH": [
+        5,
+        10
+      ]
+    },
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      },
+      {
+        "type": "WEAPON_CHAIN"
+      }
+    ],
+    "armor": "ARMOR_WORKCLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "INDUSTRY_POLLUTER"
+    ],
+    "sleeper": {
+      "power": 0,
+      "embezzle": 500,
+      "views": [],
+      "bonusSkills": []
+    }
+  },
+  "LANDLORD": {
+    "typeName": "Landlord",
+    "encounterNames": [
+      "Landlord"
+    ],
+    "alignment": "MODERATE",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      120,
+      240
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "INTELLIGENCE": [
+        4,
+        10
+      ],
+      "WISDOM": [
+        4,
+        10
+      ]
+    },
+    "skills": {
+      "BUSINESS": 6
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "RESIDENTIAL_APARTMENT_UPSCALE",
+      "RESIDENTIAL_APARTMENT",
+      "RESIDENTIAL_TENEMENT"
+    ]
+  },
+  "BANK_TELLER": {
+    "typeName": "Bank Teller",
+    "encounterNames": [
+      "Bank Teller"
+    ],
+    "alignment": "MODERATE",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "BUSINESS_BANK"
+    ]
+  },
+  "BANK_MANAGER": {
+    "typeName": "Bank Manager",
+    "encounterNames": [
+      "Bank Manager"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      120,
+      240
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "WISDOM": [
+        4,
+        10
+      ],
+      "INTELLIGENCE": [
+        4,
+        10
+      ]
+    },
+    "skills": {
+      "BUSINESS": 6
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "BUSINESS_BANK"
+    ],
+    "portrait": {
+      "flags": [
+        "RICH"
+      ]
+    },
+    "sleeper": {
+      "power": 2,
+      "embezzle": 5000,
+      "views": [],
+      "bonusSkills": []
+    }
+  },
+  "TEENAGER": {
+    "typeName": "Teenager",
+    "encounterNames": [
+      "Teenager"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "TEENAGER",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "RESIDENTIAL_APARTMENT_UPSCALE",
+      "RESIDENTIAL_APARTMENT",
+      "RESIDENTIAL_TENEMENT",
+      "RESIDENTIAL_SHELTER",
+      "CORPORATE_HOUSE"
+    ],
+    "portrait": {
+      "flags": [
+        "PUNK"
+      ]
+    }
+  },
+  "SWAT": {
+    "typeName": "SWAT Officer",
+    "encounterNames": [
+      "SWAT Officer"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        3,
+        10
+      ],
+      "HEALTH": [
+        3,
+        10
+      ],
+      "STRENGTH": [
+        3,
+        10
+      ],
+      "WISDOM": [
+        4,
+        10
+      ]
+    },
+    "skills": {
+      "DRIVING": 2,
+      "MARTIAL_ARTS": 2,
+      "PISTOL": 4,
+      "PSYCHOLOGY": 4,
+      "RIFLE": 4,
+      "SHOTGUN": 4
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_SMG_MP5",
+        "ammoCount": 6,
+        "clipType": "CLIP_SMG"
+      },
+      {
+        "type": "WEAPON_SHOTGUN_PUMP",
+        "ammoCount": 4,
+        "clipType": "CLIP_BUCKSHOT"
+      },
+      {
+        "type": "WEAPON_CARBINE_M4",
+        "ammoCount": 4,
+        "clipType": "CLIP_ASSAULT"
+      }
+    ],
+    "armor": "ARMOR_SWATARMOR",
+    "flags": [
+      "KIDNAP_RESIST",
+      "SNITCH",
+      "POLICE",
+      "BRAVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      40,
+      90
+    ],
+    "infiltration": [
+      30,
+      60
+    ],
+    "workLocations": [
+      "GOVERNMENT_POLICE_STATION"
+    ],
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "POLICE",
+        "DRUGS",
+        "TORTURE",
+        "GUN_CONTROL"
+      ],
+      "bonusSkills": [],
+      "snoopLoot": [
+        {
+          "item": "LOOT_POLICERECORDS",
+          "condition": "POLICE"
+        }
+      ]
+    }
+  },
+  "DEATHSQUAD": {
+    "typeName": "DethSquad Officer",
+    "encounterNames": [
+      "DethSquad Officer"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "YOUNGADULT",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        3,
+        10
+      ],
+      "HEALTH": [
+        3,
+        10
+      ],
+      "STRENGTH": [
+        3,
+        10
+      ],
+      "WISDOM": [
+        6,
+        10
+      ]
+    },
+    "skills": {
+      "DRIVING": 2,
+      "MARTIAL_ARTS": 2,
+      "PISTOL": 2,
+      "PSYCHOLOGY": 5,
+      "RIFLE": 5,
+      "SHOTGUN": 2
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_AUTORIFLE_M16",
+        "ammoCount": 7,
+        "clipType": "CLIP_ASSAULT"
+      }
+    ],
+    "armor": "ARMOR_DEATHSQUADUNIFORM",
+    "flags": [
+      "KIDNAP_RESIST",
+      "SNITCH",
+      "POLICE",
+      "BRAVE",
+      "HARDCORE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      90,
+      140
+    ],
+    "infiltration": [
+      50,
+      80
+    ],
+    "workLocations": [
+      "GOVERNMENT_POLICE_STATION"
+    ],
+    "portrait": {
+      "flags": [
+        "DEATHSQUAD",
+        "FORCE_FACE_ACC",
+        "FORCE_MOUTH_ACC"
+      ]
+    },
+    "sleeper": {
+      "power": 6,
+      "embezzle": 500,
+      "views": [
+        "PRISONS",
+        "DEATH_PENALTY",
+        "POLICE",
+        "DRUGS",
+        "TORTURE",
+        "GUN_CONTROL"
+      ],
+      "bonusSkills": [],
+      "snoopLoot": [
+        {
+          "item": "LOOT_POLICERECORDS",
+          "condition": "POLICE"
+        }
+      ]
+    }
+  },
+  "FIREFIGHTER": {
+    "typeName": "Firefighter",
+    "encounterNames": [
+      "Firefighter"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        3,
+        10
+      ],
+      "HEALTH": [
+        3,
+        10
+      ],
+      "STRENGTH": [
+        3,
+        10
+      ]
+    },
+    "skills": {
+      "AXE": 4
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_AXE"
+      }
+    ],
+    "armor": "ARMOR_BUNKERGEAR",
+    "flags": [
+      "BRAVE_FIRE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "infiltration": [
+      0,
+      30
+    ],
+    "workLocations": [
+      "GOVERNMENT_FIRE_STATION"
+    ]
+  },
+  "FIREMAN": {
+    "typeName": "Fireman",
+    "encounterNames": [
+      "Fireman"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        3,
+        10
+      ],
+      "HEALTH": [
+        3,
+        10
+      ],
+      "STRENGTH": [
+        3,
+        10
+      ]
+    },
+    "skills": {
+      "HEAVY_WEAPONS": 4
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_FLAMETHROWER",
+        "ammoCount": 4,
+        "clipType": "CLIP_GASOLINE"
+      }
+    ],
+    "armor": "ARMOR_BUNKERGEAR",
+    "flags": [
+      "BRAVE_FIRE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "infiltration": [
+      0,
+      30
+    ],
+    "workLocations": [
+      "GOVERNMENT_FIRE_STATION"
+    ],
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "FREE_SPEECH"
+      ],
+      "bonusSkills": []
+    }
+  },
+  "EDUCATOR": {
+    "typeName": "Educator",
+    "encounterNames": [
+      "Educator"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        3,
+        10
+      ],
+      "HEALTH": [
+        3,
+        10
+      ],
+      "STRENGTH": [
+        3,
+        10
+      ],
+      "WISDOM": [
+        3,
+        10
+      ]
+    },
+    "skills": {
+      "CLUB": 2,
+      "DRIVING": 1,
+      "MARTIAL_ARTS": 2,
+      "PSYCHOLOGY": 6,
+      "RIFLE": 3,
+      "SHOTGUN": 3
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_SMG_MP5",
+        "condition": "LAW:GUN_CONTROL:=:-2",
+        "weight": 4,
+        "ammoCount": 4,
+        "clipType": "CLIP_SMG"
+      },
+      {
+        "type": "WEAPON_SEMIPISTOL_9MM",
+        "weight": 2,
+        "ammoCount": 4,
+        "clipType": "CLIP_9"
+      },
+      {
+        "type": "WEAPON_SYRINGE"
+      }
+    ],
+    "armor": "ARMOR_LABCOAT",
+    "flags": [
+      "KIDNAP_RESIST",
+      "SNITCH"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "infiltration": [
+      0,
+      30
+    ],
+    "workLocations": [
+      "GOVERNMENT_PRISON"
+    ],
+    "sleeper": {
+      "power": 6,
+      "embezzle": 500,
+      "views": [
+        "POLICE",
+        "DEATH_PENALTY",
+        "DRUGS",
+        "TORTURE",
+        "PRISONS"
+      ],
+      "bonusSkills": [
+        "PSYCHOLOGY"
+      ],
+      "snoopLoot": [
+        {
+          "item": "LOOT_PRISONFILES",
+          "condition": "PRISON"
+        }
+      ]
+    }
+  },
+  "JUDGE_LIBERAL": {
+    "typeName": "Judge",
+    "encounterNames": [
+      "Liberal Judge"
+    ],
+    "alignment": "LIBERAL",
+    "gender": "RANDOM",
+    "age": "MIDDLEAGED",
+    "species": "HUMAN",
+    "money": [
+      20,
+      60
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "HEART": [
+        10,
+        10
+      ],
+      "INTELLIGENCE": [
+        5,
+        10
+      ]
+    },
+    "skills": {
+      "LAW": 10,
+      "WRITING": 3
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_GAVEL"
+      },
+      {
+        "type": "WEAPON_NONE"
+      }
+    ],
+    "armor": "ARMOR_BLACKROBE",
+    "flags": [
+      "DEBATE_LAW"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "GOVERNMENT_COURTHOUSE"
+    ],
+    "sleeper": {
+      "power": 0,
+      "embezzle": 500,
+      "views": [],
+      "bonusSkills": []
+    }
+  },
+  "AGENT": {
+    "typeName": "Agent",
+    "encounterNames": [
+      "Agent"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        7,
+        10
+      ],
+      "HEALTH": [
+        5,
+        10
+      ],
+      "INTELLIGENCE": [
+        4,
+        10
+      ],
+      "STRENGTH": [
+        5,
+        10
+      ],
+      "WISDOM": [
+        5,
+        10
+      ]
+    },
+    "skills": {
+      "CLUB": 9,
+      "DODGE": 7,
+      "DRIVING": 9,
+      "MARTIAL_ARTS": 9,
+      "PISTOL": 9,
+      "PSYCHOLOGY": 9,
+      "RIFLE": 9,
+      "SHOTGUN": 9,
+      "SMG": 9
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_REVOLVER_44",
+        "ammoCount": 4,
+        "clipType": "CLIP_44"
+      },
+      {
+        "type": "WEAPON_SEMIPISTOL_9MM",
+        "ammoCount": 4,
+        "clipType": "CLIP_9"
+      },
+      {
+        "type": "WEAPON_AUTORIFLE_M16",
+        "ammoCount": 4,
+        "clipType": "CLIP_ASSAULT"
+      },
+      {
+        "type": "WEAPON_AUTORIFLE_AK47",
+        "ammoCount": 4,
+        "clipType": "CLIP_ASSAULT"
+      },
+      {
+        "type": "WEAPON_SHOTGUN_PUMP",
+        "ammoCount": 4,
+        "clipType": "CLIP_BUCKSHOT"
+      },
+      {
+        "type": "WEAPON_CARBINE_M4",
+        "ammoCount": 4,
+        "clipType": "CLIP_ASSAULT"
+      },
+      {
+        "type": "WEAPON_SMG_MP5",
+        "ammoCount": 4,
+        "clipType": "CLIP_SMG"
+      }
+    ],
+    "armor": "ARMOR_BLACKSUIT",
+    "flags": [
+      "KIDNAP_RESIST",
+      "SNITCH",
+      "BRAVE",
+      "HARDCORE"
+    ],
+    "stealthDifficulty": "AVERAGE",
+    "disguiseDifficulty": "AVERAGE",
+    "juice": [
+      200,
+      350
+    ],
+    "infiltration": [
+      0,
+      150
+    ],
+    "workLocations": [
+      "GOVERNMENT_INTELLIGENCEHQ"
+    ],
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "INTELLIGENCE",
+        "TORTURE",
+        "PRISONS",
+        "FREE_SPEECH"
+      ],
+      "bonusSkills": [],
+      "snoopLoot": [
+        {
+          "item": "LOOT_SECRETDOCUMENTS",
+          "condition": "PRIVACY"
+        }
+      ]
+    }
+  },
+  "RADIOPERSONALITY": {
+    "typeName": "Radio Personality",
+    "encounterNames": [
+      "Radio Personality"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      50,
+      100
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "CHARISMA": [
+        10,
+        10
+      ],
+      "WISDOM": [
+        8,
+        10
+      ]
+    },
+    "skills": {
+      "PERSUASION": 8
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_EXPENSIVESUIT",
+    "flags": [
+      "ARCHCONSERVATIVE",
+      "DEBATE_MEDIA"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "HARD",
+    "juice": [
+      100,
+      150
+    ],
+    "infiltration": [
+      60,
+      90
+    ],
+    "workLocations": [
+      "MEDIA_AM_RADIO"
+    ],
+    "portrait": {
+      "flags": [
+        "RICH"
+      ]
+    },
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [],
+      "bonusSkills": [],
+      "snoopLoot": [
+        {
+          "item": "LOOT_AMRADIOFILES",
+          "condition": "FREE_SPEECH"
+        }
+      ]
+    }
+  },
+  "NEWSANCHOR": {
+    "typeName": "Cable News Anchor",
+    "encounterNames": [
+      "Cable News Anchor"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      50,
+      100
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "CHARISMA": [
+        10,
+        10
+      ],
+      "WISDOM": [
+        8,
+        10
+      ]
+    },
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_EXPENSIVESUIT",
+    "flags": [
+      "ARCHCONSERVATIVE",
+      "DEBATE_MEDIA"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "HARD",
+    "juice": [
+      100,
+      150
+    ],
+    "infiltration": [
+      60,
+      90
+    ],
+    "workLocations": [
+      "MEDIA_CABLE_NEWS"
+    ],
+    "portrait": {
+      "flags": [
+        "RICH"
+      ]
+    },
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [],
+      "bonusSkills": [],
+      "snoopLoot": [
+        {
+          "item": "LOOT_CABLENEWSFILES",
+          "condition": "FREE_SPEECH"
+        }
+      ]
+    }
+  },
+  "JUROR": {
+    "typeName": "Juror",
+    "encounterNames": [
+      "Angry Juror"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "RESIDENTIAL_APARTMENT_UPSCALE",
+      "RESIDENTIAL_APARTMENT",
+      "RESIDENTIAL_TENEMENT"
+    ]
+  },
+  "LAWYER": {
+    "typeName": "Lawyer",
+    "encounterNames": [
+      "Lawyer"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "GRADUATE",
+    "species": "HUMAN",
+    "money": [
+      50,
+      100
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "CHARISMA": [
+        4,
+        10
+      ],
+      "INTELLIGENCE": [
+        6,
+        10
+      ]
+    },
+    "skills": {
+      "LAW": 7,
+      "PERSUASION": 5
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_REVOLVER_38",
+        "condition": "LAW:GUN_CONTROL:=:-2",
+        "weight": 2,
+        "ammoCount": 1,
+        "clipType": "CLIP_38"
+      },
+      {
+        "type": "WEAPON_NONE"
+      }
+    ],
+    "armor": "ARMOR_CHEAPSUIT",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "GOVERNMENT_COURTHOUSE"
+    ],
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "POLICE",
+        "DEATH_PENALTY",
+        "GUN_CONTROL",
+        "DRUGS"
+      ],
+      "bonusSkills": [
+        "LAW"
+      ]
+    }
+  },
+  "SEWERWORKER": {
+    "typeName": "Sewer Worker",
+    "encounterNames": [
+      "Sewer Worker"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_HARDHAT",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "COLLEGESTUDENT": {
+    "typeName": "College Student",
+    "encounterNames": [
+      "College Student"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "18-23",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "ART": 2,
+      "COMPUTERS": 1,
+      "MUSIC": 2,
+      "SCIENCE": 2,
+      "WRITING": 2
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "MUSICIAN": {
+    "typeName": "Musician",
+    "encounterNames": [
+      "Musician"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      0,
+      10
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "MUSIC": 5,
+      "SEDUCTION": 1
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "WOMEN",
+        "CIVIL_RIGHTS",
+        "GAY",
+        "FREE_SPEECH",
+        "DRUGS",
+        "IMMIGRATION"
+      ],
+      "bonusSkills": [
+        "MUSIC"
+      ]
+    }
+  },
+  "MATHEMATICIAN": {
+    "typeName": "Mathematician",
+    "encounterNames": [
+      "Mathematician"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "INTELLIGENCE": [
+        7,
+        10
+      ]
+    },
+    "skills": {
+      "COMPUTERS": 2,
+      "SCIENCE": 3
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "portrait": {
+      "flags": [
+        "NERD"
+      ]
+    }
+  },
+  "TEACHER": {
+    "typeName": "Teacher",
+    "encounterNames": [
+      "Teacher"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "FEMALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "TEACHING": 6
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "HSDROPOUT": {
+    "typeName": "Highschool Dropout",
+    "encounterNames": [
+      "Highschool Dropout"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "TEENAGER",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "BUM": {
+    "typeName": "Transient",
+    "encounterNames": [
+      "Transient"
+    ],
+    "alignment": "NON_CONSERVATIVE",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      },
+      {
+        "type": "WEAPON_SHANK",
+        "weight": 4
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "sleeper": {
+      "power": 0,
+      "embezzle": 500,
+      "views": [],
+      "bonusSkills": []
+    }
+  },
+  "GANGMEMBER": {
+    "typeName": "Gang Member",
+    "encounterNames": [
+      "Gang Member"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "YOUNGADULT",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "PISTOL": 2,
+      "RIFLE": 2,
+      "SHOTGUN": 2,
+      "STREET_SENSE": 3
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_COMBATKNIFE",
+        "weight": 9
+      },
+      {
+        "type": "WEAPON_REVOLVER_38",
+        "weight": 9,
+        "ammoCount": 4,
+        "clipType": "CLIP_38"
+      },
+      {
+        "type": "WEAPON_SEMIPISTOL_9MM",
+        "weight": 8,
+        "ammoCount": 4,
+        "clipType": "CLIP_9"
+      },
+      {
+        "type": "WEAPON_SHOTGUN_PUMP",
+        "weight": 6,
+        "ammoCount": 4,
+        "clipType": "CLIP_BUCKSHOT"
+      },
+      {
+        "type": "WEAPON_SEMIPISTOL_45",
+        "weight": 4,
+        "ammoCount": 4,
+        "clipType": "CLIP_45_EXTENDED"
+      },
+      {
+        "type": "WEAPON_SMG_MP5",
+        "weight": 3,
+        "ammoCount": 4,
+        "clipType": "CLIP_SMG"
+      },
+      {
+        "type": "WEAPON_AUTORIFLE_AK47",
+        "weight": 2,
+        "ammoCount": 4,
+        "clipType": "CLIP_ASSAULT_CIVILIAN"
+      },
+      {
+        "type": "WEAPON_AUTORIFLE_AK47",
+        "condition": "LAW:GUN_CONTROL:=:-2",
+        "weight": 8,
+        "ammoCount": 4,
+        "clipType": "CLIP_ASSAULT"
+      },
+      {
+        "type": "WEAPON_SMG_MP5",
+        "condition": "LAW:GUN_CONTROL:=:-2",
+        "weight": 8,
+        "ammoCount": 4,
+        "clipType": "CLIP_SMG"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      -5,
+      -5
+    ],
+    "workLocations": [
+      "BUSINESS_CRACKHOUSE"
+    ],
+    "portrait": {
+      "flags": [
+        "PUNK",
+        "FACE_TATTOO",
+        "GANG_TATTOO"
+      ],
+      "minAccessories": 2
+    }
+  },
+  "CRACKHEAD": {
+    "typeName": "Crackhead",
+    "encounterNames": [
+      "Crackhead"
+    ],
+    "alignment": "NON_CONSERVATIVE",
+    "gender": "RANDOM",
+    "age": "YOUNGADULT",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 30,
+    "attributes": {
+      "INTELLIGENCE": [
+        1,
+        1
+      ],
+      "HEALTH": [
+        1,
+        5
+      ]
+    },
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      },
+      {
+        "type": "WEAPON_SHANK"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      -20,
+      -20
+    ],
+    "workLocations": [
+      "BUSINESS_CRACKHOUSE"
+    ],
+    "portrait": {
+      "flags": [
+        "PUNK"
+      ]
+    },
+    "sleeper": {
+      "power": 0,
+      "embezzle": 500,
+      "views": [],
+      "bonusSkills": []
+    }
+  },
+  "PRIEST": {
+    "typeName": "Priest",
+    "encounterNames": [
+      "Priest"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      30
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "RELIGION": 7
+    },
+    "weapons": [],
+    "armor": "ARMOR_BLACKSUIT",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "WOMEN",
+        "CIVIL_RIGHTS",
+        "GAY",
+        "FREE_SPEECH",
+        "DRUGS",
+        "IMMIGRATION"
+      ],
+      "bonusSkills": [
+        "RELIGION"
+      ]
+    }
+  },
+  "ENGINEER": {
+    "typeName": "Engineer",
+    "encounterNames": [
+      "Engineer"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "COMPUTERS": 2,
+      "SCIENCE": 3
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "MEDIA_AM_RADIO",
+      "MEDIA_CABLE_NEWS",
+      "INDUSTRY_NUCLEAR"
+    ],
+    "portrait": {
+      "flags": [
+        "NERD"
+      ]
+    }
+  },
+  "FASTFOODWORKER": {
+    "typeName": "Fast Food Worker",
+    "encounterNames": [
+      "Fast Food Worker"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "14-35",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "BAKER": {
+    "typeName": "Baker",
+    "encounterNames": [
+      "Baker"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "BARISTA": {
+    "typeName": "Barista",
+    "encounterNames": [
+      "Barista"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "YOUNGADULT",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "BUSINESS_LATTESTAND",
+      "BUSINESS_INTERNETCAFE"
+    ]
+  },
+  "BARTENDER": {
+    "typeName": "Bartender",
+    "encounterNames": [
+      "Bartender"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "BUSINESS_CIGARBAR"
+    ]
+  },
+  "TELEMARKETER": {
+    "typeName": "Telemarketer",
+    "encounterNames": [
+      "Telemarketer"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "YOUNGADULT",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "PERSUASION": 3
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "CARSALESMAN": {
+    "typeName": "Car Salesperson",
+    "encounterNames": [
+      "Car Salesperson"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      40,
+      80
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "PERSUASION": 4,
+      "BUSINESS": 4,
+      "DRIVING": 3
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CHEAPSUIT",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "BUSINESS_CAR_DEALERSHIP"
+    ]
+  },
+  "OFFICEWORKER": {
+    "typeName": "Office Worker",
+    "encounterNames": [
+      "Office Worker"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "BUSINESS": 2
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "LABORATORY_GENETIC",
+      "LABORATORY_COSMETICS",
+      "HOSPITAL_CLINIC",
+      "HOSPITAL_UNIVERSITY",
+      "GOVERNMENT_COURTHOUSE",
+      "CORPORATE_HEADQUARTERS",
+      "MEDIA_AM_RADIO",
+      "MEDIA_CABLE_NEWS",
+      "BUSINESS_DEPTSTORE"
+    ]
+  },
+  "FOOTBALLCOACH": {
+    "typeName": "Football Coach",
+    "encounterNames": [
+      "Football Coach"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "MIDDLEAGED",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "HEALTH": [
+        1,
+        5
+      ],
+      "AGILITY": [
+        1,
+        5
+      ],
+      "STRENGTH": [
+        1,
+        5
+      ]
+    },
+    "skills": {
+      "PERSUASION": 5,
+      "TEACHING": 4
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "PROSTITUTE": {
+    "typeName": "Prostitute",
+    "encounterNames": [
+      "Prostitute"
+    ],
+    "alignment": "NON_CONSERVATIVE",
+    "gender": "FEMALE_BIAS",
+    "age": "YOUNGADULT",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "PERSUASION": 5,
+      "SEDUCTION": 5,
+      "STREET_SENSE": 3
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      -5,
+      -5
+    ],
+    "transChance": 14,
+    "portrait": {
+      "flags": [
+        "PUNK"
+      ]
+    }
+  },
+  "MAILMAN": {
+    "typeName": "Mail Carrier",
+    "encounterNames": [
+      "Mail Carrier"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_WORKCLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "GARBAGEMAN": {
+    "typeName": "Garbage Collector",
+    "encounterNames": [
+      "Garbage Collector"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "DRIVING": 2
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_WORKCLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "PLUMBER": {
+    "typeName": "Plumber",
+    "encounterNames": [
+      "Plumber"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_WORKCLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "CHEF": {
+    "typeName": "Chef",
+    "encounterNames": [
+      "Chef"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_WORKCLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "BUSINESS_CIGARBAR"
+    ]
+  },
+  "CONSTRUCTIONWORKER": {
+    "typeName": "Construction Worker",
+    "encounterNames": [
+      "Construction Worker"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "HEALTH": [
+        7,
+        10
+      ],
+      "STRENGTH": [
+        7,
+        10
+      ]
+    },
+    "skills": {
+      "DRIVING": 2
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_HARDHAT",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "AMATEURMAGICIAN": {
+    "typeName": "Amateur Magician",
+    "encounterNames": [
+      "Amateur Magician"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "MERC": {
+    "typeName": "Elite Security",
+    "encounterNames": [
+      "Elite Security"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "YOUNGADULT",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        5,
+        10
+      ],
+      "HEALTH": [
+        5,
+        10
+      ],
+      "STRENGTH": [
+        5,
+        10
+      ],
+      "WISDOM": [
+        5,
+        10
+      ]
+    },
+    "skills": {
+      "DODGE": 4,
+      "DRIVING": 1,
+      "MARTIAL_ARTS": 2,
+      "PISTOL": 2,
+      "PSYCHOLOGY": 1,
+      "RIFLE": 5,
+      "SECURITY": 2
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_AUTORIFLE_M16",
+        "condition": "LAW:GUN_CONTROL:<:1",
+        "ammoCount": 7,
+        "clipType": "CLIP_ASSAULT"
+      },
+      {
+        "type": "WEAPON_SEMIRIFLE_AR15",
+        "condition": "LAW:GUN_CONTROL:>=:1",
+        "ammoCount": 7,
+        "clipType": "CLIP_ASSAULT_CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CIVILIANARMOR",
+    "flags": [
+      "KIDNAP_RESIST",
+      "HARDCORE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      0,
+      100
+    ],
+    "infiltration": [
+      0,
+      30
+    ],
+    "workLocations": [
+      "CORPORATE_HEADQUARTERS",
+      "CORPORATE_HOUSE",
+      "INDUSTRY_NUCLEAR",
+      "LABORATORY_GENETIC",
+      "BUSINESS_BANK"
+    ],
+    "portrait": {
+      "flags": [
+        "FACE_TATTOO"
+      ]
+    },
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "GUN_CONTROL"
+      ],
+      "bonusSkills": []
+    }
+  },
+  "HICK": {
+    "typeName": "Redneck",
+    "encounterNames": [
+      "Country Boy",
+      "Good ol' Boy",
+      "Hick",
+      "Hillbilly",
+      "Redneck",
+      "Rube",
+      "Yokel"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      6,
+      11
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [
+      {
+        "type": "WEAPON_PITCHFORK",
+        "weight": 9
+      },
+      {
+        "type": "WEAPON_TORCH",
+        "weight": 9
+      },
+      {
+        "type": "WEAPON_SHOTGUN_PUMP",
+        "weight": 2,
+        "ammoCount": 4,
+        "clipType": "CLIP_BUCKSHOT"
+      },
+      {
+        "type": "WEAPON_SHOTGUN_PUMP",
+        "condition": "LAW:GUN_CONTROL:=:-2",
+        "weight": 16,
+        "ammoCount": 4,
+        "clipType": "CLIP_BUCKSHOT"
+      }
+    ],
+    "armor": "ARMOR_WIFEBEATER",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "MEDIA_AM_RADIO",
+      "MEDIA_CABLE_NEWS"
+    ]
+  },
+  "SOLDIER": {
+    "typeName": "Soldier",
+    "encounterNames": [
+      "Soldier"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "YOUNGADULT",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        5,
+        10
+      ],
+      "HEALTH": [
+        5,
+        10
+      ],
+      "STRENGTH": [
+        5,
+        10
+      ],
+      "WISDOM": [
+        5,
+        10
+      ]
+    },
+    "skills": {
+      "DRIVING": 3,
+      "MARTIAL_ARTS": 3,
+      "PISTOL": 3,
+      "PSYCHOLOGY": 3,
+      "RIFLE": 4
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_AUTORIFLE_M16",
+        "ammoCount": 7,
+        "clipType": "CLIP_ASSAULT"
+      }
+    ],
+    "armor": "ARMOR_ARMYARMOR",
+    "flags": [
+      "KIDNAP_RESIST",
+      "BRAVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      0,
+      100
+    ],
+    "infiltration": [
+      0,
+      30
+    ],
+    "workLocations": [
+      "GOVERNMENT_ARMYBASE"
+    ],
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "MILITARY",
+        "TORTURE",
+        "GAY",
+        "WOMEN"
+      ],
+      "bonusSkills": []
+    }
+  },
+  "VETERAN": {
+    "typeName": "Veteran",
+    "encounterNames": [
+      "Army Veteran"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "MIDDLEAGED",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        5,
+        10
+      ],
+      "HEALTH": [
+        5,
+        10
+      ],
+      "STRENGTH": [
+        5,
+        10
+      ]
+    },
+    "skills": {
+      "DRIVING": 3,
+      "MARTIAL_ARTS": 3,
+      "PISTOL": 3,
+      "PSYCHOLOGY": 3,
+      "RIFLE": 4
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_COMBATKNIFE"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "KIDNAP_RESIST"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      0,
+      100
+    ],
+    "infiltration": [
+      0,
+      30
+    ],
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "MILITARY",
+        "TORTURE",
+        "GAY",
+        "WOMEN"
+      ],
+      "bonusSkills": []
+    }
+  },
+  "HARDENED_VETERAN": {
+    "typeName": "Hardened Veteran",
+    "encounterNames": [
+      "Hardened Veteran"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MIDDLEAGED",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        7,
+        10
+      ],
+      "HEALTH": [
+        7,
+        10
+      ],
+      "STRENGTH": [
+        7,
+        10
+      ]
+    },
+    "skills": {
+      "DRIVING": 4,
+      "MARTIAL_ARTS": 4,
+      "PISTOL": 4,
+      "PSYCHOLOGY": 3,
+      "RIFLE": 7,
+      "SECURITY": 2
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_COMBATKNIFE",
+        "ammoCount": 7,
+        "clipType": "CLIP_ASSAULT"
+      }
+    ],
+    "armor": "ARMOR_ARMYARMOR",
+    "flags": [
+      "KIDNAP_RESIST",
+      "BRAVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      0,
+      100
+    ],
+    "infiltration": [
+      0,
+      30
+    ],
+    "workLocations": [
+      "GOVERNMENT_ARMYBASE"
+    ],
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "MILITARY",
+        "TORTURE",
+        "GAY",
+        "WOMEN"
+      ],
+      "bonusSkills": []
+    }
+  },
+  "PRISONGUARD": {
+    "typeName": "Prison Guard",
+    "encounterNames": [
+      "Prison Guard"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        3,
+        10
+      ],
+      "HEALTH": [
+        3,
+        10
+      ],
+      "STRENGTH": [
+        3,
+        10
+      ]
+    },
+    "skills": {
+      "CLUB": 4,
+      "DRIVING": 1,
+      "MARTIAL_ARTS": 2,
+      "PISTOL": 2,
+      "SHOTGUN": 3
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_SMG_MP5",
+        "condition": "LAW:GUN_CONTROL:=:-2",
+        "ammoCount": 4,
+        "clipType": "CLIP_SMG"
+      },
+      {
+        "type": "WEAPON_SHOTGUN_PUMP",
+        "ammoCount": 4,
+        "clipType": "CLIP_BUCKSHOT"
+      },
+      {
+        "type": "WEAPON_NIGHTSTICK",
+        "weight": 2
+      }
+    ],
+    "armor": "ARMOR_PRISONGUARD",
+    "flags": [
+      "KIDNAP_RESIST",
+      "SNITCH"
+    ],
+    "stealthDifficulty": "AVERAGE",
+    "disguiseDifficulty": "EASY",
+    "infiltration": [
+      0,
+      30
+    ],
+    "workLocations": [
+      "GOVERNMENT_PRISON"
+    ],
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "POLICE",
+        "DEATH_PENALTY",
+        "DRUGS",
+        "TORTURE",
+        "PRISONS"
+      ],
+      "bonusSkills": [],
+      "snoopLoot": [
+        {
+          "item": "LOOT_PRISONFILES",
+          "condition": "PRISON"
+        }
+      ]
+    }
+  },
+  "HIPPIE": {
+    "typeName": "Hippie",
+    "encounterNames": [
+      "Hippie"
+    ],
+    "alignment": "LIBERAL",
+    "gender": "RANDOM",
+    "age": "18-57",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 35,
+    "attributes": {
+      "HEART": [
+        6,
+        15
+      ],
+      "WISDOM": [
+        1,
+        1
+      ]
+    },
+    "skills": {
+      "ART": 1,
+      "MUSIC": 1,
+      "TAILORING": 1
+    },
+    "weapons": [],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "BUSINESS_VEGANCOOP"
+    ],
+    "portrait": {
+      "flags": [
+        "HIPPIE"
+      ],
+      "minAccessories": 2
+    },
+    "sleeper": {
+      "power": 0,
+      "embezzle": 500,
+      "views": [],
+      "bonusSkills": []
+    }
+  },
+  "CRITIC_ART": {
+    "typeName": "Art Critic",
+    "encounterNames": [
+      "Art Critic"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      100,
+      230
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "ART": 4,
+      "PERSUASION": 5,
+      "WRITING": 5
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CHEAPSUIT",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "MEDIA_CABLE_NEWS"
+    ],
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "WOMEN",
+        "CIVIL_RIGHTS",
+        "GAY",
+        "FREE_SPEECH",
+        "DRUGS",
+        "IMMIGRATION"
+      ],
+      "bonusSkills": [
+        "WRITING",
+        "ART"
+      ]
+    }
+  },
+  "CRITIC_MUSIC": {
+    "typeName": "Music Critic",
+    "encounterNames": [
+      "Music Critic"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      100,
+      230
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "PERSUASION": 5,
+      "WRITING": 5,
+      "MUSIC": 4
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CHEAPSUIT",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "MEDIA_AM_RADIO"
+    ],
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "WOMEN",
+        "CIVIL_RIGHTS",
+        "GAY",
+        "FREE_SPEECH",
+        "DRUGS",
+        "IMMIGRATION"
+      ],
+      "bonusSkills": [
+        "WRITING",
+        "MUSIC"
+      ]
+    }
+  },
+  "SOCIALITE": {
+    "typeName": "Socialite",
+    "encounterNames": [
+      "Socialite"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      100,
+      230
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "ART": 2,
+      "MUSIC": 2,
+      "PERSUASION": 3
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_EXPENSIVESUIT",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "portrait": {
+      "flags": [
+        "RICH"
+      ]
+    }
+  },
+  "PROGRAMMER": {
+    "typeName": "Programmer",
+    "encounterNames": [
+      "Programmer"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "INTELLIGENCE": [
+        3,
+        10
+      ]
+    },
+    "skills": {
+      "COMPUTERS": 8
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "GOVERNMENT_INTELLIGENCEHQ",
+      "CORPORATE_HEADQUARTERS"
+    ],
+    "portrait": {
+      "flags": [
+        "NERD"
+      ]
+    }
+  },
+  "RETIREE": {
+    "typeName": "Retiree",
+    "encounterNames": [
+      "Retiree"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "SENIOR",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "PAINTER": {
+    "typeName": "Painter",
+    "encounterNames": [
+      "Painter"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "ART": 6
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "WOMEN",
+        "CIVIL_RIGHTS",
+        "GAY",
+        "FREE_SPEECH",
+        "DRUGS",
+        "IMMIGRATION"
+      ],
+      "bonusSkills": [
+        "ART"
+      ]
+    }
+  },
+  "SCULPTOR": {
+    "typeName": "Sculptor",
+    "encounterNames": [
+      "Sculptor"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "ART": 6
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "WOMEN",
+        "CIVIL_RIGHTS",
+        "GAY",
+        "FREE_SPEECH",
+        "DRUGS",
+        "IMMIGRATION"
+      ],
+      "bonusSkills": [
+        "ART"
+      ]
+    }
+  },
+  "AUTHOR": {
+    "typeName": "Author",
+    "encounterNames": [
+      "Author"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      100,
+      230
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "PERSUASION": 3,
+      "WRITING": 7
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CHEAPSUIT",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "WOMEN",
+        "CIVIL_RIGHTS",
+        "GAY",
+        "FREE_SPEECH",
+        "DRUGS",
+        "IMMIGRATION"
+      ],
+      "bonusSkills": [
+        "WRITING"
+      ]
+    }
+  },
+  "JOURNALIST": {
+    "typeName": "Author",
+    "encounterNames": [
+      "Author"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      100,
+      230
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "PERSUASION": 5,
+      "WRITING": 5
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CHEAPSUIT",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      0,
+      25
+    ],
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "WOMEN",
+        "CIVIL_RIGHTS",
+        "GAY",
+        "FREE_SPEECH",
+        "DRUGS",
+        "IMMIGRATION"
+      ],
+      "bonusSkills": [
+        "WRITING"
+      ]
+    }
+  },
+  "DANCER": {
+    "typeName": "Dancer",
+    "encounterNames": [
+      "Dancer"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "YOUNGADULT",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        10,
+        10
+      ],
+      "HEALTH": [
+        10,
+        10
+      ],
+      "STRENGTH": [
+        4,
+        10
+      ]
+    },
+    "skills": {
+      "ART": 2,
+      "MUSIC": 2
+    },
+    "weapons": [],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "PHOTOGRAPHER": {
+    "typeName": "Photographer",
+    "encounterNames": [
+      "Photographer"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "ART": 3
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "MEDIA_CABLE_NEWS"
+    ]
+  },
+  "CAMERAMAN": {
+    "typeName": "Cameraman",
+    "encounterNames": [
+      "Cameraman"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "ART": 2
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "MEDIA_CABLE_NEWS"
+    ]
+  },
+  "HAIRSTYLIST": {
+    "typeName": "Hairstylist",
+    "encounterNames": [
+      "Hairstylist"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "FEMALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "ART": 2
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "FASHIONDESIGNER": {
+    "typeName": "Fashion Designer",
+    "encounterNames": [
+      "Fashion Designer"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "FEMALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "ART": 4,
+      "TAILORING": 10
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "CLERK": {
+    "typeName": "Clerk",
+    "encounterNames": [
+      "Clerk"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "BUSINESS_LATTESTAND",
+      "BUSINESS_JUICEBAR",
+      "BUSINESS_INTERNETCAFE",
+      "BUSINESS_DEPTSTORE",
+      "BUSINESS_HALLOWEEN"
+    ]
+  },
+  "THIEF": {
+    "typeName": "Professional Thief",
+    "encounterNames": [
+      "Socialite",
+      "Clerk",
+      "Office Worker",
+      "Art Critic",
+      "Music Critic"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "DISGUISE": 7,
+      "SECURITY": 7,
+      "STEALTH": 7
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_BLACKCLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "ACTOR": {
+    "typeName": "Actor",
+    "encounterNames": [
+      "Actor"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "CHARISMA": [
+        5,
+        10
+      ],
+      "WISDOM": [
+        9,
+        10
+      ]
+    },
+    "skills": {
+      "DISGUISE": 7,
+      "PERSUASION": 4,
+      "SEDUCTION": 4
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "sleeper": {
+      "power": 4,
+      "embezzle": 500,
+      "views": [
+        "WOMEN",
+        "CIVIL_RIGHTS",
+        "GAY",
+        "FREE_SPEECH",
+        "DRUGS",
+        "IMMIGRATION"
+      ],
+      "bonusSkills": [
+        "ART"
+      ]
+    }
+  },
+  "YOGAINSTRUCTOR": {
+    "typeName": "Yoga Instructor",
+    "encounterNames": [
+      "Yoga Instructor"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "FEMALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        10,
+        10
+      ],
+      "HEALTH": [
+        10,
+        10
+      ],
+      "STRENGTH": [
+        4,
+        10
+      ]
+    },
+    "skills": {
+      "TEACHING": 5
+    },
+    "weapons": [],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "BUSINESS_VEGANCOOP"
+    ]
+  },
+  "MARTIALARTIST": {
+    "typeName": "Black Belt",
+    "encounterNames": [
+      "Black Belt"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        8,
+        10
+      ],
+      "HEALTH": [
+        6,
+        10
+      ],
+      "STRENGTH": [
+        6,
+        10
+      ]
+    },
+    "skills": {
+      "MARTIAL_ARTS": 7,
+      "TEACHING": 3
+    },
+    "weapons": [],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "ATHLETE": {
+    "typeName": "Athlete",
+    "encounterNames": [
+      "Athlete"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "YOUNGADULT",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        8,
+        10
+      ],
+      "HEALTH": [
+        8,
+        10
+      ],
+      "STRENGTH": [
+        8,
+        10
+      ]
+    },
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "portrait": {
+      "flags": [
+        "FACE_TATTOO"
+      ]
+    }
+  },
+  "BIKER": {
+    "typeName": "Biker",
+    "encounterNames": [
+      "Biker"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "DRIVING": 5
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      },
+      {
+        "type": "WEAPON_CHAIN"
+      }
+    ],
+    "armor": "ARMOR_LEATHER",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "portrait": {
+      "flags": [
+        "GANG_TATTOO"
+      ]
+    }
+  },
+  "TRUCKER": {
+    "typeName": "Trucker",
+    "encounterNames": [
+      "Truck Driver"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "DRIVING": 5
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "TAXIDRIVER": {
+    "typeName": "Taxi Driver",
+    "encounterNames": [
+      "Taxi Driver"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "DRIVING": 5
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "NUN": {
+    "typeName": "Nun",
+    "encounterNames": [
+      "Nun"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "FEMALE",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "RELIGION": 7
+    },
+    "weapons": [],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [],
+      "bonusSkills": [
+        "RELIGION"
+      ]
+    }
+  },
+  "MUTANT": {
+    "typeName": "Mutant",
+    "encounterNames": [
+      "Mutant"
+    ],
+    "alignment": "LIBERAL",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      50
+    ],
+    "attributePoints": [
+      7,
+      66
+    ],
+    "attributes": {
+      "HEART": [
+        1,
+        50
+      ],
+      "WISDOM": [
+        1,
+        50
+      ],
+      "HEALTH": [
+        1,
+        50
+      ],
+      "STRENGTH": [
+        1,
+        50
+      ],
+      "AGILITY": [
+        1,
+        50
+      ],
+      "INTELLIGENCE": [
+        1,
+        50
+      ],
+      "CHARISMA": [
+        1,
+        50
+      ]
+    },
+    "skills": {},
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      },
+      {
+        "type": "WEAPON_SHANK"
+      }
+    ],
+    "armor": "ARMOR_CLOTHES",
+    "flags": [
+      "TALK_RECEPTIVE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "sleeper": {
+      "power": 0,
+      "embezzle": 500,
+      "views": [],
+      "bonusSkills": []
+    }
+  },
+  "DOCTOR": {
+    "typeName": "Doctor",
+    "encounterNames": [
+      "Doctor"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "GRADUATE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "INTELLIGENCE": [
+        6,
+        10
+      ]
+    },
+    "skills": {
+      "FIRST_AID": 7
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_REVOLVER_38",
+        "condition": "LAW:GUN_CONTROL:=:-2",
+        "ammoCount": 1,
+        "clipType": "CLIP_38"
+      },
+      {
+        "type": "WEAPON_NONE",
+        "weight": 2
+      }
+    ],
+    "armor": "ARMOR_LABCOAT",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "HOSPITAL_UNIVERSITY",
+      "HOSPITAL_CLINIC"
+    ]
+  },
+  "NURSE": {
+    "typeName": "Nurse",
+    "encounterNames": [
+      "Nurse"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "FEMALE_BIAS",
+    "age": "GRADUATE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "FIRST_AID": 4
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_REVOLVER_38",
+        "condition": "LAW:GUN_CONTROL:=:-2",
+        "ammoCount": 1,
+        "clipType": "CLIP_38"
+      },
+      {
+        "type": "WEAPON_NONE",
+        "weight": 2
+      }
+    ],
+    "armor": "ARMOR_LABCOAT",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "HOSPITAL_UNIVERSITY",
+      "HOSPITAL_CLINIC"
+    ]
+  },
+  "PSYCHOLOGIST": {
+    "typeName": "Psychologist",
+    "encounterNames": [
+      "Psychologist"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "MALE_BIAS",
+    "age": "GRADUATE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "INTELLIGENCE": [
+        6,
+        10
+      ],
+      "HEART": [
+        6,
+        10
+      ]
+    },
+    "skills": {
+      "PSYCHOLOGY": 7
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_REVOLVER_38",
+        "condition": "LAW:GUN_CONTROL:=:-2",
+        "ammoCount": 1,
+        "clipType": "CLIP_38"
+      },
+      {
+        "type": "WEAPON_NONE",
+        "weight": 2
+      }
+    ],
+    "armor": "ARMOR_CHEAPSUIT",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [
+        "WOMEN",
+        "CIVIL_RIGHTS",
+        "GAY",
+        "FREE_SPEECH",
+        "DRUGS",
+        "IMMIGRATION"
+      ],
+      "bonusSkills": []
+    }
+  },
+  "LOCKSMITH": {
+    "typeName": "Locksmith",
+    "encounterNames": [
+      "Locksmith"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "SECURITY": 7
+    },
+    "weapons": [
+      {
+        "type": "CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_WORKCLOTHES",
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  },
+  "MILITARYPOLICE": {
+    "typeName": "Military Police",
+    "encounterNames": [
+      "Military Police"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "YOUNGADULT",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        5,
+        10
+      ],
+      "HEALTH": [
+        5,
+        10
+      ],
+      "STRENGTH": [
+        5,
+        10
+      ],
+      "WISDOM": [
+        5,
+        10
+      ]
+    },
+    "skills": {
+      "DRIVING": 4,
+      "MARTIAL_ARTS": 5,
+      "PISTOL": 5,
+      "PSYCHOLOGY": 5,
+      "RIFLE": 3,
+      "SHOTGUN": 5,
+      "SMG": 5
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_CARBINE_M4",
+        "ammoCount": 7,
+        "clipType": "CLIP_ASSAULT"
+      },
+      {
+        "type": "WEAPON_SHOTGUN_PUMP",
+        "ammoCount": 7,
+        "clipType": "CLIP_BUCKSHOT"
+      },
+      {
+        "type": "WEAPON_SEMIPISTOL_9MM",
+        "ammoCount": 7,
+        "clipType": "CLIP_9"
+      }
+    ],
+    "armor": "ARMOR_ARMYARMOR",
+    "flags": [
+      "KIDNAP_RESIST"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      0,
+      100
+    ],
+    "infiltration": [
+      0,
+      50
+    ],
+    "workLocations": [
+      "GOVERNMENT_ARMYBASE"
+    ],
+    "sleeper": {
+      "power": 4,
+      "embezzle": 500,
+      "views": [
+        "MILITARY",
+        "TORTURE",
+        "GAY",
+        "WOMEN"
+      ],
+      "bonusSkills": []
+    }
+  },
+  "SEAL": {
+    "typeName": "Navy SEAL",
+    "encounterNames": [
+      "Navy SEAL"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "YOUNGADULT",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        7,
+        10
+      ],
+      "HEALTH": [
+        7,
+        10
+      ],
+      "STRENGTH": [
+        7,
+        10
+      ],
+      "WISDOM": [
+        7,
+        10
+      ]
+    },
+    "skills": {
+      "DODGE": 5,
+      "MARTIAL_ARTS": 5,
+      "PISTOL": 5,
+      "RIFLE": 7
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_CARBINE_M4",
+        "ammoCount": 4,
+        "clipType": "CLIP_ASSAULT"
+      }
+    ],
+    "armor": "ARMOR_SEALSUIT",
+    "flags": [
+      "KIDNAP_RESIST"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      100,
+      150
+    ],
+    "infiltration": [
+      10,
+      40
+    ],
+    "workLocations": [
+      "GOVERNMENT_ARMYBASE"
+    ],
+    "sleeper": {
+      "power": 4,
+      "embezzle": 500,
+      "views": [
+        "MILITARY",
+        "TORTURE",
+        "GAY",
+        "WOMEN"
+      ],
+      "bonusSkills": []
+    }
+  },
+  "MILITARYOFFICER": {
+    "typeName": "Military Officer",
+    "encounterNames": [
+      "Military Officer"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MIDDLEAGED",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "CHARISMA": [
+        7,
+        10
+      ],
+      "INTELLIGENCE": [
+        7,
+        10
+      ],
+      "WISDOM": [
+        10,
+        10
+      ]
+    },
+    "skills": {
+      "MARTIAL_ARTS": 6,
+      "PERSUASION": 7,
+      "PISTOL": 6,
+      "PSYCHOLOGY": 6,
+      "RIFLE": 2
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_SEMIPISTOL_9MM",
+        "weight": 3,
+        "ammoCount": 4,
+        "clipType": "CLIP_9"
+      },
+      {
+        "type": "WEAPON_NONE"
+      }
+    ],
+    "armor": "ARMOR_MILITARY",
+    "flags": [
+      "KIDNAP_RESIST",
+      "ARCHCONSERVATIVE",
+      "DEBATE_MILITARY"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "HARD",
+    "juice": [
+      100,
+      150
+    ],
+    "infiltration": [
+      50,
+      80
+    ],
+    "workLocations": [
+      "GOVERNMENT_ARMYBASE"
+    ],
+    "sleeper": {
+      "power": 6,
+      "embezzle": 500,
+      "views": [
+        "MILITARY",
+        "TORTURE",
+        "GAY",
+        "WOMEN"
+      ],
+      "bonusSkills": []
+    }
+  },
+  "CCS_VIGILANTE": {
+    "typeName": "Vigilante",
+    "encounterNames": [
+      "CCS"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        4,
+        20
+      ],
+      "CHARISMA": [
+        1,
+        20
+      ],
+      "HEALTH": [
+        4,
+        20
+      ],
+      "HEART": [
+        1,
+        4
+      ],
+      "INTELLIGENCE": [
+        1,
+        20
+      ],
+      "STRENGTH": [
+        4,
+        20
+      ],
+      "WISDOM": [
+        8,
+        20
+      ]
+    },
+    "skills": {
+      "BUSINESS": 2,
+      "DRIVING": 5,
+      "MARTIAL_ARTS": 5,
+      "PISTOL": 6,
+      "PSYCHOLOGY": 2,
+      "RELIGION": 3,
+      "RIFLE": 6,
+      "SHOTGUN": 6
+    },
+    "weapons": [
+      {
+        "type": "CCS"
+      }
+    ],
+    "armor": null,
+    "flags": [
+      "KIDNAP_RESIST",
+      "CCS",
+      "HARDCORE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      90,
+      210
+    ],
+    "infiltration": [
+      50,
+      80
+    ],
+    "workLocations": [
+      "CCS_BAR",
+      "CCS_BOMBSHELTER",
+      "CCS_BUNKER"
+    ]
+  },
+  "CCS_SNIPER": {
+    "typeName": "Sniper",
+    "encounterNames": [
+      "CCS"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        6,
+        20
+      ],
+      "CHARISMA": [
+        1,
+        20
+      ],
+      "HEALTH": [
+        6,
+        20
+      ],
+      "HEART": [
+        1,
+        4
+      ],
+      "INTELLIGENCE": [
+        1,
+        20
+      ],
+      "STRENGTH": [
+        6,
+        20
+      ],
+      "WISDOM": [
+        8,
+        20
+      ]
+    },
+    "skills": {
+      "BUSINESS": 2,
+      "DRIVING": 5,
+      "MARTIAL_ARTS": 5,
+      "PSYCHOLOGY": 2,
+      "RELIGION": 3,
+      "RIFLE": 9
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_SEMIRIFLE_AR15",
+        "ammoCount": 7,
+        "clipType": "CLIP_ASSAULT_CIVILIAN"
+      }
+    ],
+    "armor": "ARMOR_TRENCHCOAT",
+    "flags": [
+      "KIDNAP_RESIST",
+      "CCS",
+      "HARDCORE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      90,
+      210
+    ],
+    "infiltration": [
+      50,
+      80
+    ],
+    "workLocations": [
+      "CCS_BAR",
+      "CCS_BOMBSHELTER",
+      "CCS_BUNKER"
+    ]
+  },
+  "CCS_MOLOTOV": {
+    "typeName": "Arsonist",
+    "encounterNames": [
+      "CCS"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        6,
+        20
+      ],
+      "CHARISMA": [
+        1,
+        20
+      ],
+      "HEALTH": [
+        6,
+        20
+      ],
+      "HEART": [
+        1,
+        4
+      ],
+      "INTELLIGENCE": [
+        1,
+        20
+      ],
+      "STRENGTH": [
+        6,
+        20
+      ],
+      "WISDOM": [
+        8,
+        20
+      ]
+    },
+    "skills": {
+      "BUSINESS": 2,
+      "DRIVING": 5,
+      "MARTIAL_ARTS": 5,
+      "PSYCHOLOGY": 2,
+      "RELIGION": 3,
+      "THROWING": 5
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_MOLOTOV",
+        "ammoCount": 5,
+        "clipType": "WEAPON_MOLOTOV"
+      }
+    ],
+    "armor": "ARMOR_TRENCHCOAT",
+    "flags": [
+      "KIDNAP_RESIST",
+      "CCS",
+      "HARDCORE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "juice": [
+      90,
+      210
+    ],
+    "infiltration": [
+      50,
+      80
+    ],
+    "workLocations": [
+      "CCS_BAR",
+      "CCS_BOMBSHELTER",
+      "CCS_BUNKER"
+    ]
+  },
+  "CCS_ARCHCONSERVATIVE": {
+    "typeName": "CCS Officer",
+    "encounterNames": [
+      "CCS Officer"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "MALE_BIAS",
+    "age": "MIDDLEAGED",
+    "species": "HUMAN",
+    "money": [
+      150,
+      200
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        4,
+        25
+      ],
+      "CHARISMA": [
+        1,
+        25
+      ],
+      "HEALTH": [
+        4,
+        25
+      ],
+      "HEART": [
+        1,
+        1
+      ],
+      "INTELLIGENCE": [
+        1,
+        25
+      ],
+      "STRENGTH": [
+        4,
+        25
+      ],
+      "WISDOM": [
+        10,
+        25
+      ]
+    },
+    "skills": {
+      "BUSINESS": 5,
+      "DODGE": 7,
+      "DRIVING": 7,
+      "MARTIAL_ARTS": 7,
+      "PISTOL": 9,
+      "PSYCHOLOGY": 5,
+      "RELIGION": 7,
+      "RIFLE": 9,
+      "SHOTGUN": 9
+    },
+    "weapons": [
+      {
+        "type": "WEAPON_SHOTGUN_AA12",
+        "ammoCount": 9,
+        "clipType": "CLIP_BUCKSHOT"
+      }
+    ],
+    "armor": "ARMOR_HEAVYARMOR",
+    "flags": [
+      "KIDNAP_RESIST",
+      "CCS",
+      "HARDCORE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "HARD",
+    "juice": [
+      500,
+      750
+    ],
+    "infiltration": [
+      90,
+      100
+    ],
+    "workLocations": [
+      "CCS_BAR",
+      "CCS_BOMBSHELTER",
+      "CCS_BUNKER"
+    ],
+    "sleeper": {
+      "power": 2,
+      "embezzle": 500,
+      "views": [],
+      "bonusSkills": [],
+      "snoopLoot": [
+        {
+          "item": "LOOT_CCS_BACKERLIST",
+          "condition": "POLICE"
+        }
+      ]
+    }
+  },
+  "GUARDDOG": {
+    "typeName": "Canine Hero",
+    "encounterNames": [
+      "Guard Dog"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "RANDOM",
+    "age": "DOGYEARS",
+    "species": "DOG",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        9,
+        15
+      ],
+      "HEART": [
+        1,
+        6
+      ],
+      "INTELLIGENCE": [
+        1,
+        1
+      ],
+      "STRENGTH": [
+        7,
+        12
+      ],
+      "WISDOM": [
+        1,
+        6
+      ]
+    },
+    "skills": {},
+    "weapons": [],
+    "armor": null,
+    "flags": [
+      "BRAVE"
+    ],
+    "stealthDifficulty": "HEROIC",
+    "disguiseDifficulty": "AVERAGE",
+    "workLocations": [
+      "GOVERNMENT_PRISON",
+      "GOVERNMENT_INTELLIGENCEHQ",
+      "GOVERNMENT_ARMYBASE",
+      "CORPORATE_HOUSE"
+    ]
+  },
+  "TANK": {
+    "typeName": "M1 Abrams Tank",
+    "encounterNames": [
+      "M1 Abrams Tank"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "NEUTRAL",
+    "age": "TEENAGER",
+    "species": "TANK",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {
+      "HEAVY_WEAPONS": 20
+    },
+    "weapons": [],
+    "armor": null,
+    "flags": [
+      "KIDNAP_RESIST",
+      "UNBREAKABLE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "GOVERNMENT_ARMYBASE"
+    ]
+  },
+  "GENETIC": {
+    "typeName": "Genetic Monster",
+    "encounterNames": [
+      "Genetic Monster",
+      "Genetic Nightmare",
+      "Writhing Mass",
+      "Something Bad",
+      "Horror Hound"
+    ],
+    "alignment": "CONSERVATIVE",
+    "gender": "RANDOM",
+    "age": "DOGYEARS",
+    "species": "MONSTER",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {
+      "AGILITY": [
+        1,
+        20
+      ],
+      "CHARISMA": [
+        1,
+        2
+      ],
+      "HEART": [
+        1,
+        6
+      ],
+      "INTELLIGENCE": [
+        1,
+        1
+      ],
+      "STRENGTH": [
+        1,
+        20
+      ],
+      "WISDOM": [
+        1,
+        6
+      ]
+    },
+    "skills": {},
+    "weapons": [],
+    "armor": null,
+    "flags": [
+      "BRAVE",
+      "BRAVE_FIRE"
+    ],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY",
+    "workLocations": [
+      "LABORATORY_GENETIC",
+      "CORPORATE_HOUSE"
+    ]
+  },
+  "PRISONER": {
+    "typeName": "PRISONER",
+    "encounterNames": [
+      "PRISONER"
+    ],
+    "alignment": "PUBLIC_MOOD",
+    "gender": "RANDOM",
+    "age": "MATURE",
+    "species": "HUMAN",
+    "money": [
+      20,
+      40
+    ],
+    "attributePoints": 40,
+    "attributes": {},
+    "skills": {},
+    "weapons": [],
+    "armor": null,
+    "flags": [],
+    "stealthDifficulty": "EASY",
+    "disguiseDifficulty": "EASY"
+  }
+}

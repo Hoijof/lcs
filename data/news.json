@@ -1,0 +1,456 @@
+{
+  "siteActions": {
+    "STOLEGROUND": {
+      "priority": 0,
+      "cap": 10,
+      "text": "theft",
+      "guardianText": "liberated enemy resources",
+      "flags": []
+    },
+    "UNLOCKEDDOOR": {
+      "priority": 0,
+      "cap": 10,
+      "text": "unlawful entry",
+      "guardianText": "picked locks",
+      "flags": []
+    },
+    "BROKEDOWNDOOR": {
+      "priority": 0,
+      "cap": 10,
+      "text": "breaking and entering",
+      "guardianText": "broke down doors",
+      "flags": []
+    },
+    "ATTACKED_MISTAKE": {
+      "priority": 7,
+      "cap": 10,
+      "violence": 12,
+      "text": "violence",
+      "flags": []
+    },
+    "ATTACKED": {
+      "priority": 4,
+      "cap": 10,
+      "violence": 4,
+      "text": "$CONDITION{CRIME:ATTACKED_MISTAKE:>:0:more violence:violence}",
+      "guardianText": "engaged in combat with Conservative forces",
+      "flags": []
+    },
+    "CARCHASE": {
+      "priority": 0,
+      "flags": [
+        "MAJORCRIME"
+      ]
+    },
+    "CARCRASH": {
+      "priority": 0,
+      "flags": [
+        "MAJORCRIME"
+      ]
+    },
+    "FOOTCHASE": {
+      "priority": 0,
+      "flags": [
+        "MAJORCRIME"
+      ]
+    },
+    "KILLEDSOMEBODY": {
+      "priority": 30,
+      "violence": 20,
+      "text": "murder",
+      "flags": []
+    },
+    "SHUTDOWNREACTOR": {
+      "priority": 100,
+      "politics": 100,
+      "text": "According to sources that were at the scene, the Liberal Crime Squad $CONDITION{LAW:NUCLEAR_POWER:=:2:contaminated the state's water supply yesterday by tampering with equipment on the site:nearly caused a catastrophic meltdown of the nuclear reactor}.",
+      "guardianText": "The Liberal Crime Squad $CONDITION{LAW:NUCLEAR_POWER:=:2:tampered with the state's water supply yesterday, demonstrating the extreme dangers of Nuclear Waste:brought the reactor to the verge of a nuclear meltdown, demonstrating the extreme vulnerability and danger of Nuclear Power Plants}.",
+      "flags": [
+        "MAJORCRIME"
+      ]
+    },
+    "POLICE_LOCKUP": {
+      "priority": 30,
+      "politics": 30,
+      "text": "According to sources that were at the scene, the Liberal Crime Squad allegedly freed or attempted to free prisoners from the police lockup.",
+      "guardianText": "The Liberal Crime Squad attempted to rescue innocent people from the police lockup, saving them from torture and brutality at the hands of Conservative police interrogators.",
+      "flags": [
+        "MAJORCRIME"
+      ]
+    },
+    "COURTHOUSE_LOCKUP": {
+      "priority": 30,
+      "politics": 30,
+      "text": "According to sources that were at the scene, the Liberal Crime Squad allegedly freed or attempted to free prisoners from the courthouse lockup.",
+      "guardianText": "The Liberal Crime Squad attempted to rescue innocent people from the courthouse lockup, saving them from the highly corrupt Conservative justice system.",
+      "flags": [
+        "MAJORCRIME"
+      ]
+    },
+    "PRISON_RELEASE": {
+      "priority": 50,
+      "politics": 50,
+      "text": "According to sources that were at the scene, the Liberal Crime Squad allegedly freed prisoners while in the facility.",
+      "guardianText": "The Liberal Crime Squad attempted to rescue innocent people from the abusive Conservative conditions at the prison.",
+      "flags": [
+        "MAJORCRIME"
+      ]
+    },
+    "JURYTAMPERING": {
+      "priority": 30,
+      "text": "According to police sources that were at the scene, the Liberal Crime Squad allegedly violated the sacred trust and attempted to influence a jury.",
+      "guardianText": "The Liberal Crime Squad has apologized over reports that the operation may have interfered with jury deliberations.",
+      "flags": [
+        "MAJORCRIME"
+      ]
+    },
+    "HACK_INTEL": {
+      "priority": 100,
+      "politics": 100,
+      "text": "According to police sources that were at the scene, intelligence officials seemed very nervous about something.",
+      "guardianText": "Liberal Crime Squad computer specialists worked to liberate information from CIA computers.",
+      "flags": [
+        "MAJORCRIME"
+      ]
+    },
+    "BREAK_SWEATSHOP": {
+      "priority": 8,
+      "cap": 10,
+      "politics": 10,
+      "text": "destruction of private property",
+      "guardianText": "damaged enemy infrastructure",
+      "flags": []
+    },
+    "BREAK_FACTORY": {
+      "priority": 8,
+      "cap": 10,
+      "politics": 10,
+      "text": "destruction of private property",
+      "guardianText": "damaged enemy infrastructure",
+      "flags": []
+    },
+    "HOUSE_PHOTOS": {
+      "priority": 100,
+      "politics": 100,
+      "text": "According to police sources that were at the scene, the owner of the house seemed very frantic about some missing property.",
+      "guardianText": "The Liberal Crime Squad was attempting to uncover the CEO's Conservative corruption.",
+      "flags": [
+        "MAJORCRIME"
+      ]
+    },
+    "CORP_FILES": {
+      "priority": 100,
+      "politics": 100,
+      "text": "According to police sources that were at the scene, executives on the scene seemed very nervous about something.",
+      "guardianText": "The Liberal Crime Squad was attempting to uncover the company's Conservative corruption.",
+      "flags": [
+        "MAJORCRIME"
+      ]
+    },
+    "FREE_RABBITS": {
+      "priority": 8,
+      "cap": 10,
+      "politics": 10,
+      "text": "tampering with lab animals",
+      "guardianText": "liberated abused animals",
+      "flags": []
+    },
+    "FREE_BEASTS": {
+      "priority": 12,
+      "cap": 10,
+      "politics": 10,
+      "text": "tampering with lab animals",
+      "guardianText": "liberated abused animals",
+      "flags": []
+    },
+    "ARSON": {
+      "priority": 0,
+      "text": "arson",
+      "guardianText": "brought righteous flame to Conservative property",
+      "flags": []
+    },
+    "TAGGING": {
+      "priority": 2,
+      "cap": 10,
+      "politics": 3,
+      "text": "vandalism",
+      "guardianText": "marked the site for Liberation",
+      "flags": []
+    },
+    "ARMORY": {
+      "priority": 100,
+      "violence": 100,
+      "text": "According to sources, the Liberal Crime Squad attempted to break into the armory.",
+      "guardianText": "Liberal Crime Squad infiltration specialists worked to liberate weapons from the oppressors.",
+      "flags": [
+        "MAJORCRIME"
+      ]
+    },
+    "VANDALISM": {
+      "priority": 2,
+      "cap": 10,
+      "politics": 5,
+      "text": "destruction of private property",
+      "guardianText": "damaged enemy infrastructure",
+      "flags": []
+    },
+    "BANKVAULTROBBERY": {
+      "priority": 100,
+      "text": "According to sources that were at the scene, the Liberal Crime Squad opened the bank vault, which held more than $100,000 at the time.",
+      "guardianText": "The Liberal Crime Squad opened the bank vault, showing the triumph of Liberal ideals over Conservative economics.",
+      "flags": [
+        "MAJORCRIME"
+      ]
+    },
+    "BANKTELLERROBBERY": {
+      "priority": 30,
+      "text": "robbery",
+      "guardianText": "liberated enemy resources",
+      "flags": []
+    },
+    "BANKSTICKUP": {
+      "priority": 100,
+      "text": "According to sources that were at the scene, the Liberal Crime Squad threatened innocent bystanders in order to rob the bank vault.",
+      "guardianText": "The Liberal Crime Squad demanded access to the bank vault, hoping to acquire the resources to overcome evil.",
+      "flags": [
+        "MAJORCRIME"
+      ]
+    }
+  },
+  "storyTypes": {
+    "MAJOREVENT": {
+      "priority": 30000,
+      "flags": []
+    },
+    "SQUAD_SITE": {
+      "priority": 0,
+      "headline": "$CONDITION{STORY:POSITIVE:=:true:LCS STRIKES $LOCATION:LCS RAMPAGE}",
+      "guardianHeadline": "$CONDITION{STORY:POSITIVE:=:true:LCS STRIKES $LOCATION:LCS SORRY}",
+      "text": "$NEWSCHERRY. The events took place at the $LOCATION.$LISTMAJORCRIMES$LISTMINORCRIMES",
+      "flags": [
+        "SHIFT_PUBLIC_OPINION",
+        "NEWSCHERRY"
+      ]
+    },
+    "SQUAD_ESCAPED": {
+      "priority": 10,
+      "headline": "LCS ESCAPES POLICE SIEGE",
+      "text": "Members of the Liberal Crime Squad escaped from a police siege yesterday, according to a spokesperson from the police department.",
+      "guardianText": "Members of the Liberal Crime Squad escaped from a police siege yesterday, according to a Liberal Crime Squad spokesperson.",
+      "flags": [
+        "LCSPRIORITY",
+        "SHIFT_PUBLIC_OPINION",
+        "SIEGE",
+        "NEWSCHERRY"
+      ]
+    },
+    "SQUAD_FLEDATTACK": {
+      "priority": 15,
+      "headline": "LCS ESCAPES POLICE SIEGE",
+      "text": "Members of the Liberal Crime Squad escaped from police officers during a raid yesterday, according to a spokesperson from the police department.",
+      "guardianText": "Members of the Liberal Crime Squad escaped from police officers during a raid yesterday, according to a Liberal Crime Squad spokesperson.",
+      "flags": [
+        "LCSPRIORITY",
+        "SHIFT_PUBLIC_OPINION",
+        "SIEGE",
+        "NEWSCHERRY"
+      ]
+    },
+    "SQUAD_DEFENDED": {
+      "priority": 30,
+      "headline": "LCS FIGHTS OFF COPS",
+      "text": "Members of the Liberal Crime Squad fought off a police raid yesterday, according to a spokesperson from the police department.",
+      "guardianText": "Members of the Liberal Crime Squad fought off a police raid yesterday, according to a Liberal Crime Squad spokesperson.",
+      "flags": [
+        "LCSPRIORITY",
+        "SHIFT_PUBLIC_OPINION",
+        "SIEGE",
+        "NEWSCHERRY"
+      ]
+    },
+    "SQUAD_BROKESIEGE": {
+      "priority": 45,
+      "headline": "LCS FIGHTS OFF COPS",
+      "text": "Members of the Liberal Crime Squad violently broke a police siege yesterday, according to a spokesperson from the police department.",
+      "guardianText": "Members of the Liberal Crime Squad valiently broke a police siege yesterday, according to a Liberal Crime Squad spokesperson.",
+      "flags": [
+        "LCSPRIORITY",
+        "SHIFT_PUBLIC_OPINION",
+        "SIEGE",
+        "NEWSCHERRY"
+      ]
+    },
+    "SQUAD_KILLED_SIEGEATTACK": {
+      "priority": 10,
+      "headline": "LCS SIEGE TRAGIC END",
+      "guardianHeadline": "POLICE KILL LCS MARTYRS",
+      "text": "Members of the Liberal Crime Squad were slain during a police raid yesterday, according to a spokesperson from the police department.",
+      "guardianText": "Members of the Liberal Crime Squad were extrajudicially murdered while resisting an unlawful search and seizure yesterday, according to a Liberal Crime Squad spokesperson.",
+      "flags": [
+        "LCSPRIORITY",
+        "SHIFT_PUBLIC_OPINION",
+        "SIEGE",
+        "NEWSCHERRY"
+      ]
+    },
+    "SQUAD_KILLED_SIEGEESCAPE": {
+      "priority": 15,
+      "headline": "LCS SIEGE TRAGIC END",
+      "guardianHeadline": "POLICE KILL LCS MARTYRS",
+      "text": "Members of the Liberal Crime Squad were slain trying to escape from a police siege yesterday, according to a spokesperson from the police department.",
+      "guardianText": "Members of the Liberal Crime Squad were extrajudicially murdered while exercising their right to freedom of movement yesterday, according to a Liberal Crime Squad spokesperson.",
+      "flags": [
+        "LCSPRIORITY",
+        "SHIFT_PUBLIC_OPINION",
+        "SIEGE",
+        "NEWSCHERRY"
+      ]
+    },
+    "SQUAD_KILLED_SITE": {
+      "priority": 10,
+      "headline": "$CONDITION{STORY:POSITIVE:=:true:LCS STRIKES $LOCATION:LCS RAMPAGE}",
+      "guardianHeadline": "$CONDITION{STORY:POSITIVE:=:true:LCS STRIKES $LOCATION:LCS SORRY}",
+      "text": "$NEWSCHERRY. The events took place at the $LOCATION.$LISTMAJORCRIMES$LISTMINORCRIMES $CONDITION{STORY:POSITIVE:=:true:Everyone in the LCS group was arrested or killed.:Fortunately, the LCS thugs were stopped by brave citizens.}",
+      "flags": [
+        "LCSPRIORITY",
+        "SHIFT_PUBLIC_OPINION",
+        "NEWSCHERRY"
+      ]
+    },
+    "CCS_SITE": {
+      "priority": 0,
+      "headline": "CCS STRIKES $LOCATION",
+      "text": "$NEWSCHERRY. The events took place at the $LOCATION.$LISTMAJORCRIMES$LISTMINORCRIMES",
+      "flags": [
+        "SHIFT_PUBLIC_OPINION",
+        "CCS_ACTION"
+      ]
+    },
+    "CCS_DEFENDED": {
+      "priority": 40,
+      "flags": [
+        "LCSPRIORITY"
+      ]
+    },
+    "CCS_KILLED_SIEGEATTACK": {
+      "priority": 40,
+      "flags": [
+        "LCSPRIORITY"
+      ]
+    },
+    "CCS_KILLED_SITE": {
+      "priority": 0,
+      "headline": "CCS STRIKES $LOCATION",
+      "text": "$NEWSCHERRY. The events took place at the $LOCATION.$LISTMAJORCRIMES$LISTMINORCRIMES $CONDITION{STORY:POSITIVE:=:true:Everyone in the CCS group was arrested or killed.:Fortunately, the CCS thugs were stopped by brave citizens.}",
+      "guardianText": "$NEWSCHERRY. The events took place at the $LOCATION.$LISTMAJORCRIMES$LISTMINORCRIMES Fortunately, the CCS thugs were stopped by brave citizens and got what they deserved.",
+      "flags": [
+        "SHIFT_PUBLIC_OPINION",
+        "CCS_ACTION"
+      ]
+    },
+    "CARTHEFT": {
+      "priority": 0,
+      "headline": "POLICE KILLED",
+      "text": "A routine arrest went horribly wrong yesterday, according to a spokesperson from the police department. A suspect, whose identity is unclear, killed $KILLEDSOMEBODY police $CONDITION{CRIME:KILLEDSOMEBODY:>:1:officers that were:officer that was} attempting to perform an arrest. A passerby had allegedly spotted the suspect committing a car theft. The $CONDITION{CRIME:KILLEDSOMEBODY:>:1:names of the officers have:name of the officer has} not been released pending notification of their $CONDITION{CRIME:KILLEDSOMEBODY:>:1:families:family}.",
+      "flags": [
+        "POLICE_KILLED",
+        "NEWSCHERRY"
+      ]
+    },
+    "MASSACRE": {
+      "priority": 10,
+      "flags": []
+    },
+    "KIDNAPREPORT": {
+      "priority": 20,
+      "headline": "$TYPENAME KIDNAPPED",
+      "text": "The disappearance of $SUBJECT is now considered a kidnapping, according to a police spokesperson. $GENERATENAME, speaking on behalf of the police department, stated \"We now believe that $SUBJECT was taken $DAYSMISSING days ago, by a person or persons yet undetermined. We have several leads and are confident that we will bring $SUBJECT back home and bring the kidnappers to justice. As the investigation is ongoing, I cannot be more specific at this time. To the citizens, please contact the department if you have any additional information.\"\n      According to sources, $SUBJECT's last known location was the $LOCATION. Police were seen searching the surrounding area yesterday.",
+      "guardianText": "The disappearance of $SUBJECT is now considered a kidnapping, according to a police spokesperson. $GENERATENAME, speaking on behalf of the police department, stated \"We now believe that $SUBJECT was taken $DAYSMISSING days ago, by a person or persons yet undetermined. We have several leads and are confident that we will bring $SUBJECT back home and bring the kidnappers to justice. As the investigation is ongoing, I cannot be more specific at this time. To the citizens, please contact the department if you have any additional information.\"\n        According to sources, $SUBJECT's last known location was the $LOCATION. Police were seen searching the surrounding area yesterday. Details are sketchy, but we are certain that the Liberal Crime Squad was definitely not involved.",
+      "flags": []
+    },
+    "NUDITYARREST": {
+      "priority": 0,
+      "headline": "POLICE KILLED",
+      "text": "A routine arrest went horribly wrong yesterday, according to a spokesperson from the police department. A suspect, whose identity is unclear, killed $KILLEDSOMEBODY police $CONDITION{CRIME:KILLEDSOMEBODY:>:1:officers that were:officer that was} attempting to perform an arrest. The incident apparently occurred as a response to a public nudity complaint. The $CONDITION{CRIME:KILLEDSOMEBODY:>:1:names of the officers have:name of the officer has} not been released pending notification of their $CONDITION{CRIME:KILLEDSOMEBODY:>:1:families:family}.",
+      "flags": [
+        "POLICE_KILLED",
+        "NEWSCHERRY"
+      ]
+    },
+    "WANTEDARREST": {
+      "priority": 0,
+      "headline": "POLICE KILLED",
+      "text": "$KILLEDSOMEBODY police $CONDITION{CRIME:KILLEDSOMEBODY:>:1:officers were:officer was} killed in the line of duty yesterday according to a spokesperson from the police department. A suspect, identified only as a member of the radical political group known as the Liberal Crime Squad, is believed to have killed $KILLEDSOMEBODY $CONDITION{CRIME:KILLEDSOMEBODY:>:1:officers:officer} while they were attempting to perform an arrest. The $CONDITION{CRIME:KILLEDSOMEBODY:>:1:names of the officers have:name of the officer has} not been released pending notification of their $CONDITION{CRIME:KILLEDSOMEBODY:>:1:families:family}.",
+      "flags": [
+        "SHIFT_PUBLIC_OPINION",
+        "POLICE_KILLED",
+        "NEWSCHERRY"
+      ]
+    },
+    "DRUGARREST": {
+      "priority": 0,
+      "headline": "POLICE KILLED",
+      "text": "A routine arrest went horribly wrong yesterday, according to a spokesperson from the police department. A suspect, whose identity is unclear, killed $KILLEDSOMEBODY police $CONDITION{CRIME:KILLEDSOMEBODY:>:1:officers that were:officer that was} attempting to perform an arrest. The suspect was allegedly selling \"pot brownies\". The $CONDITION{CRIME:KILLEDSOMEBODY:>:1:names of the officers have:name of the officer has} not been released pending notification of their $CONDITION{CRIME:KILLEDSOMEBODY:>:1:families:family}.",
+      "flags": [
+        "POLICE_KILLED",
+        "NEWSCHERRY"
+      ]
+    },
+    "GRAFFITIARREST": {
+      "priority": 0,
+      "headline": "POLICE KILLED",
+      "text": "$KILLEDSOMEBODY police $CONDITION{CRIME:KILLEDSOMEBODY:>:1:officers were:officer was} killed in the line of duty yesterday according to a spokesperson from the police department. A suspect, identified only as a member of the radical political group known as the Liberal Crime Squad, is believed to have killed $KILLEDSOMEBODY $CONDITION{CRIME:KILLEDSOMEBODY:>:1:officers:officer} while they were attempting to perform an arrest. The $CONDITION{CRIME:KILLEDSOMEBODY:>:1:names of the officers have:name of the officer has} not been released pending notification of their $CONDITION{CRIME:KILLEDSOMEBODY:>:1:families:family}.",
+      "flags": [
+        "SHIFT_PUBLIC_OPINION",
+        "POLICE_KILLED",
+        "NEWSCHERRY"
+      ]
+    },
+    "BURIALARREST": {
+      "priority": 0,
+      "headline": "POLICE KILLED",
+      "text": "A routine arrest went horribly wrong yesterday, according to a spokesperson from the police department. A suspect, whose identity is unclear, killed $KILLEDSOMEBODY police $CONDITION{CRIME:KILLEDSOMEBODY:>:1:officers that were:officer that was} attempting to perform an arrest. A passerby allegedly called the authorities after seeing the suspect dragging what appeared to be a corpse through an empty lot. The $CONDITION{CRIME:KILLEDSOMEBODY:>:1:names of the officers have:name of the officer has} not been released pending notification of their $CONDITION{CRIME:KILLEDSOMEBODY:>:1:families:family}.",
+      "flags": [
+        "POLICE_KILLED",
+        "NEWSCHERRY"
+      ]
+    },
+    "TROUBLEARREST": {
+      "priority": 0,
+      "headline": "POLICE KILLED",
+      "text": "A protest turned violent yesterday, resulting in the $CONDITION{CRIME:KILLEDSOMEBODY:>:1:deaths:death} of $KILLEDSOMEBODY police $CONDITION{CRIME:KILLEDSOMEBODY:>:1:officers:officer}. A suspect, identified only as a member of the radical political group known as the Liberal Crime Squad, is believed to have provoked an altercation with police which led to the violence. The $CONDITION{CRIME:KILLEDSOMEBODY:>:1:names of the officers have:name of the officer has} not been released pending notification of their $CONDITION{CRIME:KILLEDSOMEBODY:>:1:families:family}.",
+      "flags": [
+        "POLICE_KILLED",
+        "NEWSCHERRY"
+      ]
+    },
+    "RAID_CORPSESFOUND": {
+      "priority": 0,
+      "flags": []
+    },
+    "RAID_GUNSFOUND": {
+      "priority": 0,
+      "flags": []
+    },
+    "HOSTAGE_RESCUED": {
+      "priority": 0,
+      "flags": []
+    },
+    "HOSTAGE_ESCAPES": {
+      "priority": 0,
+      "flags": []
+    },
+    "CCS_NOBACKERS": {
+      "priority": 8000,
+      "headline": "FBI HUNTS CCS",
+      "text": "The FBI investigation into the Conservative Crime Squad's government connections has led to the arrest of more than a dozen elected officials and revealed extensive corruption in law enforcement. \"The uphevals in the police force, and arrest of corrupt officials, are only the beginning,\" FBI Chief Roberta T. Malton said during a news conference. \"A major focus of our efforts will be on the complete destruction of the Conservative Crime Squad. Within six months, we'll have their entire leadership, dead or alive. I personally guarantee it.\"",
+      "flags": []
+    },
+    "CCS_DEFEATED": {
+      "priority": 8000,
+      "headline": "RAIDS END CCS",
+      "text": "An elite FBI force conducted simultaneous raids on several suspected Conservative Crime Squad safehouses in the early hours. Despite resistance from CCS terrorists armed with automatic weapons and body armor, no FBI agents were killed in the raids, and all three raids were successful. Seventeen suspects were killed in the fighting, and twenty-three are now in custody. The Conservative Crime Squad fell on hard times when the alternative newspaper Liberal Guardian published 1147 pages of documents showing extensive government support for the group. The ensuing scandal led to the arrest of twenty-five members of Congress, as well as several leadership figures in the Conservative Party's National Committee. \"I want parents to rest easy tonight, \" FBI Chief Roberta T. Malton said during a news conference to announce the raids. \"You don't need the Liberal Crime Squad to protect you. The Government can handle it.\"",
+      "flags": []
+    }
+  }
+}

@@ -1,0 +1,6483 @@
+{
+  "RESIDENTIAL_APARTMENT_UPSCALE": {
+    "names": [
+      {
+        "name": "$SURNAME Condominiums",
+        "shortName": "Condos"
+      }
+    ],
+    "ccsName": "University Dormitory",
+    "base": {
+      "rentPrice": 1500,
+      "secrecy": 12,
+      "flags": []
+    },
+    "trouble": {
+      "map": "apartment.tmx",
+      "views": [
+        "TAXES",
+        "CEO_SALARY",
+        "GUN_CONTROL"
+      ],
+      "newsHeader": "TAXES",
+      "disguises": [],
+      "flags": [
+        "MID_SECURITY",
+        "RESIDENTIAL"
+      ],
+      "loot": [
+        {
+          "weight": 33,
+          "items": [
+            {
+              "item": "WEAPON_BASEBALLBAT"
+            },
+            {
+              "item": "WEAPON_COMBATKNIFE"
+            },
+            {
+              "item": "WEAPON_DAISHO"
+            },
+            {
+              "item": "WEAPON_SHOTGUN_PUMP"
+            },
+            {
+              "item": "WEAPON_REVOLVER_44",
+              "condition": "LAW:GUN_CONTROL:<=:1"
+            },
+            {
+              "item": "WEAPON_SEMIPISTOL_45",
+              "condition": "LAW:GUN_CONTROL:<=:0"
+            },
+            {
+              "item": "WEAPON_SEMIRIFLE_AR15",
+              "condition": "LAW:GUN_CONTROL:<=:-1"
+            },
+            {
+              "item": "WEAPON_AUTORIFLE_M16",
+              "condition": "LAW:GUN_CONTROL:=:-2"
+            }
+          ]
+        },
+        {
+          "weight": 48,
+          "items": [
+            {
+              "item": "ARMOR_EXPENSIVEDRESS"
+            },
+            {
+              "item": "ARMOR_BLACKDRESS"
+            },
+            {
+              "item": "ARMOR_EXPENSIVESUIT"
+            },
+            {
+              "item": "ARMOR_BLACKSUIT"
+            },
+            {
+              "item": "ARMOR_BONDAGEGEAR"
+            },
+            {
+              "item": "ARMOR_CIVILIANARMOR"
+            },
+            {
+              "item": "ARMOR_BLACKROBE"
+            },
+            {
+              "item": "ARMOR_LABCOAT"
+            }
+          ]
+        },
+        {
+          "weight": 92,
+          "items": [
+            {
+              "item": "LOOT_EXPENSIVEJEWELERY"
+            }
+          ]
+        },
+        {
+          "weight": 827,
+          "items": [
+            {
+              "item": "LOOT_CELLPHONE"
+            },
+            {
+              "item": "LOOT_SILVERWARE"
+            },
+            {
+              "item": "LOOT_PDA"
+            },
+            {
+              "item": "LOOT_CHEAPJEWELERY"
+            },
+            {
+              "item": "LOOT_COMPUTER"
+            }
+          ]
+        }
+      ],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "SCIENTIST_EMINENT",
+          "weight": 1
+        },
+        {
+          "type": "CORPORATE_MANAGER",
+          "weight": 5
+        },
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 5
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 1
+        },
+        {
+          "type": "TEENAGER",
+          "weight": 3
+        },
+        {
+          "type": "JUDGE_LIBERAL",
+          "weight": 1
+        },
+        {
+          "type": "JUDGE_CONSERVATIVE",
+          "weight": 1
+        },
+        {
+          "type": "RADIOPERSONALITY",
+          "weight": 1
+        },
+        {
+          "type": "NEWSANCHOR",
+          "weight": 1
+        },
+        {
+          "type": "LAWYER",
+          "weight": 5
+        },
+        {
+          "type": "DOCTOR",
+          "weight": 5
+        },
+        {
+          "type": "PSYCHOLOGIST",
+          "weight": 1
+        },
+        {
+          "type": "NURSE",
+          "weight": 1
+        },
+        {
+          "type": "COLLEGESTUDENT",
+          "weight": 1
+        },
+        {
+          "type": "MUSICIAN",
+          "weight": 1
+        },
+        {
+          "type": "PROSTITUTE",
+          "weight": 3
+        },
+        {
+          "type": "MAILMAN",
+          "weight": 1
+        },
+        {
+          "type": "CRITIC_ART",
+          "weight": 1
+        },
+        {
+          "type": "CRITIC_MUSIC",
+          "weight": 1
+        },
+        {
+          "type": "AUTHOR",
+          "weight": 1
+        },
+        {
+          "type": "JOURNALIST",
+          "weight": 1
+        },
+        {
+          "type": "SOCIALITE",
+          "weight": 2
+        },
+        {
+          "type": "PAINTER",
+          "weight": 1
+        },
+        {
+          "type": "SCULPTOR",
+          "weight": 1
+        },
+        {
+          "type": "DANCER",
+          "weight": 1
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 1
+        },
+        {
+          "type": "FASHIONDESIGNER",
+          "weight": 1
+        },
+        {
+          "type": "THIEF",
+          "weight": 1
+        },
+        {
+          "type": "ACTOR",
+          "weight": 1
+        },
+        {
+          "type": "ATHLETE",
+          "weight": 1
+        },
+        {
+          "type": "LOCKSMITH",
+          "weight": 1
+        },
+        {
+          "type": "SECURITYGUARD",
+          "weight": 10,
+          "condition": "SPEC:RESTRICTED:=:True"
+        },
+        {
+          "type": "SECURITYGUARD",
+          "weight": 90,
+          "condition": "SPEC:RESTRICTED:=:True&VAR:highSecurity:>:0"
+        },
+        {
+          "type": "GUARDDOG",
+          "weight": 50,
+          "condition": "SPEC:RESTRICTED:=:True&VAR:highSecurity:>:0"
+        },
+        {
+          "type": "COP",
+          "weight": 15,
+          "condition": "SPEC:RESTRICTED:=:True&VAR:highSecurity:>:0"
+        },
+        {
+          "type": "GANGUNIT",
+          "weight": 10,
+          "condition": "SPEC:RESTRICTED:=:True&VAR:highSecurity:>:0&LAW:POLICE:<=:-1"
+        },
+        {
+          "type": "DEATHSQUAD",
+          "weight": 5,
+          "condition": "SPEC:RESTRICTED:=:True&VAR:highSecurity:>:0&LAW:POLICE:=:-2&LAW:DEATH_PENALTY:=:-2"
+        }
+      ]
+    }
+  },
+  "GOVERNMENT_POLICE_STATION": {
+    "names": [
+      {
+        "name": "Police Station"
+      },
+      {
+        "name": "Death Squad HQ",
+        "condition": "LAW:POLICE:=:-2&LAW:DEATH_PENALTY:=:-2"
+      }
+    ],
+    "ccsName": "Seedy Back Alley(tm)",
+    "trouble": {
+      "map": "GOVERNMENT_POLICE_STATION",
+      "views": [
+        "POLICE",
+        "PRISONS",
+        "DRUGS"
+      ],
+      "newsHeader": "POLICE",
+      "disguises": [
+        {
+          "armor": "ARMOR_POLICEUNIFORM"
+        },
+        {
+          "armor": "ARMOR_POLICEARMOR"
+        },
+        {
+          "armor": "ARMOR_DEATHSQUADUNIFORM",
+          "condition": "LAW:DEATH_PENALTY:=:-2&LAW:POLICE:=:-2"
+        },
+        {
+          "armor": "ARMOR_SWATARMOR",
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "armor": "ARMOR_SWATARMOR",
+          "partial": true,
+          "condition": "VAR:highSecurity:=:0"
+        }
+      ],
+      "flags": [
+        "HIGH_SECURITY",
+        "NEWS_PRIORITY_HIGH"
+      ],
+      "loot": [
+        {
+          "weight": 40,
+          "items": [
+            {
+              "item": "WEAPON_NIGHTSTICK",
+              "condition": "LAW:GUN_CONTROL:=:2"
+            },
+            {
+              "item": "WEAPON_NIGHTSTICK",
+              "condition": "LAW:GUN_CONTROL:>=:1"
+            },
+            {
+              "item": "WEAPON_SHOTGUN_PUMP",
+              "condition": "LAW:GUN_CONTROL:>=:0"
+            },
+            {
+              "item": "WEAPON_SEMIPISTOL_9MM",
+              "condition": "LAW:GUN_CONTROL:>=:-1"
+            },
+            {
+              "item": "WEAPON_SMG_MP5",
+              "condition": "LAW:GUN_CONTROL:<=:1"
+            },
+            {
+              "item": "WEAPON_CARBINE_M4",
+              "condition": "LAW:GUN_CONTROL:<=:0"
+            },
+            {
+              "item": "WEAPON_AUTORIFLE_M16",
+              "condition": "LAW:GUN_CONTROL:<=:-1"
+            },
+            {
+              "item": "WEAPON_AUTORIFLE_M16",
+              "condition": "LAW:GUN_CONTROL:=:-2"
+            }
+          ]
+        },
+        {
+          "weight": 38,
+          "items": [
+            {
+              "item": "ARMOR_POLICEUNIFORM",
+              "condition": "LAW:GUN_CONTROL:=:2"
+            },
+            {
+              "item": "ARMOR_POLICEUNIFORM",
+              "condition": "LAW:GUN_CONTROL:>=:1"
+            },
+            {
+              "item": "ARMOR_POLICEARMOR",
+              "condition": "LAW:GUN_CONTROL:>=:0"
+            },
+            {
+              "item": "ARMOR_POLICEUNIFORM",
+              "condition": "LAW:GUN_CONTROL:>=:-1"
+            },
+            {
+              "item": "ARMOR_SWATARMOR",
+              "condition": "LAW:GUN_CONTROL:<=:1"
+            },
+            {
+              "item": "ARMOR_POLICEUNIFORM",
+              "condition": "LAW:GUN_CONTROL:<=:0"
+            },
+            {
+              "item": "ARMOR_POLICEARMOR",
+              "condition": "LAW:GUN_CONTROL:<=:-1"
+            },
+            {
+              "item": "ARMOR_DEATHSQUADUNIFORM",
+              "condition": "LAW:POLICE:=:-2&LAW:DEATH_PENALTY:=:-2"
+            }
+          ]
+        },
+        {
+          "weight": 46,
+          "items": [
+            {
+              "item": "LOOT_POLICERECORDS"
+            }
+          ]
+        },
+        {
+          "weight": 876,
+          "items": [
+            {
+              "item": "LOOT_CELLPHONE"
+            },
+            {
+              "item": "LOOT_PDA"
+            },
+            {
+              "item": "LOOT_COMPUTER"
+            }
+          ]
+        }
+      ],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "SCIENTIST_LABTECH",
+          "weight": 1
+        },
+        {
+          "type": "CORPORATE_MANAGER",
+          "weight": 1
+        },
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 50
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 1
+        },
+        {
+          "type": "TEENAGER",
+          "weight": 5
+        },
+        {
+          "type": "COP",
+          "weight": 500
+        },
+        {
+          "type": "NEGOTIATOR",
+          "weight": 250,
+          "condition": "LAW:POLICE:=:2"
+        },
+        {
+          "type": "JUDGE_LIBERAL",
+          "weight": 1
+        },
+        {
+          "type": "JUDGE_CONSERVATIVE",
+          "weight": 1
+        },
+        {
+          "type": "AGENT",
+          "weight": 1
+        },
+        {
+          "type": "RADIOPERSONALITY",
+          "weight": 1
+        },
+        {
+          "type": "NEWSANCHOR",
+          "weight": 1
+        },
+        {
+          "type": "MILITARYOFFICER",
+          "weight": 1
+        },
+        {
+          "type": "LAWYER",
+          "weight": 1
+        },
+        {
+          "type": "DOCTOR",
+          "weight": 1
+        },
+        {
+          "type": "PSYCHOLOGIST",
+          "weight": 1
+        },
+        {
+          "type": "NURSE",
+          "weight": 1
+        },
+        {
+          "type": "SEWERWORKER",
+          "weight": 1
+        },
+        {
+          "type": "COLLEGESTUDENT",
+          "weight": 1
+        },
+        {
+          "type": "MUSICIAN",
+          "weight": 1
+        },
+        {
+          "type": "MATHEMATICIAN",
+          "weight": 1
+        },
+        {
+          "type": "TEACHER",
+          "weight": 1
+        },
+        {
+          "type": "HSDROPOUT",
+          "weight": 10
+        },
+        {
+          "type": "BUM",
+          "weight": 10
+        },
+        {
+          "type": "GANGMEMBER",
+          "weight": 10
+        },
+        {
+          "type": "CRACKHEAD",
+          "weight": 10
+        },
+        {
+          "type": "PRIEST",
+          "weight": 5
+        },
+        {
+          "type": "ENGINEER",
+          "weight": 1
+        },
+        {
+          "type": "FASTFOODWORKER",
+          "weight": 1
+        },
+        {
+          "type": "BAKER",
+          "weight": 1
+        },
+        {
+          "type": "BARISTA",
+          "weight": 1
+        },
+        {
+          "type": "BARTENDER",
+          "weight": 1
+        },
+        {
+          "type": "TELEMARKETER",
+          "weight": 1
+        },
+        {
+          "type": "CARSALESMAN",
+          "weight": 1
+        },
+        {
+          "type": "OFFICEWORKER",
+          "weight": 1
+        },
+        {
+          "type": "FOOTBALLCOACH",
+          "weight": 1
+        },
+        {
+          "type": "PROSTITUTE",
+          "weight": 10
+        },
+        {
+          "type": "MAILMAN",
+          "weight": 1
+        },
+        {
+          "type": "GARBAGEMAN",
+          "weight": 1
+        },
+        {
+          "type": "PLUMBER",
+          "weight": 1
+        },
+        {
+          "type": "CHEF",
+          "weight": 1
+        },
+        {
+          "type": "CONSTRUCTIONWORKER",
+          "weight": 1
+        },
+        {
+          "type": "AMATEURMAGICIAN",
+          "weight": 1
+        },
+        {
+          "type": "HICK",
+          "weight": 1
+        },
+        {
+          "type": "SOLDIER",
+          "weight": 1
+        },
+        {
+          "type": "VETERAN",
+          "weight": 2
+        },
+        {
+          "type": "HIPPIE",
+          "weight": 1
+        },
+        {
+          "type": "CRITIC_ART",
+          "weight": 1
+        },
+        {
+          "type": "CRITIC_MUSIC",
+          "weight": 1
+        },
+        {
+          "type": "AUTHOR",
+          "weight": 1
+        },
+        {
+          "type": "JOURNALIST",
+          "weight": 1
+        },
+        {
+          "type": "SOCIALITE",
+          "weight": 1
+        },
+        {
+          "type": "BIKER",
+          "weight": 5
+        },
+        {
+          "type": "TRUCKER",
+          "weight": 1
+        },
+        {
+          "type": "TAXIDRIVER",
+          "weight": 1
+        },
+        {
+          "type": "PROGRAMMER",
+          "weight": 1
+        },
+        {
+          "type": "NUN",
+          "weight": 1
+        },
+        {
+          "type": "RETIREE",
+          "weight": 1
+        },
+        {
+          "type": "PAINTER",
+          "weight": 1
+        },
+        {
+          "type": "SCULPTOR",
+          "weight": 1
+        },
+        {
+          "type": "DANCER",
+          "weight": 1
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 1
+        },
+        {
+          "type": "CAMERAMAN",
+          "weight": 1
+        },
+        {
+          "type": "HAIRSTYLIST",
+          "weight": 1
+        },
+        {
+          "type": "FASHIONDESIGNER",
+          "weight": 1
+        },
+        {
+          "type": "CLERK",
+          "weight": 1
+        },
+        {
+          "type": "THIEF",
+          "weight": 10
+        },
+        {
+          "type": "ACTOR",
+          "weight": 1
+        },
+        {
+          "type": "YOGAINSTRUCTOR",
+          "weight": 1
+        },
+        {
+          "type": "MARTIALARTIST",
+          "weight": 1
+        },
+        {
+          "type": "ATHLETE",
+          "weight": 1
+        },
+        {
+          "type": "LOCKSMITH",
+          "weight": 5
+        },
+        {
+          "type": "WORKER_FACTORY_NONUNION",
+          "weight": 1,
+          "condition": "LAW:LABOR:<:2"
+        },
+        {
+          "type": "WORKER_FACTORY_UNION",
+          "weight": 1,
+          "condition": "LAW:LABOR:>=:0"
+        },
+        {
+          "type": "DEATHSQUAD",
+          "weight": 400,
+          "condition": "LAW:DEATH_PENALTY:=:-2&LAW:POLICE:=:-2"
+        },
+        {
+          "type": "GANGUNIT",
+          "weight": 400,
+          "condition": "LAW:POLICE:<=:-1"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:NUCLEAR_POWER:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 5,
+          "condition": "LAW:NUCLEAR_POWER:=:-2&LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "EDUCATOR",
+          "weight": 1,
+          "condition": "LAW:POLICE:=:-2&LAW:PRISON:=:-2"
+        },
+        {
+          "type": "PRISONGUARD",
+          "weight": 1,
+          "condition": "LAW:POLICE:>:-2|LAW:PRISON:>:-2"
+        },
+        {
+          "type": "COP",
+          "weight": 500,
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "type": "NEGOTIATOR",
+          "weight": 250,
+          "condition": "LAW:POLICE:=:2&VAR:highSecurity:>:0"
+        }
+      ]
+    }
+  },
+  "GOVERNMENT_COURTHOUSE": {
+    "names": [
+      {
+        "name": "Courthouse"
+      },
+      {
+        "name": "Halls of Ultimate Judgement",
+        "shortName": "Hall of Judgement",
+        "condition": "LAW:DEATH_PENALTY:=:-2"
+      }
+    ],
+    "ccsName": "Abortion Clinic",
+    "trouble": {
+      "map": "GOVERNMENT_COURTHOUSE",
+      "views": [
+        "DEATH_PENALTY",
+        "JUSTICES",
+        "FREE_SPEECH",
+        "GAY",
+        "WOMEN",
+        "CIVIL_RIGHTS"
+      ],
+      "newsHeader": "JUSTICES",
+      "disguises": [
+        {
+          "armor": "ARMOR_BLACKROBE"
+        },
+        {
+          "armor": "ARMOR_BLACKSUIT"
+        },
+        {
+          "armor": "ARMOR_BLACKDRESS"
+        },
+        {
+          "armor": "ARMOR_CHEAPSUIT"
+        },
+        {
+          "armor": "ARMOR_CHEAPDRESS"
+        },
+        {
+          "armor": "ARMOR_EXPENSIVESUIT"
+        },
+        {
+          "armor": "ARMOR_EXPENSIVEDRESS"
+        },
+        {
+          "armor": "ARMOR_POLICEUNIFORM"
+        },
+        {
+          "armor": "ARMOR_POLICEARMOR"
+        },
+        {
+          "armor": "ARMOR_DEATHSQUADUNIFORM",
+          "condition": "LAW:DEATH_PENALTY:=:-2&LAW:POLICE:=:-2"
+        },
+        {
+          "armor": "ARMOR_SWATARMOR",
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "armor": "ARMOR_SWATARMOR",
+          "partial": true,
+          "condition": "VAR:highSecurity:=:0"
+        }
+      ],
+      "flags": [
+        "NEWS_PRIORITY_HIGH",
+        "HIGH_SECURITY"
+      ],
+      "loot": [
+        {
+          "weight": 5,
+          "items": [
+            {
+              "item": "LOOT_JUDGEFILES"
+            }
+          ]
+        },
+        {
+          "weight": 95,
+          "items": [
+            {
+              "item": "LOOT_CELLPHONE"
+            },
+            {
+              "item": "LOOT_PDA"
+            },
+            {
+              "item": "LOOT_COMPUTER"
+            }
+          ]
+        }
+      ],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "SCIENTIST_LABTECH",
+          "weight": 1
+        },
+        {
+          "type": "SCIENTIST_EMINENT",
+          "weight": 1
+        },
+        {
+          "type": "CORPORATE_MANAGER",
+          "weight": 1
+        },
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 50
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 50
+        },
+        {
+          "type": "TEENAGER",
+          "weight": 1
+        },
+        {
+          "type": "JUDGE_LIBERAL",
+          "weight": 20
+        },
+        {
+          "type": "JUDGE_CONSERVATIVE",
+          "weight": 20
+        },
+        {
+          "type": "AGENT",
+          "weight": 1
+        },
+        {
+          "type": "RADIOPERSONALITY",
+          "weight": 1
+        },
+        {
+          "type": "NEWSANCHOR",
+          "weight": 1
+        },
+        {
+          "type": "MILITARYOFFICER",
+          "weight": 1
+        },
+        {
+          "type": "LAWYER",
+          "weight": 200
+        },
+        {
+          "type": "PSYCHOLOGIST",
+          "weight": 20
+        },
+        {
+          "type": "SEWERWORKER",
+          "weight": 1
+        },
+        {
+          "type": "COLLEGESTUDENT",
+          "weight": 1
+        },
+        {
+          "type": "MUSICIAN",
+          "weight": 1
+        },
+        {
+          "type": "MATHEMATICIAN",
+          "weight": 1
+        },
+        {
+          "type": "TEACHER",
+          "weight": 1
+        },
+        {
+          "type": "HSDROPOUT",
+          "weight": 1
+        },
+        {
+          "type": "BUM",
+          "weight": 1
+        },
+        {
+          "type": "GANGMEMBER",
+          "weight": 1
+        },
+        {
+          "type": "CRACKHEAD",
+          "weight": 1
+        },
+        {
+          "type": "PRIEST",
+          "weight": 1
+        },
+        {
+          "type": "ENGINEER",
+          "weight": 1
+        },
+        {
+          "type": "FASTFOODWORKER",
+          "weight": 1
+        },
+        {
+          "type": "BAKER",
+          "weight": 1
+        },
+        {
+          "type": "BARISTA",
+          "weight": 1
+        },
+        {
+          "type": "BARTENDER",
+          "weight": 1
+        },
+        {
+          "type": "TELEMARKETER",
+          "weight": 1
+        },
+        {
+          "type": "CARSALESMAN",
+          "weight": 2
+        },
+        {
+          "type": "OFFICEWORKER",
+          "weight": 50
+        },
+        {
+          "type": "FOOTBALLCOACH",
+          "weight": 1
+        },
+        {
+          "type": "PROSTITUTE",
+          "weight": 1
+        },
+        {
+          "type": "MAILMAN",
+          "weight": 1
+        },
+        {
+          "type": "GARBAGEMAN",
+          "weight": 1
+        },
+        {
+          "type": "PLUMBER",
+          "weight": 1
+        },
+        {
+          "type": "CHEF",
+          "weight": 1
+        },
+        {
+          "type": "CONSTRUCTIONWORKER",
+          "weight": 1
+        },
+        {
+          "type": "AMATEURMAGICIAN",
+          "weight": 1
+        },
+        {
+          "type": "HICK",
+          "weight": 1
+        },
+        {
+          "type": "SOLDIER",
+          "weight": 1
+        },
+        {
+          "type": "VETERAN",
+          "weight": 2
+        },
+        {
+          "type": "HIPPIE",
+          "weight": 1
+        },
+        {
+          "type": "CRITIC_ART",
+          "weight": 1
+        },
+        {
+          "type": "CRITIC_MUSIC",
+          "weight": 1
+        },
+        {
+          "type": "AUTHOR",
+          "weight": 1
+        },
+        {
+          "type": "JOURNALIST",
+          "weight": 1
+        },
+        {
+          "type": "SOCIALITE",
+          "weight": 1
+        },
+        {
+          "type": "BIKER",
+          "weight": 1
+        },
+        {
+          "type": "TRUCKER",
+          "weight": 1
+        },
+        {
+          "type": "TAXIDRIVER",
+          "weight": 1
+        },
+        {
+          "type": "PROGRAMMER",
+          "weight": 1
+        },
+        {
+          "type": "NUN",
+          "weight": 1
+        },
+        {
+          "type": "RETIREE",
+          "weight": 1
+        },
+        {
+          "type": "PAINTER",
+          "weight": 1
+        },
+        {
+          "type": "SCULPTOR",
+          "weight": 1
+        },
+        {
+          "type": "DANCER",
+          "weight": 1
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 1
+        },
+        {
+          "type": "CAMERAMAN",
+          "weight": 1
+        },
+        {
+          "type": "HAIRSTYLIST",
+          "weight": 1
+        },
+        {
+          "type": "FASHIONDESIGNER",
+          "weight": 1
+        },
+        {
+          "type": "CLERK",
+          "weight": 1
+        },
+        {
+          "type": "THIEF",
+          "weight": 3
+        },
+        {
+          "type": "ACTOR",
+          "weight": 1
+        },
+        {
+          "type": "YOGAINSTRUCTOR",
+          "weight": 1
+        },
+        {
+          "type": "MARTIALARTIST",
+          "weight": 1
+        },
+        {
+          "type": "ATHLETE",
+          "weight": 1
+        },
+        {
+          "type": "LOCKSMITH",
+          "weight": 5
+        },
+        {
+          "type": "COP",
+          "weight": 200
+        },
+        {
+          "type": "NEGOTIATOR",
+          "weight": 100,
+          "condition": "LAW:POLICE:=:2"
+        },
+        {
+          "type": "COP",
+          "weight": 1800,
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "type": "NEGOTIATOR",
+          "weight": 900,
+          "condition": "LAW:POLICE:=:2&VAR:highSecurity:>:0"
+        },
+        {
+          "type": "WORKER_FACTORY_NONUNION",
+          "weight": 1,
+          "condition": "LAW:LABOR:<:2"
+        },
+        {
+          "type": "WORKER_FACTORY_UNION",
+          "weight": 1,
+          "condition": "LAW:LABOR:>=:0"
+        },
+        {
+          "type": "DEATHSQUAD",
+          "weight": 80,
+          "condition": "LAW:DEATH_PENALTY:=:-2&LAW:POLICE:=:-2"
+        },
+        {
+          "type": "GANGUNIT",
+          "weight": 80,
+          "condition": "LAW:POLICE:<=:-1"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:NUCLEAR_POWER:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:NUCLEAR_POWER:=:-2&LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "EDUCATOR",
+          "weight": 1,
+          "condition": "LAW:POLICE:=:-2&LAW:PRISON:=:-2"
+        },
+        {
+          "type": "PRISONGUARD",
+          "weight": 1,
+          "condition": "LAW:POLICE:>:-2|LAW:PRISON:>:-2"
+        }
+      ]
+    }
+  },
+  "BUSINESS_BANK": {
+    "names": [
+      {
+        "name": "American Bank Corp",
+        "shortName": "Bank"
+      }
+    ],
+    "ccsName": "Richard Dawkins Food Bank",
+    "trouble": {
+      "map": "bank.tmx",
+      "views": [
+        "TAXES",
+        "CEO_SALARY",
+        "CORPORATE_CULTURE"
+      ],
+      "newsHeader": "TAXES",
+      "disguises": [
+        {
+          "armor": "ARMOR_CHEAPSUIT"
+        },
+        {
+          "armor": "ARMOR_EXPENSIVESUIT"
+        },
+        {
+          "armor": "ARMOR_SECURITYUNIFORM"
+        },
+        {
+          "armor": "ARMOR_POLICEUNIFORM"
+        },
+        {
+          "armor": "ARMOR_POLICEARMOR"
+        },
+        {
+          "armor": "ARMOR_DEATHSQUADUNIFORM",
+          "condition": "LAW:DEATH_PENALTY:=:-2&LAW:POLICE:=:-2"
+        },
+        {
+          "armor": "ARMOR_SWATARMOR",
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "armor": "ARMOR_CIVILIANARMOR",
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "armor": "ARMOR_SWATARMOR",
+          "partial": true,
+          "condition": "VAR:highSecurity:=:0"
+        }
+      ],
+      "flags": [
+        "NEWS_PRIORITY_HIGH",
+        "HIGH_SECURITY"
+      ],
+      "loot": [
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "LOOT_COMPUTER"
+            },
+            {
+              "item": "LOOT_WATCH"
+            },
+            {
+              "item": "LOOT_CELLPHONE"
+            },
+            {
+              "item": "LOOT_PDA"
+            }
+          ]
+        }
+      ],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "BANK_MANAGER",
+          "weight": 20,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "SCIENTIST_LABTECH",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "TEENAGER",
+          "weight": 3,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "COP",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "LAWYER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "SEWERWORKER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "COLLEGESTUDENT",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "MUSICIAN",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "MATHEMATICIAN",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "TEACHER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "PRIEST",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "ENGINEER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "FASTFOODWORKER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "BAKER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "BARISTA",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "BARTENDER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "TELEMARKETER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "CARSALESMAN",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "OFFICEWORKER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "FOOTBALLCOACH",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "MAILMAN",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "DOCTOR",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "PSYCHOLOGIST",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "NURSE",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "GARBAGEMAN",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "PLUMBER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "CHEF",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "CONSTRUCTIONWORKER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "AMATEURMAGICIAN",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "SOLDIER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "VETERAN",
+          "weight": 2,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "HIPPIE",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "CRITIC_ART",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "CRITIC_MUSIC",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "AUTHOR",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "JOURNALIST",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "TAXIDRIVER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "PROGRAMMER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "RETIREE",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "PAINTER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "SCULPTOR",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "DANCER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "CAMERAMAN",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "HAIRSTYLIST",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "CLERK",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "THIEF",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "ACTOR",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "YOGAINSTRUCTOR",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "MARTIALARTIST",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "ATHLETE",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "FIREFIGHTER",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "LOCKSMITH",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false"
+        },
+        {
+          "type": "MERC",
+          "weight": 100,
+          "condition": "SPEC:RESTRICTED:=:false&VAR:highSecurity:>:0"
+        },
+        {
+          "type": "SECURITYGUARD",
+          "weight": 50,
+          "condition": "SPEC:RESTRICTED:=:false&VAR:highSecurity:=:0"
+        },
+        {
+          "type": "WORKER_FACTORY_NONUNION",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false&LAW:LABOR:<:2"
+        },
+        {
+          "type": "WORKER_FACTORY_UNION",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false&LAW:LABOR:>=:0"
+        },
+        {
+          "type": "DEATHSQUAD",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false&LAW:POLICE:=:-2&LAW:DEATH_PENALTY:=:-2"
+        },
+        {
+          "type": "GANGUNIT",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false&LAW:POLICE:<=:-1"
+        },
+        {
+          "type": "EDUCATOR",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false&LAW:POLICE:=:-2&LAW:PRISON:=:-2"
+        },
+        {
+          "type": "PRISONGUARD",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:false&LAW:POLICE:>:-2|LAW:PRISON:>:-2"
+        },
+        {
+          "type": "MERC",
+          "weight": 2000,
+          "condition": "SPEC:RESTRICTED:=:true&VAR:highSecurity:>:0"
+        },
+        {
+          "type": "SECURITYGUARD",
+          "weight": 1000,
+          "condition": "SPEC:RESTRICTED:=:true&VAR:highSecurity:=:0"
+        },
+        {
+          "type": "BANK_MANAGER",
+          "weight": 200,
+          "condition": "SPEC:RESTRICTED:=:true"
+        },
+        {
+          "type": "THIEF",
+          "weight": 1,
+          "condition": "SPEC:RESTRICTED:=:true"
+        }
+      ]
+    }
+  },
+  "GOVERNMENT_FIRE_STATION": {
+    "names": [
+      {
+        "name": "Fire Station"
+      },
+      {
+        "name": "Fireman HQ",
+        "condition": "LAW:FREE_SPEECH:=:-2"
+      }
+    ],
+    "ccsName": "ACLU Branch Office",
+    "hidden": "LAW:FREE_SPEECH:>:-2",
+    "trouble": {
+      "map": "GENERIC_SECURE",
+      "views": [
+        "FREE_SPEECH",
+        "INTELLIGENCE"
+      ],
+      "newsHeader": "",
+      "disguises": [
+        {
+          "armor": "ARMOR_BUNKERGEAR"
+        },
+        {
+          "armor": "ARMOR_WORKCLOTHES"
+        },
+        {
+          "armor": "ARMOR_OVERALLS"
+        },
+        {
+          "armor": "ARMOR_POLICEUNIFORM",
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "armor": "ARMOR_POLICEARMOR",
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "armor": "ARMOR_SWATARMOR",
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "armor": "ARMOR_DEATHSQUADUNIFORM",
+          "condition": "VAR:highSecurity:>:0&LAW:POLICE:=:-2&LAW:DEATH_PENALTY:=:-2"
+        }
+      ],
+      "flags": [
+        "NEWS_PRIORITY_HIGH",
+        "MID_SECURITY"
+      ],
+      "loot": [
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "ARMOR_BUNKERGEAR"
+            }
+          ]
+        },
+        {
+          "weight": 24,
+          "items": [
+            {
+              "item": "LOOT_TRINKET"
+            },
+            {
+              "item": "LOOT_COMPUTER"
+            }
+          ]
+        }
+      ],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 5
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 2
+        },
+        {
+          "type": "NURSE",
+          "weight": 2
+        },
+        {
+          "type": "PRIEST",
+          "weight": 5
+        },
+        {
+          "type": "JOURNALIST",
+          "weight": 1
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 1
+        },
+        {
+          "type": "FIREFIGHTER",
+          "weight": 100,
+          "condition": "LAW:FREE_SPEECH:>:-2"
+        },
+        {
+          "type": "FIREMAN",
+          "weight": 100,
+          "condition": "LAW:FREE_SPEECH:=:-2"
+        },
+        {
+          "type": "COP",
+          "weight": 50,
+          "condition": "VAR:highSecurity:>:0&LAW:POLICE:>:-1"
+        },
+        {
+          "type": "GANGUNIT",
+          "weight": 50,
+          "condition": "VAR:highSecurity:>:0&LAW:POLICE:<=:-1&LAW:DEATH_PENALTY:>:-2"
+        },
+        {
+          "type": "DEATHSQUAD",
+          "weight": 50,
+          "condition": "VAR:highSecurity:>:0&LAW:POLICE:=:-2&LAW:DEATH_PENALTY:=:-2"
+        }
+      ]
+    }
+  },
+  "MEDIA_AM_RADIO": {
+    "names": [
+      {
+        "name": "AM Radio Station",
+        "shortName": "Radio Station"
+      }
+    ],
+    "ccsName": "Public Radio Station",
+    "trouble": {
+      "map": "MEDIA_AM_RADIO",
+      "views": [
+        "AM_RADIO",
+        "FREE_SPEECH",
+        "GAY",
+        "WOMEN",
+        "CIVIL_RIGHTS"
+      ],
+      "newsHeader": "AM_RADIO",
+      "disguises": [
+        {
+          "armor": "ARMOR_EXPENSIVESUIT"
+        },
+        {
+          "armor": "ARMOR_EXPENSIVEDRESS"
+        },
+        {
+          "armor": "ARMOR_CHEAPSUIT"
+        },
+        {
+          "armor": "ARMOR_CHEAPDRESS"
+        },
+        {
+          "armor": "ARMOR_SECURITYUNIFORM"
+        }
+      ],
+      "flags": [
+        "NEWS_PRIORITY_HIGH",
+        "MID_SECURITY"
+      ],
+      "loot": [
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "LOOT_AMRADIOFILES"
+            }
+          ]
+        },
+        {
+          "weight": 19,
+          "items": [
+            {
+              "item": "LOOT_MICROPHONE"
+            },
+            {
+              "item": "LOOT_PDA"
+            },
+            {
+              "item": "LOOT_CELLPHONE"
+            },
+            {
+              "item": "LOOT_COMPUTER"
+            }
+          ]
+        }
+      ],
+      "responseType": "REDNECK",
+      "encounters": [
+        {
+          "type": "SECURITYGUARD",
+          "weight": 10
+        },
+        {
+          "type": "CORPORATE_MANAGER",
+          "weight": 2
+        },
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 10
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 10
+        },
+        {
+          "type": "RADIOPERSONALITY",
+          "weight": 2
+        },
+        {
+          "type": "ENGINEER",
+          "weight": 20
+        },
+        {
+          "type": "OFFICEWORKER",
+          "weight": 40
+        },
+        {
+          "type": "SECURITYGUARD",
+          "weight": 90,
+          "condition": "VAR:highSecurity:>:0"
+        }
+      ]
+    }
+  },
+  "MEDIA_CABLE_NEWS": {
+    "names": [
+      {
+        "name": "Cable News Station",
+        "shortName": "Cable News"
+      },
+      {
+        "name": "Ministry of Truth",
+        "shortName": "Minitru",
+        "condition": "LAW:FREE_SPEECH:=:-2&LAW:CORPORATE:=:-2"
+      }
+    ],
+    "ccsName": "Network News Station",
+    "trouble": {
+      "map": "MEDIA_CABLE_NEWS",
+      "views": [
+        "CABLE_NEWS",
+        "FREE_SPEECH",
+        "GAY",
+        "WOMEN",
+        "CIVIL_RIGHTS"
+      ],
+      "newsHeader": "CABLE_NEWS",
+      "disguises": [
+        {
+          "armor": "ARMOR_EXPENSIVESUIT"
+        },
+        {
+          "armor": "ARMOR_EXPENSIVEDRESS"
+        },
+        {
+          "armor": "ARMOR_SECURITYUNIFORM"
+        }
+      ],
+      "flags": [
+        "NEWS_PRIORITY_HIGH",
+        "MID_SECURITY"
+      ],
+      "loot": [
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "LOOT_CABLENEWSFILES"
+            }
+          ]
+        },
+        {
+          "weight": 19,
+          "items": [
+            {
+              "item": "LOOT_MICROPHONE"
+            },
+            {
+              "item": "LOOT_PDA"
+            },
+            {
+              "item": "LOOT_CELLPHONE"
+            },
+            {
+              "item": "LOOT_COMPUTER"
+            }
+          ]
+        }
+      ],
+      "responseType": "REDNECK",
+      "encounters": [
+        {
+          "type": "SECURITYGUARD",
+          "weight": 10
+        },
+        {
+          "type": "CORPORATE_MANAGER",
+          "weight": 5
+        },
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 20
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 20
+        },
+        {
+          "type": "NEWSANCHOR",
+          "weight": 2
+        },
+        {
+          "type": "ENGINEER",
+          "weight": 40
+        },
+        {
+          "type": "OFFICEWORKER",
+          "weight": 40
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 5
+        },
+        {
+          "type": "CAMERAMAN",
+          "weight": 5
+        },
+        {
+          "type": "SECURITYGUARD",
+          "weight": 90,
+          "condition": "VAR:highSecurity:>:0"
+        }
+      ]
+    }
+  },
+  "BUSINESS_CIGARBAR": {
+    "names": [
+      {
+        "name": "The $SURNAME Gentleman's Club",
+        "shortName": "Cigar Bar"
+      }
+    ],
+    "ccsName": "Lady Luck Strip Club",
+    "trouble": {
+      "map": "BUSINESS_RESTRICTEDCAFE",
+      "views": [
+        "TAXES",
+        "CEO_SALARY",
+        "WOMEN"
+      ],
+      "newsHeader": "TAXES",
+      "disguises": [
+        {
+          "armor": "ARMOR_CHEAPSUIT"
+        },
+        {
+          "armor": "ARMOR_CHEAPDRESS"
+        },
+        {
+          "armor": "ARMOR_EXPENSIVESUIT"
+        },
+        {
+          "armor": "ARMOR_EXPENSIVEDRESS"
+        },
+        {
+          "armor": "ARMOR_BLACKSUIT"
+        },
+        {
+          "armor": "ARMOR_BLACKDRESS"
+        }
+      ],
+      "flags": [
+        "MID_SECURITY"
+      ],
+      "loot": [],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "SCIENTIST_EMINENT",
+          "weight": 1
+        },
+        {
+          "type": "CORPORATE_MANAGER",
+          "weight": 30
+        },
+        {
+          "type": "COP",
+          "weight": 5
+        },
+        {
+          "type": "JUDGE_CONSERVATIVE",
+          "weight": 1
+        },
+        {
+          "type": "RADIOPERSONALITY",
+          "weight": 1
+        },
+        {
+          "type": "NEWSANCHOR",
+          "weight": 1
+        },
+        {
+          "type": "MILITARYOFFICER",
+          "weight": 1
+        },
+        {
+          "type": "LAWYER",
+          "weight": 15
+        },
+        {
+          "type": "DOCTOR",
+          "weight": 10
+        },
+        {
+          "type": "PSYCHOLOGIST",
+          "weight": 1
+        },
+        {
+          "type": "MUSICIAN",
+          "weight": 1
+        },
+        {
+          "type": "ENGINEER",
+          "weight": 10
+        },
+        {
+          "type": "BARTENDER",
+          "weight": 10
+        },
+        {
+          "type": "FOOTBALLCOACH",
+          "weight": 1
+        },
+        {
+          "type": "CRITIC_ART",
+          "weight": 1
+        },
+        {
+          "type": "CRITIC_MUSIC",
+          "weight": 1
+        },
+        {
+          "type": "AUTHOR",
+          "weight": 1
+        },
+        {
+          "type": "JOURNALIST",
+          "weight": 1
+        },
+        {
+          "type": "SOCIALITE",
+          "weight": 2
+        },
+        {
+          "type": "RETIREE",
+          "weight": 1
+        },
+        {
+          "type": "PAINTER",
+          "weight": 1
+        },
+        {
+          "type": "SCULPTOR",
+          "weight": 1
+        },
+        {
+          "type": "DANCER",
+          "weight": 1
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 1
+        },
+        {
+          "type": "FASHIONDESIGNER",
+          "weight": 1
+        },
+        {
+          "type": "THIEF",
+          "weight": 1
+        },
+        {
+          "type": "ACTOR",
+          "weight": 1
+        },
+        {
+          "type": "ATHLETE",
+          "weight": 1
+        },
+        {
+          "type": "FIREFIGHTER",
+          "weight": 1
+        },
+        {
+          "type": "LOCKSMITH",
+          "weight": 1
+        },
+        {
+          "type": "CCS_VIGILANTE",
+          "weight": 5
+        },
+        {
+          "type": "BOUNCER",
+          "weight": 10
+        },
+        {
+          "type": "GUARDDOG",
+          "weight": 25,
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "type": "GANGUNIT",
+          "weight": 2,
+          "condition": "LAW:POLICE:<=:-1"
+        },
+        {
+          "type": "DEATHSQUAD",
+          "weight": 2,
+          "condition": "LAW:POLICE:=:-2&LAW:DEATH_PENALTY:=:-2"
+        }
+      ]
+    }
+  },
+  "BUSINESS_LATTESTAND": {
+    "names": [
+      {
+        "name": "Frothy|Milky|Caffiene|Morning|Evening Mug|Cup|Jolt|Wonder|Express Latte Stand",
+        "shortName": "Latte Stand"
+      }
+    ],
+    "trouble": {
+      "map": "GENERIC_ONEROOM",
+      "views": [],
+      "newsHeader": "",
+      "disguises": [],
+      "flags": [],
+      "loot": [],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "SECURITYGUARD",
+          "weight": 5
+        },
+        {
+          "type": "SCIENTIST_LABTECH",
+          "weight": 10
+        },
+        {
+          "type": "SCIENTIST_EMINENT",
+          "weight": 1
+        },
+        {
+          "type": "CORPORATE_MANAGER",
+          "weight": 10
+        },
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 5
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 15
+        },
+        {
+          "type": "TEENAGER",
+          "weight": 5
+        },
+        {
+          "type": "COP",
+          "weight": 5
+        },
+        {
+          "type": "NEGOTIATOR",
+          "weight": 2,
+          "condition": "LAW:POLICE:=:2"
+        },
+        {
+          "type": "JUDGE_LIBERAL",
+          "weight": 1
+        },
+        {
+          "type": "JUDGE_CONSERVATIVE",
+          "weight": 1
+        },
+        {
+          "type": "AGENT",
+          "weight": 1
+        },
+        {
+          "type": "RADIOPERSONALITY",
+          "weight": 1
+        },
+        {
+          "type": "NEWSANCHOR",
+          "weight": 1
+        },
+        {
+          "type": "MILITARYOFFICER",
+          "weight": 1
+        },
+        {
+          "type": "LAWYER",
+          "weight": 5
+        },
+        {
+          "type": "DOCTOR",
+          "weight": 5
+        },
+        {
+          "type": "PSYCHOLOGIST",
+          "weight": 1
+        },
+        {
+          "type": "NURSE",
+          "weight": 5
+        },
+        {
+          "type": "SEWERWORKER",
+          "weight": 1
+        },
+        {
+          "type": "COLLEGESTUDENT",
+          "weight": 30
+        },
+        {
+          "type": "MUSICIAN",
+          "weight": 5
+        },
+        {
+          "type": "MATHEMATICIAN",
+          "weight": 5
+        },
+        {
+          "type": "TEACHER",
+          "weight": 5
+        },
+        {
+          "type": "HSDROPOUT",
+          "weight": 1
+        },
+        {
+          "type": "BUM",
+          "weight": 1
+        },
+        {
+          "type": "GANGMEMBER",
+          "weight": 1
+        },
+        {
+          "type": "CRACKHEAD",
+          "weight": 1
+        },
+        {
+          "type": "PRIEST",
+          "weight": 1
+        },
+        {
+          "type": "ENGINEER",
+          "weight": 5
+        },
+        {
+          "type": "FASTFOODWORKER",
+          "weight": 5
+        },
+        {
+          "type": "BAKER",
+          "weight": 1
+        },
+        {
+          "type": "BARISTA",
+          "weight": 10
+        },
+        {
+          "type": "BARTENDER",
+          "weight": 1
+        },
+        {
+          "type": "TELEMARKETER",
+          "weight": 5
+        },
+        {
+          "type": "CARSALESMAN",
+          "weight": 3
+        },
+        {
+          "type": "OFFICEWORKER",
+          "weight": 10
+        },
+        {
+          "type": "FOOTBALLCOACH",
+          "weight": 1
+        },
+        {
+          "type": "PROSTITUTE",
+          "weight": 1
+        },
+        {
+          "type": "MAILMAN",
+          "weight": 1
+        },
+        {
+          "type": "GARBAGEMAN",
+          "weight": 1
+        },
+        {
+          "type": "PLUMBER",
+          "weight": 1
+        },
+        {
+          "type": "CHEF",
+          "weight": 1
+        },
+        {
+          "type": "CONSTRUCTIONWORKER",
+          "weight": 3
+        },
+        {
+          "type": "AMATEURMAGICIAN",
+          "weight": 1
+        },
+        {
+          "type": "MERC",
+          "weight": 1
+        },
+        {
+          "type": "SOLDIER",
+          "weight": 1
+        },
+        {
+          "type": "VETERAN",
+          "weight": 3
+        },
+        {
+          "type": "HIPPIE",
+          "weight": 1
+        },
+        {
+          "type": "CRITIC_ART",
+          "weight": 1
+        },
+        {
+          "type": "CRITIC_MUSIC",
+          "weight": 1
+        },
+        {
+          "type": "AUTHOR",
+          "weight": 1
+        },
+        {
+          "type": "JOURNALIST",
+          "weight": 1
+        },
+        {
+          "type": "SOCIALITE",
+          "weight": 1
+        },
+        {
+          "type": "BIKER",
+          "weight": 1
+        },
+        {
+          "type": "TRUCKER",
+          "weight": 1
+        },
+        {
+          "type": "TAXIDRIVER",
+          "weight": 1
+        },
+        {
+          "type": "PROGRAMMER",
+          "weight": 5
+        },
+        {
+          "type": "RETIREE",
+          "weight": 3
+        },
+        {
+          "type": "PAINTER",
+          "weight": 1
+        },
+        {
+          "type": "SCULPTOR",
+          "weight": 1
+        },
+        {
+          "type": "DANCER",
+          "weight": 1
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 1
+        },
+        {
+          "type": "CAMERAMAN",
+          "weight": 1
+        },
+        {
+          "type": "HAIRSTYLIST",
+          "weight": 1
+        },
+        {
+          "type": "FASHIONDESIGNER",
+          "weight": 1
+        },
+        {
+          "type": "CLERK",
+          "weight": 1
+        },
+        {
+          "type": "THIEF",
+          "weight": 1
+        },
+        {
+          "type": "ACTOR",
+          "weight": 1
+        },
+        {
+          "type": "YOGAINSTRUCTOR",
+          "weight": 1
+        },
+        {
+          "type": "MARTIALARTIST",
+          "weight": 1
+        },
+        {
+          "type": "ATHLETE",
+          "weight": 1
+        },
+        {
+          "type": "FIREFIGHTER",
+          "weight": 1
+        },
+        {
+          "type": "LOCKSMITH",
+          "weight": 1
+        },
+        {
+          "type": "WORKER_FACTORY_NONUNION",
+          "weight": 5,
+          "condition": "LAW:LABOR:<:2"
+        },
+        {
+          "type": "WORKER_FACTORY_UNION",
+          "weight": 5,
+          "condition": "LAW:LABOR:>=:0"
+        },
+        {
+          "type": "DEATHSQUAD",
+          "weight": 2,
+          "condition": "LAW:DEATH_PENALTY:=:-2&LAW:POLICE:=:-2"
+        },
+        {
+          "type": "GANGUNIT",
+          "weight": 2,
+          "condition": "LAW:POLICE:<=:-1"
+        },
+        {
+          "type": "CCS_VIGILANTE",
+          "weight": 4
+        },
+        {
+          "type": "MUTANT",
+          "weight": 1,
+          "condition": "LAW:NUCLEAR_POWER:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 1,
+          "condition": "LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:NUCLEAR_POWER:=:-2&LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "EDUCATOR",
+          "weight": 1,
+          "condition": "LAW:POLICE:=:-2&LAW:PRISON:=:-2"
+        },
+        {
+          "type": "PRISONGUARD",
+          "weight": 1,
+          "condition": "LAW:POLICE:>:-2|LAW:PRISON:>:-2"
+        }
+      ]
+    }
+  },
+  "CCS_BAR": {
+    "names": [
+      {
+        "name": "Desert Eagle Bar & Grill",
+        "shortName": "Bar & Grill"
+      }
+    ],
+    "base": {
+      "rentPrice": 0,
+      "secrecy": 12,
+      "flags": [
+        "CCS_BASE"
+      ]
+    },
+    "trouble": {
+      "map": "ccs_bar.tmx",
+      "views": [],
+      "newsHeader": "",
+      "disguises": [],
+      "flags": [],
+      "loot": [
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "WEAPON_SEMIPISTOL_9MM"
+            },
+            {
+              "item": "WEAPON_SEMIPISTOL_45"
+            },
+            {
+              "item": "WEAPON_REVOLVER_38"
+            },
+            {
+              "item": "WEAPON_REVOLVER_44"
+            },
+            {
+              "item": "WEAPON_SMG_MP5"
+            },
+            {
+              "item": "WEAPON_CARBINE_M4"
+            },
+            {
+              "item": "WEAPON_AUTORIFLE_M16"
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "ARMOR_CHEAPSUIT"
+            },
+            {
+              "item": "ARMOR_CLOTHES"
+            },
+            {
+              "item": "ARMOR_TRENCHCOAT"
+            },
+            {
+              "item": "ARMOR_WORKCLOTHES"
+            },
+            {
+              "item": "ARMOR_SECURITYUNIFORM"
+            },
+            {
+              "item": "ARMOR_CIVILIANARMOR"
+            },
+            {
+              "item": "ARMOR_ARMYARMOR"
+            },
+            {
+              "item": "ARMOR_HEAVYARMOR"
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "LOOT_CELLPHONE"
+            },
+            {
+              "item": "LOOT_SILVERWARE"
+            },
+            {
+              "item": "LOOT_TRINKET"
+            },
+            {
+              "item": "LOOT_CHEAPJEWELERY"
+            },
+            {
+              "item": "LOOT_COMPUTER"
+            }
+          ]
+        }
+      ],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 5
+        },
+        {
+          "type": "TEENAGER",
+          "weight": 20
+        },
+        {
+          "type": "MUSICIAN",
+          "weight": 3
+        },
+        {
+          "type": "MATHEMATICIAN",
+          "weight": 1
+        },
+        {
+          "type": "BUM",
+          "weight": 200
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:NUCLEAR_POWER:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 50,
+          "condition": "LAW:NUCLEAR_POWER:=:-2&LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "GANGMEMBER",
+          "weight": 5
+        },
+        {
+          "type": "CRACKHEAD",
+          "weight": 50
+        },
+        {
+          "type": "PROSTITUTE",
+          "weight": 10
+        },
+        {
+          "type": "AMATEURMAGICIAN",
+          "weight": 1
+        },
+        {
+          "type": "HIPPIE",
+          "weight": 1
+        },
+        {
+          "type": "NURSE",
+          "weight": 5
+        },
+        {
+          "type": "BIKER",
+          "weight": 1
+        },
+        {
+          "type": "PAINTER",
+          "weight": 1
+        },
+        {
+          "type": "SCULPTOR",
+          "weight": 1
+        },
+        {
+          "type": "DANCER",
+          "weight": 1
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 1
+        },
+        {
+          "type": "THIEF",
+          "weight": 5
+        },
+        {
+          "type": "ACTOR",
+          "weight": 1
+        }
+      ]
+    }
+  },
+  "BUSINESS_DEPTSTORE": {
+    "names": [
+      {
+        "name": "$SURNAME's Deptartment Store",
+        "shortName": "Dept. Store"
+      }
+    ],
+    "shop": {
+      "flags": [
+        "LEGAL_ONLY"
+      ],
+      "departments": [
+        {
+          "name": "Clothing",
+          "items": [
+            {
+              "idName": "ARMOR_BLACKCLOTHES",
+              "name": "Black Turtleneck",
+              "price": 50
+            },
+            {
+              "idName": "ARMOR_CHEAPSUIT",
+              "name": "Cheap Suit",
+              "price": 400
+            },
+            {
+              "idName": "ARMOR_EXPENSIVESUIT",
+              "name": "Expensive Suit",
+              "price": 5000
+            },
+            {
+              "idName": "ARMOR_BLACKSUIT",
+              "name": "Black Suit",
+              "price": 500
+            },
+            {
+              "idName": "ARMOR_CHEAPDRESS",
+              "name": "Cheap Dress",
+              "price": 400
+            },
+            {
+              "idName": "ARMOR_EXPENSIVEDRESS",
+              "name": "Expensive Dress",
+              "price": 5000
+            },
+            {
+              "idName": "ARMOR_BLACKDRESS",
+              "name": "Black Dress",
+              "price": 500
+            }
+          ]
+        },
+        {
+          "name": "Hardware",
+          "items": [
+            {
+              "idName": "WEAPON_CHAIN",
+              "name": "Length of Chain",
+              "price": 15
+            },
+            {
+              "idName": "WEAPON_CROWBAR",
+              "name": "Prybar",
+              "price": 15
+            },
+            {
+              "idName": "WEAPON_AXE",
+              "name": "Axe",
+              "price": 30
+            }
+          ]
+        },
+        {
+          "name": "Sporting Goods",
+          "items": [
+            {
+              "idName": "WEAPON_BASEBALLBAT",
+              "name": "Baseball Bat",
+              "price": 25
+            },
+            {
+              "idName": "WEAPON_SMG_MP5",
+              "name": "MP5 SMG",
+              "price": 1100
+            },
+            {
+              "idName": "WEAPON_REVOLVER_44",
+              "name": ".44 Magnum",
+              "price": 500
+            },
+            {
+              "idName": "WEAPON_SEMIRIFLE_AR15",
+              "name": "Civilian AR-15",
+              "price": 450
+            },
+            {
+              "idName": "WEAPON_DESERT_EAGLE",
+              "name": ".50AE Desert Eagle",
+              "price": 1200
+            },
+            {
+              "idName": "WEAPON_AUTORIFLE_M16",
+              "name": "M16 Assault Rifle",
+              "price": 1500
+            },
+            {
+              "idName": "WEAPON_M249_MACHINEGUN",
+              "name": "M249 Machinegune",
+              "price": 15000
+            },
+            {
+              "idName": "WEAPON_SHOTGUN_PUMP",
+              "name": "Hunting Shotgun",
+              "price": 400
+            }
+          ]
+        },
+        {
+          "name": "Sporting Ammo Counter",
+          "items": [
+            {
+              "idName": "CLIP_44",
+              "name": ".44 Speedloader",
+              "price": 40
+            },
+            {
+              "idName": "CLIP_SMG",
+              "name": "9mm SMG Magazine",
+              "price": 50
+            },
+            {
+              "idName": "CLIP_ASSAULT_CIVILIAN",
+              "name": "Rifle Magazine",
+              "price": 35
+            },
+            {
+              "idName": "CLIP_ASSAULT",
+              "name": "Assault Rifle Magazine",
+              "price": 50
+            },
+            {
+              "idName": "CLIP_50AE",
+              "name": ".50 AE Magazine",
+              "price": 100
+            },
+            {
+              "idName": "CLIP_DRUM",
+              "name": "M249 Drum",
+              "price": 500
+            },
+            {
+              "idName": "CLIP_BUCKSHOT",
+              "name": "Shotgun Shells",
+              "price": 20
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "BUSINESS_PAWNSHOP": {
+    "names": [
+      {
+        "name": "$SURNAME Pawn & Gun",
+        "shortName": "Pawnshop"
+      },
+      {
+        "name": "$SURNAME's Pawnshop",
+        "shortName": "Pawnshop",
+        "condition": "LAW:GUN_CONTROL:=:2"
+      }
+    ],
+    "shop": {
+      "flags": [
+        "LEGAL_ONLY",
+        "SELL_ITEMS"
+      ],
+      "departments": [
+        {
+          "name": "Buy a Liberal Weapon",
+          "items": [
+            {
+              "idName": "WEAPON_COMBATKNIFE",
+              "name": "Combat Knife",
+              "price": 30
+            },
+            {
+              "idName": "WEAPON_SHOTGUN_PUMP",
+              "name": "Shotgun",
+              "price": 400
+            },
+            {
+              "idName": "WEAPON_REVOLVER_38",
+              "name": ".38 Revolver",
+              "price": 150
+            },
+            {
+              "idName": "WEAPON_SEMIPISTOL_9MM",
+              "name": "9mm Semi-Automatic",
+              "price": 300
+            },
+            {
+              "idName": "WEAPON_SEMIPISTOL_45",
+              "name": ".45 Semi-Automatic",
+              "price": 300
+            },
+            {
+              "idName": "WEAPON_REVOLVER_44",
+              "name": ".44 Magnum",
+              "price": 300
+            },
+            {
+              "idName": "WEAPON_SEMIRIFLE_AR15",
+              "name": "Civilian AR-15",
+              "price": 350
+            },
+            {
+              "idName": "WEAPON_SMG_MP5",
+              "name": "9mm MP5 SMG",
+              "price": 1200
+            },
+            {
+              "idName": "WEAPON_AUTORIFLE_M16",
+              "name": "M16",
+              "price": 1500
+            }
+          ]
+        },
+        {
+          "name": "Buy Liberal Clips",
+          "items": [
+            {
+              "idName": "CLIP_BUCKSHOT",
+              "name": "Shotgun Shells",
+              "price": 20
+            },
+            {
+              "idName": "CLIP_38",
+              "name": ".38 Speedloader",
+              "price": 15
+            },
+            {
+              "idName": "CLIP_9",
+              "name": "9mm Pistol Magazine",
+              "price": 30
+            },
+            {
+              "idName": "CLIP_45",
+              "name": ".45 Pistol Magazine",
+              "price": 30
+            },
+            {
+              "idName": "CLIP_44",
+              "name": ".44 Speedloader",
+              "price": 20
+            },
+            {
+              "idName": "CLIP_ASSAULT_CIVILIAN",
+              "name": "Rifle Magazine",
+              "price": 35
+            },
+            {
+              "idName": "CLIP_ASSAULT",
+              "name": "Assault Rifle Magazine",
+              "price": 50
+            },
+            {
+              "idName": "CLIP_SMG",
+              "name": "9mm SMG Magazine",
+              "price": 35
+            }
+          ]
+        },
+        {
+          "name": "Buy Liberal Tools",
+          "items": [
+            {
+              "idName": "WEAPON_CROWBAR",
+              "name": "Crowbar",
+              "price": 20
+            },
+            {
+              "idName": "WEAPON_SPRAYCAN",
+              "name": "Spray Paint",
+              "price": 20
+            },
+            {
+              "idName": "WEAPON_GUITAR",
+              "name": "Guitar",
+              "price": 200
+            },
+            {
+              "idName": "WEAPON_MOLOTOV",
+              "name": "Bottle, Rag & Gasoline",
+              "price": 40
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "BUSINESS_HALLOWEEN": {
+    "names": [
+      {
+        "name": "The Oubliette",
+        "shortName": "Oubliette"
+      }
+    ],
+    "shop": {
+      "flags": [
+        "LEGAL_ONLY"
+      ],
+      "departments": [
+        {
+          "name": "Halloween Costumes",
+          "items": [
+            {
+              "idName": "ARMOR_TRENCHCOAT",
+              "name": "Trench Coat",
+              "price": 70
+            },
+            {
+              "idName": "ARMOR_WORKCLOTHES",
+              "name": "Work Clothes",
+              "price": 50
+            },
+            {
+              "idName": "ARMOR_LABCOAT",
+              "name": "Lab Coat",
+              "price": 200
+            },
+            {
+              "idName": "ARMOR_BLACKROBE",
+              "name": "Judge Robe",
+              "price": 200
+            },
+            {
+              "idName": "ARMOR_CLOWNSUIT",
+              "name": "Clown Suit",
+              "price": 200
+            },
+            {
+              "idName": "ARMOR_BONDAGEGEAR",
+              "name": "Bondage Gear",
+              "price": 350
+            },
+            {
+              "idName": "ARMOR_TOGA",
+              "name": "Toga",
+              "price": 90
+            },
+            {
+              "idName": "ARMOR_ELEPHANTSUIT",
+              "name": "Elephant Suit",
+              "price": 1000
+            },
+            {
+              "idName": "ARMOR_DONKEYSUIT",
+              "name": "Donkey Suit",
+              "price": 1000
+            }
+          ]
+        },
+        {
+          "name": "Medieval Gear",
+          "items": [
+            {
+              "idName": "WEAPON_DAGGER",
+              "name": "Dagger",
+              "price": 20
+            },
+            {
+              "idName": "WEAPON_SWORD",
+              "name": "Sword of Morfiegor",
+              "price": 250
+            },
+            {
+              "idName": "WEAPON_DAISHO",
+              "name": "Katana and Wakizashi",
+              "price": 250
+            },
+            {
+              "idName": "WEAPON_HAMMER",
+              "name": "\"Dwarven\" Hammer",
+              "price": 250
+            },
+            {
+              "idName": "WEAPON_MAUL",
+              "name": "Maul of Anrin",
+              "price": 250
+            },
+            {
+              "idName": "WEAPON_CROSS",
+              "name": "Silver Cross",
+              "price": 250
+            },
+            {
+              "idName": "WEAPON_STAFF",
+              "name": "Wizard's Staff",
+              "price": 250
+            },
+            {
+              "idName": "ARMOR_LEATHER",
+              "name": "Leather Armor",
+              "price": 800
+            },
+            {
+              "idName": "ARMOR_MITHRIL",
+              "name": "Mithril Mail",
+              "price": 1000
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "BUSINESS_CAR_DEALERSHIP": {
+    "names": [
+      {
+        "name": "$SURNAME's Used Cars",
+        "shortName": "Used Cars"
+      }
+    ],
+    "shop": {
+      "flags": [
+        "VEHICLES",
+        "SELL_ITEMS"
+      ],
+      "departments": [
+        {
+          "name": "Buy a New Car",
+          "items": [
+            {
+              "idName": "VEHICLE_BUG",
+              "name": "Bug",
+              "price": 2500
+            },
+            {
+              "idName": "VEHICLE_PICKUP",
+              "name": "Pickup Truck",
+              "price": 5000
+            },
+            {
+              "idName": "VEHICLE_SPORTSCAR",
+              "name": "Sportscar",
+              "price": 10000
+            },
+            {
+              "idName": "VEHICLE_SUV",
+              "name": "SUV",
+              "price": 7500
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "RESIDENTIAL_APARTMENT": {
+    "names": [
+      {
+        "name": "$SURNAME Apartments",
+        "shortName": "Apts"
+      }
+    ],
+    "base": {
+      "rentPrice": 650,
+      "secrecy": 8,
+      "flags": []
+    },
+    "trouble": {
+      "map": "apartment.tmx",
+      "views": [],
+      "newsHeader": "",
+      "disguises": [],
+      "flags": [
+        "RESIDENTIAL"
+      ],
+      "loot": [
+        {
+          "weight": 40,
+          "items": [
+            {
+              "item": "WEAPON_BASEBALLBAT"
+            },
+            {
+              "item": "WEAPON_REVOLVER_38"
+            },
+            {
+              "item": "WEAPON_REVOLVER_44"
+            },
+            {
+              "item": "WEAPON_NIGHTSTICK"
+            },
+            {
+              "item": "WEAPON_GUITAR"
+            }
+          ]
+        },
+        {
+          "weight": 48,
+          "items": [
+            {
+              "item": "ARMOR_CHEAPDRESS"
+            },
+            {
+              "item": "ARMOR_CHEAPSUIT"
+            },
+            {
+              "item": "ARMOR_CLOTHES"
+            },
+            {
+              "item": "ARMOR_TRENCHCOAT"
+            },
+            {
+              "item": "ARMOR_WORKCLOTHES"
+            },
+            {
+              "item": "ARMOR_CLOWNSUIT"
+            },
+            {
+              "item": "ARMOR_ELEPHANTSUIT"
+            },
+            {
+              "item": "ARMOR_DONKEYSUIT"
+            }
+          ]
+        },
+        {
+          "weight": 912,
+          "items": [
+            {
+              "item": "LOOT_CELLPHONE"
+            },
+            {
+              "item": "LOOT_SILVERWARE"
+            },
+            {
+              "item": "LOOT_TRINKET"
+            },
+            {
+              "item": "LOOT_CHEAPJEWELERY"
+            },
+            {
+              "item": "LOOT_COMPUTER"
+            }
+          ]
+        }
+      ],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "SECURITYGUARD",
+          "weight": 1
+        },
+        {
+          "type": "SCIENTIST_LABTECH",
+          "weight": 1
+        },
+        {
+          "type": "CORPORATE_MANAGER",
+          "weight": 1
+        },
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 1
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 1
+        },
+        {
+          "type": "TEENAGER",
+          "weight": 3
+        },
+        {
+          "type": "COP",
+          "weight": 1
+        },
+        {
+          "type": "LAWYER",
+          "weight": 1
+        },
+        {
+          "type": "SEWERWORKER",
+          "weight": 1
+        },
+        {
+          "type": "COLLEGESTUDENT",
+          "weight": 1
+        },
+        {
+          "type": "MUSICIAN",
+          "weight": 1
+        },
+        {
+          "type": "MATHEMATICIAN",
+          "weight": 1
+        },
+        {
+          "type": "TEACHER",
+          "weight": 1
+        },
+        {
+          "type": "PRIEST",
+          "weight": 1
+        },
+        {
+          "type": "ENGINEER",
+          "weight": 1
+        },
+        {
+          "type": "FASTFOODWORKER",
+          "weight": 1
+        },
+        {
+          "type": "BAKER",
+          "weight": 1
+        },
+        {
+          "type": "BARISTA",
+          "weight": 1
+        },
+        {
+          "type": "BARTENDER",
+          "weight": 1
+        },
+        {
+          "type": "TELEMARKETER",
+          "weight": 1
+        },
+        {
+          "type": "CARSALESMAN",
+          "weight": 1
+        },
+        {
+          "type": "OFFICEWORKER",
+          "weight": 1
+        },
+        {
+          "type": "FOOTBALLCOACH",
+          "weight": 1
+        },
+        {
+          "type": "MAILMAN",
+          "weight": 1
+        },
+        {
+          "type": "DOCTOR",
+          "weight": 1
+        },
+        {
+          "type": "PSYCHOLOGIST",
+          "weight": 1
+        },
+        {
+          "type": "NURSE",
+          "weight": 1
+        },
+        {
+          "type": "GARBAGEMAN",
+          "weight": 1
+        },
+        {
+          "type": "PLUMBER",
+          "weight": 1
+        },
+        {
+          "type": "CHEF",
+          "weight": 1
+        },
+        {
+          "type": "CONSTRUCTIONWORKER",
+          "weight": 1
+        },
+        {
+          "type": "AMATEURMAGICIAN",
+          "weight": 1
+        },
+        {
+          "type": "SOLDIER",
+          "weight": 1
+        },
+        {
+          "type": "VETERAN",
+          "weight": 2
+        },
+        {
+          "type": "HIPPIE",
+          "weight": 1
+        },
+        {
+          "type": "CRITIC_ART",
+          "weight": 1
+        },
+        {
+          "type": "CRITIC_MUSIC",
+          "weight": 1
+        },
+        {
+          "type": "AUTHOR",
+          "weight": 1
+        },
+        {
+          "type": "JOURNALIST",
+          "weight": 1
+        },
+        {
+          "type": "TAXIDRIVER",
+          "weight": 1
+        },
+        {
+          "type": "PROGRAMMER",
+          "weight": 1
+        },
+        {
+          "type": "RETIREE",
+          "weight": 1
+        },
+        {
+          "type": "PAINTER",
+          "weight": 1
+        },
+        {
+          "type": "SCULPTOR",
+          "weight": 1
+        },
+        {
+          "type": "DANCER",
+          "weight": 1
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 1
+        },
+        {
+          "type": "CAMERAMAN",
+          "weight": 1
+        },
+        {
+          "type": "HAIRSTYLIST",
+          "weight": 1
+        },
+        {
+          "type": "CLERK",
+          "weight": 1
+        },
+        {
+          "type": "THIEF",
+          "weight": 1
+        },
+        {
+          "type": "ACTOR",
+          "weight": 1
+        },
+        {
+          "type": "YOGAINSTRUCTOR",
+          "weight": 1
+        },
+        {
+          "type": "MARTIALARTIST",
+          "weight": 1
+        },
+        {
+          "type": "ATHLETE",
+          "weight": 1
+        },
+        {
+          "type": "FIREFIGHTER",
+          "weight": 1
+        },
+        {
+          "type": "LOCKSMITH",
+          "weight": 1
+        },
+        {
+          "type": "WORKER_FACTORY_NONUNION",
+          "weight": 1,
+          "condition": "LAW:LABOR:<:2"
+        },
+        {
+          "type": "WORKER_FACTORY_UNION",
+          "weight": 1,
+          "condition": "LAW:LABOR:>=:0"
+        },
+        {
+          "type": "GANGUNIT",
+          "weight": 1,
+          "condition": "LAW:POLICE:<=:-1"
+        },
+        {
+          "type": "DEATHSQUAD",
+          "weight": 1,
+          "condition": "LAW:POLICE:=:-2&LAW:DEATH_PENALTY:=:-2"
+        },
+        {
+          "type": "EDUCATOR",
+          "weight": 1,
+          "condition": "LAW:POLICE:=:-2&LAW:PRISON:=:-2"
+        },
+        {
+          "type": "PRISONGUARD",
+          "weight": 1,
+          "condition": "LAW:POLICE:>:-2|LAW:PRISON:>:-2"
+        }
+      ]
+    }
+  },
+  "HOSPITAL_UNIVERSITY": {
+    "names": [
+      {
+        "name": "The University Hospital",
+        "shortName": "Hospital"
+      }
+    ],
+    "hospital": 12
+  },
+  "HOSPITAL_CLINIC": {
+    "names": [
+      {
+        "name": "The Free Clinic",
+        "shortName": "Clinic"
+      }
+    ],
+    "hospital": 6
+  },
+  "LABORATORY_GENETIC": {
+    "names": [
+      {
+        "name": "$SURNAME Genetics",
+        "shortName": "Genetics Lab"
+      }
+    ],
+    "ccsName": "Research Ethics Commission HQ",
+    "trouble": {
+      "map": "LABORATORY_GENETIC",
+      "views": [
+        "ANIMAL_RESEARCH",
+        "GENETICS"
+      ],
+      "newsHeader": "GENETICS",
+      "disguises": [
+        {
+          "armor": "ARMOR_LABCOAT"
+        },
+        {
+          "armor": "ARMOR_SECURITYUNIFORM",
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "armor": "ARMOR_SECURITYUNIFORM",
+          "partial": true,
+          "condition": "VAR:highSecurity:=:0"
+        }
+      ],
+      "flags": [
+        "MID_SECURITY",
+        "RESTRICTED"
+      ],
+      "loot": [
+        {
+          "weight": 50,
+          "items": [
+            {
+              "item": "LOOT_RESEARCHFILES"
+            }
+          ]
+        },
+        {
+          "weight": 475,
+          "items": [
+            {
+              "item": "LOOT_LABEQUIPMENT"
+            }
+          ]
+        },
+        {
+          "weight": 390,
+          "items": [
+            {
+              "item": "LOOT_COMPUTER"
+            }
+          ]
+        },
+        {
+          "weight": 48,
+          "items": [
+            {
+              "item": "LOOT_PDA"
+            }
+          ]
+        },
+        {
+          "weight": 38,
+          "items": [
+            {
+              "item": "LOOT_CHEMICAL"
+            }
+          ]
+        }
+      ],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "SCIENTIST_LABTECH",
+          "weight": 10
+        },
+        {
+          "type": "SCIENTIST_EMINENT",
+          "weight": 1
+        },
+        {
+          "type": "CORPORATE_MANAGER",
+          "weight": 1
+        },
+        {
+          "type": "DOCTOR",
+          "weight": 1
+        },
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 10
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 10
+        },
+        {
+          "type": "OFFICEWORKER",
+          "weight": 10
+        },
+        {
+          "type": "SECURITYGUARD",
+          "weight": 3
+        },
+        {
+          "type": "SECURITYGUARD",
+          "weight": 97,
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "type": "GUARDDOG",
+          "weight": 25,
+          "condition": "VAR:highSecurity:>:0"
+        }
+      ]
+    }
+  },
+  "LABORATORY_COSMETICS": {
+    "names": [
+      {
+        "name": "$SURNAME Cosmetics",
+        "shortName": "Cosmetics Lab"
+      }
+    ],
+    "ccsName": "Animal Shelter",
+    "trouble": {
+      "map": "LABORATORY_COSMETICS",
+      "views": [
+        "ANIMAL_RESEARCH",
+        "WOMEN"
+      ],
+      "newsHeader": "ANIMAL_RESEARCH",
+      "disguises": [
+        {
+          "armor": "ARMOR_LABCOAT"
+        },
+        {
+          "armor": "ARMOR_SECURITYUNIFORM",
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "armor": "ARMOR_SECURITYUNIFORM",
+          "partial": true,
+          "condition": "VAR:highSecurity:=:0"
+        }
+      ],
+      "flags": [
+        "MID_SECURITY",
+        "RESTRICTED"
+      ],
+      "loot": [
+        {
+          "weight": 50,
+          "items": [
+            {
+              "item": "LOOT_RESEARCHFILES"
+            }
+          ]
+        },
+        {
+          "weight": 475,
+          "items": [
+            {
+              "item": "LOOT_LABEQUIPMENT"
+            }
+          ]
+        },
+        {
+          "weight": 390,
+          "items": [
+            {
+              "item": "LOOT_COMPUTER"
+            }
+          ]
+        },
+        {
+          "weight": 48,
+          "items": [
+            {
+              "item": "LOOT_PDA"
+            }
+          ]
+        },
+        {
+          "weight": 38,
+          "items": [
+            {
+              "item": "LOOT_CHEMICAL"
+            }
+          ]
+        }
+      ],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "SCIENTIST_LABTECH",
+          "weight": 10
+        },
+        {
+          "type": "SCIENTIST_EMINENT",
+          "weight": 1
+        },
+        {
+          "type": "CORPORATE_MANAGER",
+          "weight": 1
+        },
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 10
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 10
+        },
+        {
+          "type": "OFFICEWORKER",
+          "weight": 10
+        },
+        {
+          "type": "SECURITYGUARD",
+          "weight": 3
+        },
+        {
+          "type": "SECURITYGUARD",
+          "weight": 97,
+          "condition": "VAR:highSecurity:>:0"
+        }
+      ]
+    }
+  },
+  "BUSINESS_VEGANCOOP": {
+    "names": [
+      {
+        "name": "Asparagus|Tofu|Broccoli|Radish|Eggplant Forest|Rainbow|Garden|Farm|Meadow Vegan Co-op",
+        "shortName": "Vegan Co-op"
+      }
+    ],
+    "trouble": {
+      "map": "BUSINESS_CAFE",
+      "views": [],
+      "newsHeader": "",
+      "disguises": [],
+      "flags": [],
+      "loot": [],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "TEENAGER",
+          "weight": 5
+        },
+        {
+          "type": "JUDGE_LIBERAL",
+          "weight": 1
+        },
+        {
+          "type": "COLLEGESTUDENT",
+          "weight": 50
+        },
+        {
+          "type": "MUSICIAN",
+          "weight": 20
+        },
+        {
+          "type": "MATHEMATICIAN",
+          "weight": 1
+        },
+        {
+          "type": "TEACHER",
+          "weight": 1
+        },
+        {
+          "type": "HSDROPOUT",
+          "weight": 10
+        },
+        {
+          "type": "BUM",
+          "weight": 1
+        },
+        {
+          "type": "HIPPIE",
+          "weight": 50
+        },
+        {
+          "type": "CRITIC_ART",
+          "weight": 1
+        },
+        {
+          "type": "CRITIC_MUSIC",
+          "weight": 1
+        },
+        {
+          "type": "AUTHOR",
+          "weight": 1
+        },
+        {
+          "type": "JOURNALIST",
+          "weight": 1
+        },
+        {
+          "type": "RETIREE",
+          "weight": 1
+        },
+        {
+          "type": "PAINTER",
+          "weight": 1
+        },
+        {
+          "type": "SCULPTOR",
+          "weight": 1
+        },
+        {
+          "type": "DANCER",
+          "weight": 1
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 1
+        },
+        {
+          "type": "YOGAINSTRUCTOR",
+          "weight": 2
+        },
+        {
+          "type": "MUTANT",
+          "weight": 1,
+          "condition": "LAW:NUCLEAR_POWER:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 1,
+          "condition": "LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:NUCLEAR_POWER:=:-2&LAW:POLLUTION:=:-2"
+        }
+      ]
+    }
+  },
+  "BUSINESS_JUICEBAR": {
+    "names": [
+      {
+        "name": "Natural|Harmonious|Restful|Healthy Diet|Methods|Plan|Orange|Carrot Juice Bar",
+        "shortName": "Juice Bar"
+      }
+    ],
+    "trouble": {
+      "map": "BUSINESS_CAFE",
+      "views": [],
+      "newsHeader": "",
+      "disguises": [],
+      "flags": [],
+      "loot": [],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "TEENAGER",
+          "weight": 10
+        },
+        {
+          "type": "JUDGE_LIBERAL",
+          "weight": 1
+        },
+        {
+          "type": "COLLEGESTUDENT",
+          "weight": 10
+        },
+        {
+          "type": "MUSICIAN",
+          "weight": 2
+        },
+        {
+          "type": "MATHEMATICIAN",
+          "weight": 1
+        },
+        {
+          "type": "TEACHER",
+          "weight": 1
+        },
+        {
+          "type": "HSDROPOUT",
+          "weight": 1
+        },
+        {
+          "type": "ENGINEER",
+          "weight": 1
+        },
+        {
+          "type": "FASTFOODWORKER",
+          "weight": 1
+        },
+        {
+          "type": "BAKER",
+          "weight": 1
+        },
+        {
+          "type": "BARISTA",
+          "weight": 1
+        },
+        {
+          "type": "BARTENDER",
+          "weight": 1
+        },
+        {
+          "type": "TELEMARKETER",
+          "weight": 1
+        },
+        {
+          "type": "CARSALESMAN",
+          "weight": 1
+        },
+        {
+          "type": "OFFICEWORKER",
+          "weight": 1
+        },
+        {
+          "type": "MAILMAN",
+          "weight": 1
+        },
+        {
+          "type": "CHEF",
+          "weight": 1
+        },
+        {
+          "type": "NURSE",
+          "weight": 1
+        },
+        {
+          "type": "AMATEURMAGICIAN",
+          "weight": 1
+        },
+        {
+          "type": "HIPPIE",
+          "weight": 6
+        },
+        {
+          "type": "CRITIC_ART",
+          "weight": 1
+        },
+        {
+          "type": "CRITIC_MUSIC",
+          "weight": 1
+        },
+        {
+          "type": "AUTHOR",
+          "weight": 1
+        },
+        {
+          "type": "JOURNALIST",
+          "weight": 1
+        },
+        {
+          "type": "SOCIALITE",
+          "weight": 2
+        },
+        {
+          "type": "PROGRAMMER",
+          "weight": 1
+        },
+        {
+          "type": "RETIREE",
+          "weight": 1
+        },
+        {
+          "type": "PAINTER",
+          "weight": 1
+        },
+        {
+          "type": "SCULPTOR",
+          "weight": 1
+        },
+        {
+          "type": "DANCER",
+          "weight": 1
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 1
+        },
+        {
+          "type": "CAMERAMAN",
+          "weight": 1
+        },
+        {
+          "type": "HAIRSTYLIST",
+          "weight": 1
+        },
+        {
+          "type": "FASHIONDESIGNER",
+          "weight": 1
+        },
+        {
+          "type": "CLERK",
+          "weight": 1
+        },
+        {
+          "type": "THIEF",
+          "weight": 1
+        },
+        {
+          "type": "ACTOR",
+          "weight": 1
+        },
+        {
+          "type": "YOGAINSTRUCTOR",
+          "weight": 1
+        },
+        {
+          "type": "MARTIALARTIST",
+          "weight": 1
+        },
+        {
+          "type": "ATHLETE",
+          "weight": 1
+        },
+        {
+          "type": "LOCKSMITH",
+          "weight": 1
+        }
+      ]
+    }
+  },
+  "BUSINESS_INTERNETCAFE": {
+    "names": [
+      {
+        "name": "Electric|Wired|Nano|Micro|Techno Panda|Troll|Latte|Unicorn|Pixie Internet Cafe",
+        "shortName": "Net Cafe"
+      }
+    ],
+    "trouble": {
+      "map": "BUSINESS_INTERNETCAFE",
+      "views": [],
+      "newsHeader": "",
+      "disguises": [],
+      "flags": [],
+      "loot": [],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "SCIENTIST_LABTECH",
+          "weight": 5
+        },
+        {
+          "type": "CORPORATE_MANAGER",
+          "weight": 3
+        },
+        {
+          "type": "TEENAGER",
+          "weight": 15
+        },
+        {
+          "type": "LAWYER",
+          "weight": 3
+        },
+        {
+          "type": "COLLEGESTUDENT",
+          "weight": 25
+        },
+        {
+          "type": "MUSICIAN",
+          "weight": 2
+        },
+        {
+          "type": "MATHEMATICIAN",
+          "weight": 1
+        },
+        {
+          "type": "TEACHER",
+          "weight": 5
+        },
+        {
+          "type": "ENGINEER",
+          "weight": 15
+        },
+        {
+          "type": "DOCTOR",
+          "weight": 1
+        },
+        {
+          "type": "BARISTA",
+          "weight": 10
+        },
+        {
+          "type": "CARSALESMAN",
+          "weight": 3
+        },
+        {
+          "type": "OFFICEWORKER",
+          "weight": 15
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 5
+        },
+        {
+          "type": "HIPPIE",
+          "weight": 1
+        },
+        {
+          "type": "PROGRAMMER",
+          "weight": 15
+        },
+        {
+          "type": "RETIREE",
+          "weight": 5
+        },
+        {
+          "type": "PAINTER",
+          "weight": 1
+        },
+        {
+          "type": "SCULPTOR",
+          "weight": 1
+        },
+        {
+          "type": "DANCER",
+          "weight": 1
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 1
+        },
+        {
+          "type": "CAMERAMAN",
+          "weight": 1
+        },
+        {
+          "type": "CLERK",
+          "weight": 1
+        },
+        {
+          "type": "LOCKSMITH",
+          "weight": 1
+        }
+      ]
+    }
+  },
+  "OUTDOOR_PUBLICPARK": {
+    "names": [
+      {
+        "name": "$SURNAME Park",
+        "shortName": "Park"
+      }
+    ],
+    "trouble": {
+      "map": "park.tmx",
+      "views": [],
+      "newsHeader": "",
+      "disguises": [],
+      "flags": [],
+      "loot": [],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "SECURITYGUARD",
+          "weight": 5
+        },
+        {
+          "type": "SCIENTIST_LABTECH",
+          "weight": 10
+        },
+        {
+          "type": "SCIENTIST_EMINENT",
+          "weight": 1
+        },
+        {
+          "type": "CORPORATE_MANAGER",
+          "weight": 10
+        },
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 5
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 15
+        },
+        {
+          "type": "TEENAGER",
+          "weight": 5
+        },
+        {
+          "type": "COP",
+          "weight": 5
+        },
+        {
+          "type": "NEGOTIATOR",
+          "weight": 2,
+          "condition": "LAW:POLICE:=:2"
+        },
+        {
+          "type": "JUDGE_LIBERAL",
+          "weight": 1
+        },
+        {
+          "type": "JUDGE_CONSERVATIVE",
+          "weight": 1
+        },
+        {
+          "type": "AGENT",
+          "weight": 1
+        },
+        {
+          "type": "RADIOPERSONALITY",
+          "weight": 1
+        },
+        {
+          "type": "NEWSANCHOR",
+          "weight": 1
+        },
+        {
+          "type": "MILITARYOFFICER",
+          "weight": 1
+        },
+        {
+          "type": "LAWYER",
+          "weight": 5
+        },
+        {
+          "type": "DOCTOR",
+          "weight": 5
+        },
+        {
+          "type": "PSYCHOLOGIST",
+          "weight": 1
+        },
+        {
+          "type": "NURSE",
+          "weight": 5
+        },
+        {
+          "type": "SEWERWORKER",
+          "weight": 1
+        },
+        {
+          "type": "COLLEGESTUDENT",
+          "weight": 30
+        },
+        {
+          "type": "MUSICIAN",
+          "weight": 5
+        },
+        {
+          "type": "MATHEMATICIAN",
+          "weight": 5
+        },
+        {
+          "type": "TEACHER",
+          "weight": 5
+        },
+        {
+          "type": "HSDROPOUT",
+          "weight": 1
+        },
+        {
+          "type": "BUM",
+          "weight": 1
+        },
+        {
+          "type": "GANGMEMBER",
+          "weight": 1
+        },
+        {
+          "type": "CRACKHEAD",
+          "weight": 1
+        },
+        {
+          "type": "PRIEST",
+          "weight": 1
+        },
+        {
+          "type": "ENGINEER",
+          "weight": 5
+        },
+        {
+          "type": "FASTFOODWORKER",
+          "weight": 5
+        },
+        {
+          "type": "BAKER",
+          "weight": 1
+        },
+        {
+          "type": "BARISTA",
+          "weight": 10
+        },
+        {
+          "type": "BARTENDER",
+          "weight": 1
+        },
+        {
+          "type": "TELEMARKETER",
+          "weight": 5
+        },
+        {
+          "type": "CARSALESMAN",
+          "weight": 3
+        },
+        {
+          "type": "OFFICEWORKER",
+          "weight": 10
+        },
+        {
+          "type": "FOOTBALLCOACH",
+          "weight": 1
+        },
+        {
+          "type": "PROSTITUTE",
+          "weight": 1
+        },
+        {
+          "type": "MAILMAN",
+          "weight": 1
+        },
+        {
+          "type": "GARBAGEMAN",
+          "weight": 1
+        },
+        {
+          "type": "PLUMBER",
+          "weight": 1
+        },
+        {
+          "type": "CHEF",
+          "weight": 1
+        },
+        {
+          "type": "CONSTRUCTIONWORKER",
+          "weight": 3
+        },
+        {
+          "type": "AMATEURMAGICIAN",
+          "weight": 1
+        },
+        {
+          "type": "MERC",
+          "weight": 1
+        },
+        {
+          "type": "SOLDIER",
+          "weight": 1
+        },
+        {
+          "type": "VETERAN",
+          "weight": 3
+        },
+        {
+          "type": "HIPPIE",
+          "weight": 1
+        },
+        {
+          "type": "CRITIC_ART",
+          "weight": 1
+        },
+        {
+          "type": "CRITIC_MUSIC",
+          "weight": 1
+        },
+        {
+          "type": "AUTHOR",
+          "weight": 1
+        },
+        {
+          "type": "JOURNALIST",
+          "weight": 1
+        },
+        {
+          "type": "SOCIALITE",
+          "weight": 1
+        },
+        {
+          "type": "BIKER",
+          "weight": 1
+        },
+        {
+          "type": "TRUCKER",
+          "weight": 1
+        },
+        {
+          "type": "TAXIDRIVER",
+          "weight": 1
+        },
+        {
+          "type": "PROGRAMMER",
+          "weight": 5
+        },
+        {
+          "type": "RETIREE",
+          "weight": 3
+        },
+        {
+          "type": "PAINTER",
+          "weight": 1
+        },
+        {
+          "type": "SCULPTOR",
+          "weight": 1
+        },
+        {
+          "type": "DANCER",
+          "weight": 1
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 1
+        },
+        {
+          "type": "CAMERAMAN",
+          "weight": 1
+        },
+        {
+          "type": "HAIRSTYLIST",
+          "weight": 1
+        },
+        {
+          "type": "FASHIONDESIGNER",
+          "weight": 1
+        },
+        {
+          "type": "CLERK",
+          "weight": 1
+        },
+        {
+          "type": "THIEF",
+          "weight": 1
+        },
+        {
+          "type": "ACTOR",
+          "weight": 1
+        },
+        {
+          "type": "YOGAINSTRUCTOR",
+          "weight": 1
+        },
+        {
+          "type": "MARTIALARTIST",
+          "weight": 1
+        },
+        {
+          "type": "ATHLETE",
+          "weight": 1
+        },
+        {
+          "type": "FIREFIGHTER",
+          "weight": 1
+        },
+        {
+          "type": "LOCKSMITH",
+          "weight": 1
+        },
+        {
+          "type": "WORKER_FACTORY_NONUNION",
+          "weight": 5,
+          "condition": "LAW:LABOR:<:2"
+        },
+        {
+          "type": "WORKER_FACTORY_UNION",
+          "weight": 5,
+          "condition": "LAW:LABOR:>=:0"
+        },
+        {
+          "type": "DEATHSQUAD",
+          "weight": 2,
+          "condition": "LAW:DEATH_PENALTY:=:-2&LAW:POLICE:=:-2"
+        },
+        {
+          "type": "GANGUNIT",
+          "weight": 2,
+          "condition": "LAW:POLICE:<=:-1"
+        },
+        {
+          "type": "CCS_VIGILANTE",
+          "weight": 4
+        },
+        {
+          "type": "MUTANT",
+          "weight": 1,
+          "condition": "LAW:NUCLEAR_POWER:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 1,
+          "condition": "LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:NUCLEAR_POWER:=:-2&LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "EDUCATOR",
+          "weight": 1,
+          "condition": "LAW:POLICE:=:-2&LAW:PRISON:=:-2"
+        },
+        {
+          "type": "PRISONGUARD",
+          "weight": 1,
+          "condition": "LAW:POLICE:>:-2|LAW:PRISON:>:-2"
+        }
+      ],
+      "graffiti": 5
+    }
+  },
+  "RESIDENTIAL_SHELTER": {
+    "names": [
+      {
+        "name": "Homeless Shelter"
+      }
+    ],
+    "base": {
+      "rentPrice": 0,
+      "secrecy": 0,
+      "flags": []
+    },
+    "trouble": {
+      "map": "GENERIC_UNSECURE",
+      "views": [],
+      "newsHeader": "",
+      "disguises": [],
+      "flags": [],
+      "loot": [],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 5
+        },
+        {
+          "type": "TEENAGER",
+          "weight": 20
+        },
+        {
+          "type": "MUSICIAN",
+          "weight": 3
+        },
+        {
+          "type": "MATHEMATICIAN",
+          "weight": 1
+        },
+        {
+          "type": "BUM",
+          "weight": 200
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:NUCLEAR_POWER:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 50,
+          "condition": "LAW:NUCLEAR_POWER:=:-2&LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "GANGMEMBER",
+          "weight": 5
+        },
+        {
+          "type": "CRACKHEAD",
+          "weight": 50
+        },
+        {
+          "type": "PROSTITUTE",
+          "weight": 10
+        },
+        {
+          "type": "AMATEURMAGICIAN",
+          "weight": 1
+        },
+        {
+          "type": "HIPPIE",
+          "weight": 1
+        },
+        {
+          "type": "NURSE",
+          "weight": 5
+        },
+        {
+          "type": "BIKER",
+          "weight": 1
+        },
+        {
+          "type": "PAINTER",
+          "weight": 1
+        },
+        {
+          "type": "SCULPTOR",
+          "weight": 1
+        },
+        {
+          "type": "DANCER",
+          "weight": 1
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 1
+        },
+        {
+          "type": "THIEF",
+          "weight": 5
+        },
+        {
+          "type": "ACTOR",
+          "weight": 1
+        }
+      ]
+    }
+  },
+  "INDUSTRY_WAREHOUSE": {
+    "names": [
+      {
+        "name": "Abandoned Meat Plant",
+        "shortName": "Meat Plant"
+      },
+      {
+        "name": "Abandoned Warehouse",
+        "shortName": "Warehouse"
+      },
+      {
+        "name": "Abandoned Paper Mill",
+        "shortName": "Paper Mill"
+      },
+      {
+        "name": "Abandoned Cement Factory",
+        "shortName": "Cement Factory"
+      },
+      {
+        "name": "Abandoned Fertilizer Plant",
+        "shortName": "Fertilizer Plant"
+      },
+      {
+        "name": "Abandoned Drill Factory",
+        "shortName": "Drill Factory"
+      },
+      {
+        "name": "Abandoned Steel Plant",
+        "shortName": "Steel Plant"
+      },
+      {
+        "name": "Abandoned Packing Plant",
+        "shortName": "Packing Plant"
+      },
+      {
+        "name": "Abandoned Toy Factory",
+        "shortName": "Toy Factory"
+      },
+      {
+        "name": "Abandoned Building Site",
+        "shortName": "Building Site"
+      }
+    ],
+    "base": {
+      "rentPrice": 0,
+      "secrecy": 0,
+      "flags": [
+        "UPGRADABLE"
+      ]
+    },
+    "trouble": {
+      "map": "GENERIC_UNSECURE",
+      "views": [],
+      "newsHeader": "",
+      "disguises": [],
+      "flags": [
+        "SIEGE_ONLY"
+      ],
+      "loot": [],
+      "responseType": "POLICE",
+      "encounters": []
+    }
+  },
+  "RESIDENTIAL_TENEMENT": {
+    "names": [
+      {
+        "name": "$SURNAME st. Projects",
+        "shortName": "Projects"
+      }
+    ],
+    "base": {
+      "rentPrice": 200,
+      "secrecy": 4,
+      "flags": []
+    },
+    "trouble": {
+      "map": "apartment.tmx",
+      "views": [],
+      "newsHeader": "",
+      "disguises": [],
+      "flags": [
+        "NEWS_PRIORITY_LOW",
+        "RESIDENTIAL"
+      ],
+      "loot": [
+        {
+          "weight": 912,
+          "items": [
+            {
+              "item": "LOOT_FAMILYPHOTO"
+            },
+            {
+              "item": "LOOT_DIRTYSOCK"
+            },
+            {
+              "item": "LOOT_KIDART"
+            }
+          ]
+        },
+        {
+          "weight": 48,
+          "items": [
+            {
+              "item": "ARMOR_CHEAPDRESS"
+            },
+            {
+              "item": "ARMOR_CHEAPSUIT"
+            },
+            {
+              "item": "ARMOR_CLOTHES"
+            },
+            {
+              "item": "ARMOR_TRENCHCOAT"
+            },
+            {
+              "item": "ARMOR_WORKCLOTHES"
+            },
+            {
+              "item": "ARMOR_TOGA"
+            },
+            {
+              "item": "ARMOR_PRISONER"
+            }
+          ]
+        },
+        {
+          "weight": 40,
+          "items": [
+            {
+              "item": "WEAPON_BASEBALLBAT"
+            },
+            {
+              "item": "WEAPON_CROWBAR"
+            },
+            {
+              "item": "WEAPON_SHANK"
+            },
+            {
+              "item": "WEAPON_SYRINGE"
+            },
+            {
+              "item": "WEAPON_CHAIN"
+            },
+            {
+              "item": "WEAPON_GUITAR"
+            },
+            {
+              "item": "WEAPON_SPRAYCAN"
+            }
+          ]
+        }
+      ],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "SECURITYGUARD",
+          "weight": 1
+        },
+        {
+          "type": "SCIENTIST_LABTECH",
+          "weight": 1
+        },
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 3
+        },
+        {
+          "type": "WORKER_FACTORY_NONUNION",
+          "weight": 1,
+          "condition": "LAW:LABOR:<:2"
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 2
+        },
+        {
+          "type": "WORKER_FACTORY_UNION",
+          "weight": 1,
+          "condition": "LAW:LABOR:>=:0"
+        },
+        {
+          "type": "TEENAGER",
+          "weight": 5
+        },
+        {
+          "type": "SEWERWORKER",
+          "weight": 1
+        },
+        {
+          "type": "COLLEGESTUDENT",
+          "weight": 1
+        },
+        {
+          "type": "MUSICIAN",
+          "weight": 1
+        },
+        {
+          "type": "MATHEMATICIAN",
+          "weight": 1
+        },
+        {
+          "type": "TEACHER",
+          "weight": 1
+        },
+        {
+          "type": "HSDROPOUT",
+          "weight": 3
+        },
+        {
+          "type": "BUM",
+          "weight": 3
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:NUCLEAR_POWER:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 50,
+          "condition": "LAW:NUCLEAR_POWER:=:-2&LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "GANGMEMBER",
+          "weight": 3
+        },
+        {
+          "type": "CRACKHEAD",
+          "weight": 3
+        },
+        {
+          "type": "FASTFOODWORKER",
+          "weight": 1
+        },
+        {
+          "type": "BARISTA",
+          "weight": 1
+        },
+        {
+          "type": "BARTENDER",
+          "weight": 1
+        },
+        {
+          "type": "TELEMARKETER",
+          "weight": 1
+        },
+        {
+          "type": "CARSALESMAN",
+          "weight": 1
+        },
+        {
+          "type": "OFFICEWORKER",
+          "weight": 1
+        },
+        {
+          "type": "PROSTITUTE",
+          "weight": 3
+        },
+        {
+          "type": "MAILMAN",
+          "weight": 1
+        },
+        {
+          "type": "GARBAGEMAN",
+          "weight": 1
+        },
+        {
+          "type": "CONSTRUCTIONWORKER",
+          "weight": 1
+        },
+        {
+          "type": "AMATEURMAGICIAN",
+          "weight": 1
+        },
+        {
+          "type": "HICK",
+          "weight": 1
+        },
+        {
+          "type": "SOLDIER",
+          "weight": 1
+        },
+        {
+          "type": "VETERAN",
+          "weight": 2
+        },
+        {
+          "type": "EDUCATOR",
+          "weight": 1,
+          "condition": "LAW:POLICE:=:-2&LAW:PRISON:=:-2"
+        },
+        {
+          "type": "PRISONGUARD",
+          "weight": 1,
+          "condition": "LAW:POLICE:>:-2|LAW:PRISON:>:-2"
+        },
+        {
+          "type": "HIPPIE",
+          "weight": 1
+        },
+        {
+          "type": "BIKER",
+          "weight": 1
+        },
+        {
+          "type": "TAXIDRIVER",
+          "weight": 1
+        },
+        {
+          "type": "RETIREE",
+          "weight": 1
+        },
+        {
+          "type": "PAINTER",
+          "weight": 1
+        },
+        {
+          "type": "SCULPTOR",
+          "weight": 1
+        },
+        {
+          "type": "DANCER",
+          "weight": 1
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 1
+        },
+        {
+          "type": "HAIRSTYLIST",
+          "weight": 1
+        },
+        {
+          "type": "CLERK",
+          "weight": 1
+        },
+        {
+          "type": "THIEF",
+          "weight": 1
+        },
+        {
+          "type": "ACTOR",
+          "weight": 1
+        },
+        {
+          "type": "FIREFIGHTER",
+          "weight": 1
+        },
+        {
+          "type": "LOCKSMITH",
+          "weight": 1
+        }
+      ],
+      "graffiti": 10
+    }
+  },
+  "INDUSTRY_POLLUTER": {
+    "names": [
+      {
+        "name": "Aluminum Factory",
+        "shortName": "Alum Fact"
+      },
+      {
+        "name": "Plastic Factory",
+        "shortName": "Plast Fact"
+      },
+      {
+        "name": "Oil Refinery",
+        "shortName": "Refinery"
+      },
+      {
+        "name": "Auto Plant",
+        "shortName": "Auto Plant"
+      },
+      {
+        "name": "Chemical Factory",
+        "shortName": "Chem Fact"
+      }
+    ],
+    "ccsName": "Greenpeace Offices",
+    "trouble": {
+      "map": "INDUSTRY_POLLUTER",
+      "views": [
+        "SWEATSHOPS",
+        "POLLUTION"
+      ],
+      "newsHeader": "POLLUTION",
+      "disguises": [
+        {
+          "armor": "ARMOR_WORKCLOTHES"
+        },
+        {
+          "armor": "ARMOR_HARDHAT"
+        },
+        {
+          "armor": "ARMOR_SECURITYUNIFORM",
+          "condition": "VAR:highSecurity:>:0"
+        }
+      ],
+      "flags": [
+        "MID_SECURITY"
+      ],
+      "loot": [
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "LOOT_CHEMICAL"
+            }
+          ]
+        }
+      ],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "CORPORATE_MANAGER",
+          "weight": 1
+        },
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 10
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 10
+        },
+        {
+          "type": "SECURITYGUARD",
+          "weight": 100,
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "type": "WORKER_FACTORY_NONUNION",
+          "weight": 20,
+          "condition": "LAW:LABOR:=:-2"
+        },
+        {
+          "type": "WORKER_FACTORY_CHILD",
+          "weight": 140,
+          "condition": "LAW:LABOR:=:-2"
+        },
+        {
+          "type": "WORKER_FACTORY_NONUNION",
+          "weight": 160,
+          "condition": "LAW:LABOR:=:-1"
+        },
+        {
+          "type": "WORKER_FACTORY_CHILD",
+          "weight": 1,
+          "condition": "LAW:LABOR:=:-1"
+        },
+        {
+          "type": "WORKER_FACTORY_NONUNION",
+          "weight": 80,
+          "condition": "LAW:LABOR:=:0"
+        },
+        {
+          "type": "WORKER_FACTORY_UNION",
+          "weight": 80,
+          "condition": "LAW:LABOR:=:0"
+        },
+        {
+          "type": "WORKER_FACTORY_NONUNION",
+          "weight": 50,
+          "condition": "LAW:LABOR:=:0"
+        },
+        {
+          "type": "WORKER_FACTORY_UNION",
+          "weight": 110,
+          "condition": "LAW:LABOR:=:0"
+        },
+        {
+          "type": "WORKER_FACTORY_UNION",
+          "weight": 160,
+          "condition": "LAW:LABOR:=:0"
+        }
+      ]
+    }
+  },
+  "INDUSTRY_SWEATSHOP": {
+    "names": [
+      {
+        "name": "$SURNAME Garment Makers",
+        "shortName": "Sweatshop"
+      }
+    ],
+    "ccsName": "Labor Union HQ",
+    "trouble": {
+      "map": "INDUSTRY_SWEATSHOP",
+      "views": [
+        "SWEATSHOPS",
+        "IMMIGRATION"
+      ],
+      "newsHeader": "SWEATSHOPS",
+      "disguises": [
+        {
+          "armor": "ARMOR_NONE"
+        },
+        {
+          "armor": "ARMOR_SECURITYUNIFORM"
+        }
+      ],
+      "flags": [
+        "MID_SECURITY"
+      ],
+      "loot": [
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "LOOT_FINECLOTH"
+            }
+          ]
+        }
+      ],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "CORPORATE_MANAGER",
+          "weight": 5
+        },
+        {
+          "type": "WORKER_SWEATSHOP",
+          "weight": 800
+        },
+        {
+          "type": "SECURITYGUARD",
+          "weight": 100
+        },
+        {
+          "type": "SECURITYGUARD",
+          "weight": 900,
+          "condition": "VAR:highSecurity:>:0"
+        }
+      ]
+    }
+  },
+  "BUSINESS_CRACKHOUSE": {
+    "names": [
+      {
+        "name": "$SURNAME St. Crack House",
+        "shortName": "Crack House"
+      },
+      {
+        "name": "$SURNAME St. Marijuana Dispensary",
+        "shortName": "Dispensary",
+        "condition": "LAW:DRUGS:=:2"
+      }
+    ],
+    "base": {
+      "rentPrice": 0,
+      "secrecy": 0,
+      "flags": [
+        "UPGRADABLE",
+        "CAPTURABLE"
+      ]
+    },
+    "trouble": {
+      "map": "GENERIC_UNSECURE",
+      "views": [],
+      "newsHeader": "",
+      "disguises": [],
+      "flags": [
+        "NEWS_PRIORITY_NONE"
+      ],
+      "loot": [],
+      "responseType": "GANG",
+      "encounters": [
+        {
+          "type": "TEENAGER",
+          "weight": 100
+        },
+        {
+          "type": "MUSICIAN",
+          "weight": 1
+        },
+        {
+          "type": "MATHEMATICIAN",
+          "weight": 1
+        },
+        {
+          "type": "HSDROPOUT",
+          "weight": 30
+        },
+        {
+          "type": "BUM",
+          "weight": 200
+        },
+        {
+          "type": "GANGMEMBER",
+          "weight": 200
+        },
+        {
+          "type": "CRACKHEAD",
+          "weight": 200
+        },
+        {
+          "type": "PROSTITUTE",
+          "weight": 200
+        },
+        {
+          "type": "BIKER",
+          "weight": 5
+        },
+        {
+          "type": "PAINTER",
+          "weight": 1
+        },
+        {
+          "type": "SCULPTOR",
+          "weight": 1
+        },
+        {
+          "type": "THIEF",
+          "weight": 3
+        },
+        {
+          "type": "ACTOR",
+          "weight": 1
+        },
+        {
+          "type": "JOURNALIST",
+          "weight": 2
+        },
+        {
+          "type": "CCS_VIGILANTE",
+          "weight": 5
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:NUCLEAR_POWER:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 50,
+          "condition": "LAW:NUCLEAR_POWER:=:-2&LAW:POLLUTION:=:-2"
+        }
+      ],
+      "graffiti": 30
+    }
+  },
+  "CCS_BOMBSHELTER": {
+    "names": [
+      {
+        "name": "Fallout Shelter",
+        "shortName": "Bomb Shelter"
+      }
+    ],
+    "base": {
+      "rentPrice": 0,
+      "secrecy": 12,
+      "flags": [
+        "CCS_BASE"
+      ]
+    },
+    "trouble": {
+      "map": "ccs_bombshelter.tmx",
+      "views": [],
+      "newsHeader": "",
+      "disguises": [],
+      "flags": [
+        "RESTRICTED"
+      ],
+      "loot": [
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "WEAPON_SEMIPISTOL_9MM"
+            },
+            {
+              "item": "WEAPON_SEMIPISTOL_45"
+            },
+            {
+              "item": "WEAPON_REVOLVER_38"
+            },
+            {
+              "item": "WEAPON_REVOLVER_44"
+            },
+            {
+              "item": "WEAPON_SMG_MP5"
+            },
+            {
+              "item": "WEAPON_CARBINE_M4"
+            },
+            {
+              "item": "WEAPON_AUTORIFLE_M16"
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "ARMOR_CHEAPSUIT"
+            },
+            {
+              "item": "ARMOR_CLOTHES"
+            },
+            {
+              "item": "ARMOR_TRENCHCOAT"
+            },
+            {
+              "item": "ARMOR_WORKCLOTHES"
+            },
+            {
+              "item": "ARMOR_SECURITYUNIFORM"
+            },
+            {
+              "item": "ARMOR_CIVILIANARMOR"
+            },
+            {
+              "item": "ARMOR_ARMYARMOR"
+            },
+            {
+              "item": "ARMOR_HEAVYARMOR"
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "LOOT_CELLPHONE"
+            },
+            {
+              "item": "LOOT_SILVERWARE"
+            },
+            {
+              "item": "LOOT_TRINKET"
+            },
+            {
+              "item": "LOOT_CHEAPJEWELERY"
+            },
+            {
+              "item": "LOOT_COMPUTER"
+            }
+          ]
+        }
+      ],
+      "responseType": "CCS",
+      "encounters": [
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 5
+        },
+        {
+          "type": "TEENAGER",
+          "weight": 20
+        },
+        {
+          "type": "MUSICIAN",
+          "weight": 3
+        },
+        {
+          "type": "MATHEMATICIAN",
+          "weight": 1
+        },
+        {
+          "type": "BUM",
+          "weight": 200
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:NUCLEAR_POWER:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 50,
+          "condition": "LAW:NUCLEAR_POWER:=:-2&LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "GANGMEMBER",
+          "weight": 5
+        },
+        {
+          "type": "CRACKHEAD",
+          "weight": 50
+        },
+        {
+          "type": "PROSTITUTE",
+          "weight": 10
+        },
+        {
+          "type": "AMATEURMAGICIAN",
+          "weight": 1
+        },
+        {
+          "type": "HIPPIE",
+          "weight": 1
+        },
+        {
+          "type": "NURSE",
+          "weight": 5
+        },
+        {
+          "type": "BIKER",
+          "weight": 1
+        },
+        {
+          "type": "PAINTER",
+          "weight": 1
+        },
+        {
+          "type": "SCULPTOR",
+          "weight": 1
+        },
+        {
+          "type": "DANCER",
+          "weight": 1
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 1
+        },
+        {
+          "type": "THIEF",
+          "weight": 5
+        },
+        {
+          "type": "ACTOR",
+          "weight": 1
+        }
+      ]
+    }
+  },
+  "GOVERNMENT_PRISON": {
+    "names": [
+      {
+        "name": "Prison"
+      },
+      {
+        "name": "Happy|Cheery|Quiet|Green|Nectar Valley|Meadow|Hills|Glade|Forest Forced Labor Camp",
+        "shortName": "Joycamp",
+        "condition": "LAW:PRISON:=:-2"
+      }
+    ],
+    "ccsName": "Rehabilitation Center",
+    "trouble": {
+      "map": "GOVERNMENT_PRISON",
+      "views": [
+        "DEATH_PENALTY",
+        "DRUGS",
+        "TORTURE",
+        "PRISONS"
+      ],
+      "newsHeader": "DEATH_PENALTY",
+      "disguises": [
+        {
+          "armor": "ARMOR_PRISONER"
+        },
+        {
+          "armor": "ARMOR_PRISONGUARD",
+          "condition": "LAW:POLICE:>:-2|LAW:PRISON:>:-2"
+        },
+        {
+          "armor": "ARMOR_LABCOAT",
+          "condition": "LAW:POLICE:=:-2&LAW:PRISON:=:-2"
+        }
+      ],
+      "flags": [
+        "NEWS_PRIORITY_HIGH",
+        "HIGH_SECURITY"
+      ],
+      "loot": [
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "ARMOR_PRISONER"
+            }
+          ]
+        },
+        {
+          "weight": 4,
+          "items": [
+            {
+              "item": "WEAPON_SHANK"
+            }
+          ]
+        }
+      ],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "PRISONER",
+          "weight": 8,
+          "condition": "SPEC:RESTRICTED:=:True"
+        },
+        {
+          "type": "EDUCATOR",
+          "weight": 2,
+          "condition": "LAW:POLICE:=:-2&LAW:PRISON:=:-2"
+        },
+        {
+          "type": "PRISONGUARD",
+          "weight": 2,
+          "condition": "LAW:POLICE:>:-2|LAW:PRISON:>:-2"
+        },
+        {
+          "type": "EDUCATOR",
+          "weight": 1,
+          "condition": "LAW:POLICE:=:-2&LAW:PRISON:=:-2&VAR:highSecurity:>:0"
+        },
+        {
+          "type": "PRISONGUARD",
+          "weight": 1,
+          "condition": "LAW:POLICE:>:-2|LAW:PRISON:>:-2&VAR:highSecurity:>:0"
+        }
+      ]
+    }
+  },
+  "GOVERNMENT_INTELLIGENCEHQ": {
+    "names": [
+      {
+        "name": "Intelligence HQ",
+        "shortName": "Int. HQ"
+      },
+      {
+        "name": "Ministry of Love",
+        "shortName": "Miniluv",
+        "condition": "LAW:PRIVACY:=:-2&LAW:TORTURE:=:-2"
+      }
+    ],
+    "ccsName": "Electronic Frontier Foundation HQ",
+    "trouble": {
+      "map": "GOVERNMENT_INTELLIGENCEHQ",
+      "views": [
+        "INTELLIGENCE",
+        "TORTURE",
+        "PRISONS"
+      ],
+      "newsHeader": "INTELLIGENCE",
+      "disguises": [
+        {
+          "armor": "ARMOR_BLACKSUIT"
+        },
+        {
+          "armor": "ARMOR_BLACKDRESS"
+        }
+      ],
+      "flags": [
+        "NEWS_PRIORITY_HIGH",
+        "HIGH_SECURITY",
+        "RESTRICTED"
+      ],
+      "loot": [
+        {
+          "weight": 42,
+          "items": [
+            {
+              "item": "WEAPON_FLAMETHROWER"
+            },
+            {
+              "item": "WEAPON_SEMIPISTOL_45"
+            },
+            {
+              "item": "WEAPON_SMG_MP5"
+            },
+            {
+              "item": "WEAPON_CARBINE_M4"
+            },
+            {
+              "item": "WEAPON_AUTORIFLE_M16"
+            }
+          ]
+        },
+        {
+          "weight": 32,
+          "items": [
+            {
+              "item": "ARMOR_HEAVYARMOR"
+            }
+          ]
+        },
+        {
+          "weight": 46,
+          "items": [
+            {
+              "item": "LOOT_SECRETDOCUMENTS"
+            }
+          ]
+        },
+        {
+          "weight": 880,
+          "items": [
+            {
+              "item": "LOOT_CELLPHONE"
+            },
+            {
+              "item": "LOOT_PDA"
+            },
+            {
+              "item": "LOOT_COMPUTER"
+            }
+          ]
+        }
+      ],
+      "responseType": "AGENT",
+      "encounters": [
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 50
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 50
+        },
+        {
+          "type": "GUARDDOG",
+          "weight": 50
+        },
+        {
+          "type": "MATHEMATICIAN",
+          "weight": 5
+        },
+        {
+          "type": "PROGRAMMER",
+          "weight": 5
+        },
+        {
+          "type": "MILITARYOFFICER",
+          "weight": 5
+        },
+        {
+          "type": "AGENT",
+          "weight": 100
+        },
+        {
+          "type": "AGENT",
+          "weight": 900,
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "type": "GUARDDOG",
+          "weight": 250,
+          "condition": "VAR:highSecurity:>:0"
+        }
+      ]
+    }
+  },
+  "INDUSTRY_NUCLEAR": {
+    "names": [
+      {
+        "name": "Nuclear Power Plant",
+        "shortName": "NPower Plant"
+      },
+      {
+        "name": "Nuclear Waste Center",
+        "shortName": "NWaste Center",
+        "condition": "LAW:NUCLEAR_POWER:=:2"
+      }
+    ],
+    "ccsName": "Renewable Energy Foundation HQ",
+    "trouble": {
+      "map": "INDUSTRY_NUCLEAR",
+      "views": [
+        "NUCLEAR_POWER"
+      ],
+      "newsHeader": "NUCLEAR_POWER",
+      "disguises": [
+        {
+          "armor": "ARMOR_LABCOAT"
+        },
+        {
+          "armor": "ARMOR_SECURITYUNIFORM"
+        },
+        {
+          "armor": "ARMOR_CIVILIANARMOR"
+        },
+        {
+          "armor": "ARMOR_HARDHAT"
+        }
+      ],
+      "flags": [
+        "NEWS_PRIORITY_HIGH",
+        "HIGH_SECURITY"
+      ],
+      "loot": [
+        {
+          "weight": 50,
+          "items": [
+            {
+              "item": "LOOT_RESEARCHFILES"
+            }
+          ]
+        },
+        {
+          "weight": 475,
+          "items": [
+            {
+              "item": "LOOT_LABEQUIPMENT"
+            }
+          ]
+        },
+        {
+          "weight": 390,
+          "items": [
+            {
+              "item": "LOOT_COMPUTER"
+            }
+          ]
+        },
+        {
+          "weight": 48,
+          "items": [
+            {
+              "item": "LOOT_PDA"
+            }
+          ]
+        },
+        {
+          "weight": 38,
+          "items": [
+            {
+              "item": "LOOT_CHEMICAL"
+            }
+          ]
+        }
+      ],
+      "responseType": "POLICE",
+      "encounters": [
+        {
+          "type": "SCIENTIST_LABTECH",
+          "weight": 10
+        },
+        {
+          "type": "SCIENTIST_EMINENT",
+          "weight": 1
+        },
+        {
+          "type": "CORPORATE_MANAGER",
+          "weight": 1
+        },
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 10
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 10
+        },
+        {
+          "type": "OFFICEWORKER",
+          "weight": 10
+        },
+        {
+          "type": "SECURITYGUARD",
+          "weight": 10
+        },
+        {
+          "type": "SECURITYGUARD",
+          "weight": 90,
+          "condition": "VAR:highSecurity:>:0"
+        }
+      ]
+    }
+  },
+  "CORPORATE_HEADQUARTERS": {
+    "names": [
+      {
+        "name": "Corporate HQ",
+        "shortName": "Corp. HQ"
+      }
+    ],
+    "ccsName": "Welfare Assistance Agency",
+    "trouble": {
+      "map": "CORPORATE_HEADQUARTERS",
+      "views": [
+        "TAXES",
+        "CORPORATE_CULTURE",
+        "WOMEN"
+      ],
+      "newsHeader": "CORPORATE_CULTURE",
+      "disguises": [
+        {
+          "armor": "ARMOR_EXPENSIVESUIT"
+        },
+        {
+          "armor": "ARMOR_EXPENSIVEDRESS"
+        },
+        {
+          "armor": "ARMOR_CHEAPSUIT"
+        },
+        {
+          "armor": "ARMOR_CHEAPDRESS"
+        },
+        {
+          "armor": "ARMOR_SECURITYUNIFORM"
+        }
+      ],
+      "flags": [
+        "NEWS_PRIORITY_HIGH",
+        "MID_SECURITY"
+      ],
+      "loot": [
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "LOOT_CORPFILES"
+            }
+          ]
+        },
+        {
+          "weight": 49,
+          "items": [
+            {
+              "item": "LOOT_CELLPHONE"
+            },
+            {
+              "item": "LOOT_PDA"
+            },
+            {
+              "item": "LOOT_COMPUTER"
+            }
+          ]
+        }
+      ],
+      "responseType": "MERC",
+      "encounters": [
+        {
+          "type": "CORPORATE_MANAGER",
+          "weight": 20
+        },
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 20
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 40
+        },
+        {
+          "type": "JUDGE_CONSERVATIVE",
+          "weight": 1
+        },
+        {
+          "type": "LAWYER",
+          "weight": 20
+        },
+        {
+          "type": "PRIEST",
+          "weight": 1
+        },
+        {
+          "type": "OFFICEWORKER",
+          "weight": 80
+        },
+        {
+          "type": "PROSTITUTE",
+          "weight": 1
+        },
+        {
+          "type": "SECURITYGUARD",
+          "weight": 40
+        },
+        {
+          "type": "SECURITYGUARD",
+          "weight": 360,
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "type": "GUARDDOG",
+          "weight": 100,
+          "condition": "VAR:highSecurity:>:0"
+        }
+      ]
+    }
+  },
+  "CORPORATE_HOUSE": {
+    "names": [
+      {
+        "name": "CEO Residence",
+        "shortName": "CEO House"
+      },
+      {
+        "name": "CEO Castle",
+        "condition": "LAW:CORPORATE:=:-2&LAW:TAX:=:-2"
+      }
+    ],
+    "ccsName": "Tax Collection Agency",
+    "trouble": {
+      "map": "ceoresidence.tmx",
+      "views": [
+        "TAXES",
+        "CEO_SALARY"
+      ],
+      "newsHeader": "CEO_SALARY",
+      "disguises": [
+        {
+          "armor": "ARMOR_EXPENSIVESUIT"
+        },
+        {
+          "armor": "ARMOR_EXPENSIVEDRESS"
+        },
+        {
+          "armor": "ARMOR_SECURITYUNIFORM"
+        },
+        {
+          "armor": "ARMOR_SERVANTUNIFORM"
+        },
+        {
+          "armor": "ARMOR_MILITARY",
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "armor": "ARMOR_ARMYARMOR",
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "armor": "ARMOR_SEALSUIT",
+          "condition": "VAR:highSecurity:>:0"
+        }
+      ],
+      "flags": [
+        "NEWS_PRIORITY_HIGH",
+        "HIGH_SECURITY",
+        "RESTRICTED"
+      ],
+      "loot": [
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "ARMOR_EXPENSIVEDRESS"
+            },
+            {
+              "item": "ARMOR_EXPENSIVESUIT"
+            },
+            {
+              "item": "ARMOR_EXPENSIVESUIT"
+            },
+            {
+              "item": "ARMOR_EXPENSIVESUIT"
+            },
+            {
+              "item": "ARMOR_BONDAGEGEAR"
+            }
+          ]
+        },
+        {
+          "weight": 49,
+          "items": [
+            {
+              "item": "LOOT_TRINKET"
+            },
+            {
+              "item": "LOOT_WATCH"
+            },
+            {
+              "item": "LOOT_PDA"
+            },
+            {
+              "item": "LOOT_CELLPHONE"
+            },
+            {
+              "item": "LOOT_SILVERWARE"
+            },
+            {
+              "item": "LOOT_CHEAPJEWELERY"
+            },
+            {
+              "item": "LOOT_FAMILYPHOTO"
+            },
+            {
+              "item": "LOOT_COMPUTER"
+            }
+          ]
+        }
+      ],
+      "responseType": "MERC",
+      "encounters": [
+        {
+          "type": "WORKER_SERVANT",
+          "weight": 30
+        },
+        {
+          "type": "WORKER_SECRETARY",
+          "weight": 5
+        },
+        {
+          "type": "TEENAGER",
+          "weight": 5
+        },
+        {
+          "type": "GENETIC",
+          "weight": 1
+        },
+        {
+          "type": "LAWYER",
+          "weight": 5
+        },
+        {
+          "type": "PRIEST",
+          "weight": 1
+        },
+        {
+          "type": "PROSTITUTE",
+          "weight": 1
+        },
+        {
+          "type": "GUARDDOG",
+          "weight": 5
+        },
+        {
+          "type": "GENETIC",
+          "weight": 1
+        },
+        {
+          "type": "GUARDDOG",
+          "weight": 45,
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "type": "MERC",
+          "weight": 100,
+          "condition": "VAR:highSecurity:>:0"
+        }
+      ]
+    }
+  },
+  "GOVERNMENT_ARMYBASE": {
+    "names": [
+      {
+        "name": "$SURNAME Army Base",
+        "shortName": "Army Base"
+      },
+      {
+        "name": "Ministry of Peace",
+        "shortName": "Minipax",
+        "condition": "LAW:MILITARY:=:-2"
+      }
+    ],
+    "ccsName": "World Peace Museum",
+    "trouble": {
+      "map": "GOVERNMENT_ARMYBASE",
+      "views": [
+        "TORTURE",
+        "MILITARY"
+      ],
+      "newsHeader": "",
+      "disguises": [
+        {
+          "armor": "ARMOR_MILITARY"
+        },
+        {
+          "armor": "ARMOR_ARMYARMOR"
+        },
+        {
+          "armor": "ARMOR_SEALSUIT"
+        }
+      ],
+      "flags": [
+        "NEWS_PRIORITY_HIGH",
+        "HIGH_SECURITY"
+      ],
+      "loot": [
+        {
+          "weight": 333,
+          "items": [
+            {
+              "item": "WEAPON_SEMIPISTOL_9MM"
+            },
+            {
+              "item": "WEAPON_CARBINE_M4"
+            },
+            {
+              "item": "WEAPON_AUTORIFLE_M16"
+            }
+          ]
+        },
+        {
+          "weight": 333,
+          "items": [
+            {
+              "item": "ARMOR_ARMYARMOR"
+            },
+            {
+              "item": "ARMOR_MILITARY"
+            }
+          ]
+        },
+        {
+          "weight": 17,
+          "items": [
+            {
+              "item": "LOOT_SECRETDOCUMENTS"
+            }
+          ]
+        },
+        {
+          "weight": 317,
+          "items": [
+            {
+              "item": "LOOT_CELLPHONE"
+            },
+            {
+              "item": "LOOT_WATCH"
+            },
+            {
+              "item": "LOOT_TRINKET"
+            }
+          ]
+        }
+      ],
+      "responseType": "ARMY",
+      "encounters": [
+        {
+          "type": "SOLDIER",
+          "weight": 750
+        },
+        {
+          "type": "GUARDDOG",
+          "weight": 20
+        },
+        {
+          "type": "MILITARYPOLICE",
+          "weight": 100
+        },
+        {
+          "type": "MILITARYOFFICER",
+          "weight": 20
+        },
+        {
+          "type": "SEAL",
+          "weight": 20
+        },
+        {
+          "type": "GUARDDOG",
+          "weight": 20,
+          "condition": "VAR:highSecurity:>:0"
+        },
+        {
+          "type": "MILITARYPOLICE",
+          "weight": 100,
+          "condition": "VAR:highSecurity:>:0"
+        }
+      ]
+    }
+  },
+  "CCS_BUNKER": {
+    "names": [
+      {
+        "name": "Robert E. Lee Bunker",
+        "shortName": "Bunker"
+      }
+    ],
+    "base": {
+      "rentPrice": 0,
+      "secrecy": 12,
+      "flags": [
+        "CCS_BASE"
+      ]
+    },
+    "trouble": {
+      "map": "ccs_bunker.tmx",
+      "views": [],
+      "newsHeader": "",
+      "disguises": [],
+      "flags": [
+        "RESTRICTED"
+      ],
+      "loot": [
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "WEAPON_SEMIPISTOL_9MM"
+            },
+            {
+              "item": "WEAPON_SEMIPISTOL_45"
+            },
+            {
+              "item": "WEAPON_REVOLVER_38"
+            },
+            {
+              "item": "WEAPON_REVOLVER_44"
+            },
+            {
+              "item": "WEAPON_SMG_MP5"
+            },
+            {
+              "item": "WEAPON_CARBINE_M4"
+            },
+            {
+              "item": "WEAPON_AUTORIFLE_M16"
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "ARMOR_CHEAPSUIT"
+            },
+            {
+              "item": "ARMOR_CLOTHES"
+            },
+            {
+              "item": "ARMOR_TRENCHCOAT"
+            },
+            {
+              "item": "ARMOR_WORKCLOTHES"
+            },
+            {
+              "item": "ARMOR_SECURITYUNIFORM"
+            },
+            {
+              "item": "ARMOR_CIVILIANARMOR"
+            },
+            {
+              "item": "ARMOR_ARMYARMOR"
+            },
+            {
+              "item": "ARMOR_HEAVYARMOR"
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "items": [
+            {
+              "item": "LOOT_CELLPHONE"
+            },
+            {
+              "item": "LOOT_SILVERWARE"
+            },
+            {
+              "item": "LOOT_TRINKET"
+            },
+            {
+              "item": "LOOT_CHEAPJEWELERY"
+            },
+            {
+              "item": "LOOT_COMPUTER"
+            }
+          ]
+        }
+      ],
+      "responseType": "CCS",
+      "encounters": [
+        {
+          "type": "WORKER_JANITOR",
+          "weight": 5
+        },
+        {
+          "type": "TEENAGER",
+          "weight": 20
+        },
+        {
+          "type": "MUSICIAN",
+          "weight": 3
+        },
+        {
+          "type": "MATHEMATICIAN",
+          "weight": 1
+        },
+        {
+          "type": "BUM",
+          "weight": 200
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:NUCLEAR_POWER:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 2,
+          "condition": "LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "MUTANT",
+          "weight": 50,
+          "condition": "LAW:NUCLEAR_POWER:=:-2&LAW:POLLUTION:=:-2"
+        },
+        {
+          "type": "GANGMEMBER",
+          "weight": 5
+        },
+        {
+          "type": "CRACKHEAD",
+          "weight": 50
+        },
+        {
+          "type": "PROSTITUTE",
+          "weight": 10
+        },
+        {
+          "type": "AMATEURMAGICIAN",
+          "weight": 1
+        },
+        {
+          "type": "HIPPIE",
+          "weight": 1
+        },
+        {
+          "type": "NURSE",
+          "weight": 5
+        },
+        {
+          "type": "BIKER",
+          "weight": 1
+        },
+        {
+          "type": "PAINTER",
+          "weight": 1
+        },
+        {
+          "type": "SCULPTOR",
+          "weight": 1
+        },
+        {
+          "type": "DANCER",
+          "weight": 1
+        },
+        {
+          "type": "PHOTOGRAPHER",
+          "weight": 1
+        },
+        {
+          "type": "THIEF",
+          "weight": 5
+        },
+        {
+          "type": "ACTOR",
+          "weight": 1
+        }
+      ]
+    }
+  },
+  "BLACK_MARKET": {
+    "names": [
+      {
+        "name": "Black Market"
+      }
+    ],
+    "shop": {
+      "flags": [],
+      "departments": [
+        {
+          "name": "Buy a Liberal Gun",
+          "items": [
+            {
+              "idName": "WEAPON_SMG_MP5",
+              "name": "MP5 SMG",
+              "price": 1100
+            },
+            {
+              "idName": "WEAPON_AUTORIFLE_AK47",
+              "name": "AK47",
+              "price": 1400
+            },
+            {
+              "idName": "WEAPON_REVOLVER_44",
+              "name": ".44 Magnum Revolver",
+              "price": 500
+            },
+            {
+              "idName": "WEAPON_SEMIPISTOL_9MM",
+              "name": "9mm Pistol",
+              "price": 300
+            },
+            {
+              "idName": "WEAPON_SEMIPISTOL_45",
+              "name": ".45 Pistol",
+              "price": 300
+            },
+            {
+              "idName": "WEAPON_SHOTGUN_PUMP",
+              "name": "Shotgun",
+              "price": 400
+            }
+          ]
+        },
+        {
+          "name": "Buy Liberal Clips",
+          "items": [
+            {
+              "idName": "CLIP_BUCKSHOT",
+              "name": "Shotgun Shells",
+              "price": 25
+            },
+            {
+              "idName": "CLIP_38",
+              "name": ".38 Speedloader",
+              "price": 25
+            },
+            {
+              "idName": "CLIP_9",
+              "name": "9mm Pistol Magazine",
+              "price": 40
+            },
+            {
+              "idName": "CLIP_45_EXTENDED",
+              "name": ".45 Extended Magazine",
+              "price": 40
+            },
+            {
+              "idName": "CLIP_44",
+              "name": ".44 Speedloader",
+              "price": 40
+            },
+            {
+              "idName": "CLIP_SMG",
+              "name": "9mm SMG Magazine",
+              "price": 50
+            },
+            {
+              "idName": "CLIP_ASSAULT",
+              "name": "Assault Rifle Magazine",
+              "price": 50
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1535 @@
+{
+  "laws": {
+    "ABORTION": {
+      "name": "Abortion Rights",
+      "view": [
+        "WOMEN"
+      ],
+      "descriptions": {
+        "archconservative": "Abortion is a felony equal to murder, not allowed under any circumstance.",
+        "conservative": "Abortion is prohibited except in cases of rape, incest, or health of the mother.",
+        "moderate": "Abortion is limited to the first trimester, and is very expensive.",
+        "liberal": "Abortion is legal, but taxpayer funding of abortion is prohibited.",
+        "eliteliberal": "The right to an abortion is strongly protected, and subsidized for poor women."
+      },
+      "electionText": {
+        "liberal": "Strengthen Reproductive Freedom",
+        "conservative": "Protect the Unborn Child"
+      },
+      "issuesTalk": {
+        "normal": "The government is systematically trying to rob women of the right to control their own destinies.",
+        "stupid": "Conservatives make women turn to coat hangers.",
+        "liberal": "Conservatives don't like abortion.",
+        "rejection": "Abortion is murder."
+      }
+    },
+    "ANIMAL_RESEARCH": {
+      "name": "Animal Rights",
+      "view": [
+        "ANIMAL_RESEARCH",
+        "GENETICS"
+      ],
+      "descriptions": {
+        "archconservative": "Animals are property that can be experimented upon freely.",
+        "conservative": "Animal testing is self-regulated by the scientific community.",
+        "moderate": "Animal research is regulated with a system of licenses and certificates.",
+        "liberal": "Animal research is strictly regulated by purpose and suffering caused.",
+        "eliteliberal": "Animals are people, too, and have full citizenship rights."
+      },
+      "electionText": {
+        "liberal": "Limit Animal Cruelty",
+        "conservative": "Expand Animal Research"
+      },
+      "issuesTalk": {
+        "normal": "Animals are routinely subjected to inhumane treatment in labs in this country.",
+        "stupid": "Richard Gere put a gerbil in his butt!",
+        "liberal": "Animals are denied the right to vote.",
+        "rejection": "Don't pretend animals are human."
+      },
+      "flags": [
+        "CORPORATE"
+      ]
+    },
+    "POLICE": {
+      "name": "Police Regulation",
+      "view": [
+        "POLICE"
+      ],
+      "descriptions": {
+        "archconservative": "Law enforcement is given free reign.",
+        "conservative": "Even the worst police misconduct only earns slap-on-the-wrist punishments.",
+        "moderate": "Law enforcement is regulated to prevent extreme misconduct.",
+        "liberal": "Law enforcement has heavy oversight and freedom-of-information requirements.",
+        "eliteliberal": "All law enforcement positions are subject to election and recall."
+      },
+      "electionText": {
+        "liberal": "Curtail Police Misconduct",
+        "conservative": "Eliminate Red Tape in Law Enforcement"
+      },
+      "issuesTalk": {
+        "normal": "The police regularly torture minority suspects during interrogations.",
+        "stupid": "The cops suck!",
+        "liberal": "The police are still out there.",
+        "rejection": "Only criminals have reason to fear police."
+      }
+    },
+    "PRIVACY": {
+      "name": "Privacy Rights",
+      "view": [
+        "INTELLIGENCE"
+      ],
+      "descriptions": {
+        "archconservative": "Any corporation requesting private information is granted unrestricted access.",
+        "conservative": "Privacy laws are full of loopholes and security backdoors are in everything.",
+        "moderate": "Basic safeguards for medical and financial privacy are in place but ineffective.",
+        "liberal": "All areas of privacy are protected with strong, effective safeguards.",
+        "eliteliberal": "Individual privacy is sacred, and state-of-the-art safeguards are mandatory."
+      },
+      "electionText": {
+        "liberal": "Enhance Privacy Protection",
+        "conservative": "Allow Corporations Access to Information"
+      },
+      "issuesTalk": {
+        "normal": "Files are being kept on innocent citizens whose only crime is to speak out against a system that is trying to farm them like beasts.",
+        "stupid": "The government, like, knows things about you.",
+        "liberal": "The government runs intelligence agencies.",
+        "rejection": "National security is important."
+      }
+    },
+    "DEATH_PENALTY": {
+      "name": "Capital Punishment",
+      "view": [
+        "DEATH_PENALTY"
+      ],
+      "descriptions": {
+        "archconservative": "People can be put to death for minor offenses.",
+        "conservative": "The death penalty is actively enforced in many states.",
+        "moderate": "The death penalty is in effect but under scrutiny.",
+        "liberal": "The death penalty is only permitted in extreme cases.",
+        "eliteliberal": "The death penalty is considered barbaric and never practiced."
+      },
+      "electionText": {
+        "liberal": "Limit the Death Penalty",
+        "conservative": "Expand Capital Punishment"
+      },
+      "issuesTalk": {
+        "normal": "Over thirty innocent people have been executed over the past decade.",
+        "stupid": "They executed this one dude, and like, his head caught on fire.",
+        "liberal": "You can go to prison for life for serious crimes.",
+        "rejection": "Some people deserve to die."
+      }
+    },
+    "NUCLEAR_POWER": {
+      "name": "Nuclear Power",
+      "view": [
+        "NUCLEAR_POWER"
+      ],
+      "descriptions": {
+        "archconservative": "Nuclear power is wildly proliferating with no controls or regulation at all.",
+        "conservative": "Nuclear power is a preferred energy source and the industry self-regulates.",
+        "moderate": "Nuclear power is often an energy source and only moderately regulated.",
+        "liberal": "Nuclear power is intensely regulated and rarely used anymore.",
+        "eliteliberal": "Nuclear power is illegal and the leftover nuclear waste is being cleaned up."
+      },
+      "electionText": {
+        "liberal": "Limit Nuclear Power",
+        "conservative": "Expand Nuclear Power"
+      },
+      "issuesTalk": {
+        "normal": "Radioactive waste is being stored all over the country, and it poses a serious threat to many families, even in this neighborhood.",
+        "stupid": "Have you seen Godzilla?  Nuclear power is bad, yo.",
+        "liberal": "Some people support legalizing nuclear power.",
+        "rejection": "Nuclear power is clean."
+      }
+    },
+    "POLLUTION": {
+      "name": "Pollution",
+      "view": [
+        "POLLUTION"
+      ],
+      "descriptions": {
+        "archconservative": "Industry may pollute as much as they like.",
+        "conservative": "Industry voluntarily regulates pollution.",
+        "moderate": "Industry is subject to moderate pollution regulations.",
+        "liberal": "Industry is subject to strict pollution regulations.",
+        "eliteliberal": "Industry is subject to zero-tolerance pollution regulations."
+      },
+      "electionText": {
+        "liberal": "Protect the Environment",
+        "conservative": "Remove Job-Killing Environmental Laws"
+      },
+      "issuesTalk": {
+        "normal": "Industries that stop at nothing to become more profitable are polluting the environment in ways that hurt not only animals, but people too.",
+        "stupid": "You wanna look like the Toxic Avenger?  Oppose pollution!",
+        "liberal": "We're still polluting a little bit.",
+        "rejection": "It's not that bad."
+      },
+      "flags": [
+        "CORPORATE"
+      ]
+    },
+    "LABOR": {
+      "name": "Labor Laws",
+      "view": [
+        "SWEATSHOPS"
+      ],
+      "descriptions": {
+        "archconservative": "There is no weekend, children are forced to work, and workers can't afford food.",
+        "conservative": "Working conditions are deplorable and there is no minimum wage.",
+        "moderate": "Workers are underpaid, have lousy benefits, and get fired if they complain.",
+        "liberal": "Workers are fairly compensated, have good benefits, and are difficult to fire.",
+        "eliteliberal": "There are universal workers' rights and a high guaranteed minimum income."
+      },
+      "electionText": {
+        "liberal": "Protect Workers' Rights",
+        "conservative": "Fight Corrupt Union Thugs"
+      },
+      "issuesTalk": {
+        "normal": "Have you noticed how people are working more and more hours for less and less money? It's all part of a plan to keep you enslaved, man.",
+        "stupid": "Bad people wanna make babies work and stuff.",
+        "liberal": "Corporate bosses don't always give in to unions.",
+        "rejection": "Trust the free market, it hasn't failed us yet."
+      },
+      "flags": [
+        "CORPORATE"
+      ]
+    },
+    "GAY": {
+      "name": "LGBT Rights",
+      "view": [
+        "GAY"
+      ],
+      "descriptions": {
+        "archconservative": "Homosexuals are routinely persecuted with no recourse.",
+        "conservative": "Homosexuals are not tolerated.",
+        "moderate": "Homosexuals are grudgingly tolerated but have few equal rights.",
+        "liberal": "Homosexuals have many rights shared by heterosexuals.",
+        "eliteliberal": "Homosexuals have equal rights that are vigorously protected."
+      },
+      "electionText": {
+        "liberal": "Fight Homophobic Bigotry in our Laws",
+        "conservative": "Support the Sanctity of Marriage"
+      },
+      "issuesTalk": {
+        "normal": "Homosexuals are people like anyone else, and yet they are treated in this country as if they are deviants fit only for cheap entertainment.",
+        "stupid": "Lots of people don't like homosexuals.",
+        "liberal": "Not everybody likes gay people.",
+        "rejection": "Homosexuality is a sin."
+      }
+    },
+    "CORPORATE": {
+      "name": "Corporate Law",
+      "view": [
+        "CORPORATE_CULTURE",
+        "CEO_SALARY"
+      ],
+      "descriptions": {
+        "archconservative": "Corporations essentially run the country in a feudal system.",
+        "conservative": "Corporate culture is corrupt and there is a great disparity in wages.",
+        "moderate": "Corporations are moderately regulated, although wages are still unfair.",
+        "liberal": "Corporations are stiffly regulated, and executive compensation is reasonable.",
+        "eliteliberal": "Corporations are subject to intense regulation, and there is a maximum wage law."
+      },
+      "electionText": {
+        "liberal": "Stop Corporate Criminals",
+        "conservative": "Reward Job Creators"
+      },
+      "issuesTalk": {
+        "normal": "Corporate executives use giant corporations as a means to become parasites that suck wealth out of this country and put it into their pockets.",
+        "stupid": "The corporations are putting you down, dude.",
+        "liberal": "There are corporations.",
+        "rejection": "Corporations are part of capitalism."
+      },
+      "flags": [
+        "CORPORATE"
+      ]
+    },
+    "FREE_SPEECH": {
+      "name": "Freedom of Speech",
+      "view": [
+        "FREE_SPEECH"
+      ],
+      "descriptions": {
+        "archconservative": "Armored squads are tasked with suppressing unacceptable speech.",
+        "conservative": "People who express unpopular opinions are often harassed and mistreated.",
+        "moderate": "Free speech is legal, with minor exceptions, and is usually tolerated.",
+        "liberal": "Free speech is legally protected and publicly encouraged.",
+        "eliteliberal": "Free speech is strongly protected and universally supported."
+      },
+      "electionText": {
+        "liberal": "Protect Free Speech",
+        "conservative": "Limit Un-American Speech"
+      },
+      "issuesTalk": {
+        "normal": "Protests and demonstrations are regularly and often brutally suppressed in this country. People have to watch what they write -- even what they read.",
+        "stupid": "Better watch what you say. They've got ears everywhere.",
+        "liberal": "People get mad if you swear a lot in public.",
+        "rejection": "Don't be offensive and you'll be fine."
+      },
+      "supremeCourtBias": "LIBERAL"
+    },
+    "FLAG_BURNING": {
+      "name": "Flag Burning",
+      "view": [
+        "FREE_SPEECH"
+      ],
+      "descriptions": {
+        "archconservative": "Burning the flag is a serious crime on par with murder.",
+        "conservative": "Burning the flag is a felony and vigorously prosecuted.",
+        "moderate": "Flag-burning is a misdemeanor, but not a serious crime.",
+        "liberal": "Flag-burning is technically legal but stigmatized as unpatriotic.",
+        "eliteliberal": "The right of flag-burning is upheld even by its critics."
+      },
+      "electionText": {
+        "liberal": "Limit Prohibitions on Flag Burning",
+        "conservative": "Protect the Symbol of Our Nation"
+      },
+      "issuesTalk": {
+        "normal": "Burning a piece of cloth is actually stigmatized in this country. You can love freedom and still hate what our government stands for.",
+        "stupid": "The flag is stupid.",
+        "liberal": "The flag code says you shouldn't make it into clothing.",
+        "rejection": "That flag is the sacred symbol of our country."
+      },
+      "supremeCourtBias": "LIBERAL"
+    },
+    "GUN_CONTROL": {
+      "name": "Gun Control",
+      "view": [
+        "GUN_CONTROL"
+      ],
+      "descriptions": {
+        "archconservative": "Machine guns, tanks, and missiles can be bought and sold freely.",
+        "conservative": "Military weapons are banned, but similar-looking guns are available.",
+        "moderate": "A comprehensive ban on military-style weapons is in effect.",
+        "liberal": "Most guns cannot be sold to anyone outside of law enforcement.",
+        "eliteliberal": "It is illegal to buy or sell a gun, or carry one in public."
+      },
+      "electionText": {
+        "liberal": "Prevent Mass Shootings",
+        "conservative": "Uphold Second Amendment Rights"
+      },
+      "issuesTalk": {
+        "normal": "We live in such a backwards country right now that people think it's a right to walk around with the power to murder at any moment.",
+        "stupid": "People like, think they need lots of guns.",
+        "liberal": "We need to repeal the second amendment.",
+        "rejection": "Without guns, we're slaves to the Government."
+      },
+      "supremeCourtBias": "CONSERVATIVE"
+    },
+    "TAX": {
+      "name": "Tax Structure",
+      "view": [
+        "TAXES"
+      ],
+      "descriptions": {
+        "archconservative": "The tax code is a nightmare designed to maintain class structure.",
+        "conservative": "A flat tax is in effect, and there is no capital gains or inheritance tax.",
+        "moderate": "Taxes are moderate, but the code is full of loopholes.",
+        "liberal": "The wealthy are heavily taxed under a progressive taxation system.",
+        "eliteliberal": "Rich people are virtually unheard of, due to taxation."
+      },
+      "electionText": {
+        "liberal": "Fight Income Inequality",
+        "conservative": "Cut Job-Killing Taxes"
+      },
+      "issuesTalk": {
+        "normal": "The tax code has been designed to perpetuate an unjust class structure that is keeping you oppressed.",
+        "stupid": "Rich people, like, have money, man.",
+        "liberal": "There's still inequality in this country.",
+        "rejection": "I want to pay lower taxes."
+      }
+    },
+    "WOMEN": {
+      "name": "Women's Rights",
+      "view": [
+        "WOMEN"
+      ],
+      "descriptions": {
+        "archconservative": "Women are second-class citizens.",
+        "conservative": "Non-discrimination laws do not apply to gender.",
+        "moderate": "Women are nominally equal under law, but this is not enforced.",
+        "liberal": "Women have substantial recourse against discrimination.",
+        "eliteliberal": "Gender equality is universally respected."
+      },
+      "electionText": {
+        "liberal": "Promote Gender Equality",
+        "conservative": "Preserve Traditional Gender Roles"
+      },
+      "issuesTalk": {
+        "normal": "Sexism is still pervasive, in subtle ways, and women make much less than they deserve for their labor.",
+        "stupid": "We need more women!",
+        "liberal": "Some people are sexist.",
+        "rejection": "Why don't you go burn a bra or something?"
+      }
+    },
+    "CIVIL_RIGHTS": {
+      "name": "Civil Rights",
+      "view": [
+        "CIVIL_RIGHTS"
+      ],
+      "descriptions": {
+        "archconservative": "Civil rights laws have been repealed, ostensibly to promote \"states' rights\".",
+        "conservative": "Racial discrimination is prohibited in name only.",
+        "moderate": "Pervasive racial inequality exists, although overt discrimination is illegal.",
+        "liberal": "Affirmative action is in place to counteract racial discrimination.",
+        "eliteliberal": "Racial equality is guaranteed and vigorously enforced."
+      },
+      "electionText": {
+        "liberal": "Promote Racial Equality",
+        "conservative": "Fight Reverse Discrimination"
+      },
+      "issuesTalk": {
+        "normal": "Despite our progress, this society is still strangled by its continuing legacy of racial discrimination and inequality.",
+        "stupid": "Conservatives are all racists!",
+        "liberal": "I knew some people that were pretty racist.",
+        "rejection": "Reverse discrimination is still discrimination."
+      }
+    },
+    "DRUGS": {
+      "name": "Drug Laws",
+      "view": [
+        "DRUGS"
+      ],
+      "descriptions": {
+        "archconservative": "Violent criminals are released to make room for drug offenders.",
+        "conservative": "Prisons are filled with the targets of a war on drugs.",
+        "moderate": "Recreational drugs are prohibited unless medically prescribed.",
+        "liberal": "Marijuana is regulated and taxed, but harder drugs are illegal.",
+        "eliteliberal": "Recreational drugs all are regulated and taxed like alcohol and tobacco."
+      },
+      "electionText": {
+        "liberal": "Repeal Oppressive Drug Laws",
+        "conservative": "Strengthen the War On Drugs"
+      },
+      "issuesTalk": {
+        "normal": "The government's drug policy is a mess.  We need to stop filling prisons with drug users, and only intervene when people really need help.",
+        "stupid": "Dude, the government won't let you do drugs.",
+        "liberal": "Drugs are expensive.",
+        "rejection": "Drugs are a terrible influence on society."
+      }
+    },
+    "IMMIGRATION": {
+      "name": "Immigration",
+      "view": [
+        "IMMIGRATION"
+      ],
+      "descriptions": {
+        "archconservative": "Immigration is illegal, and noncitizens are shipped to Mexico at gunpoint.",
+        "conservative": "The National Guard has been deployed to the borders to slow immigration.",
+        "moderate": "Great expense is taken to slow immigration, without success.",
+        "liberal": "The government works to accommodate potential immigrants but deports criminals.",
+        "eliteliberal": "Immigration is unregulated, and new immigrants are welcomed warmly."
+      },
+      "electionText": {
+        "liberal": "Protect Immigrant Rights",
+        "conservative": "Protect our Borders"
+      },
+      "issuesTalk": {
+        "normal": "Millions of people are doing jobs most folks don't even want, and saving their families from poverty, but we just try to kick them out.",
+        "stupid": "They're all trying to keep people out of the country.",
+        "liberal": "All the immigrants, not everybody likes them.",
+        "rejection": "Immigration undermines our economy and culture."
+      }
+    },
+    "ELECTION": {
+      "name": "Election Reform",
+      "view": [
+        "JUSTICES",
+        "FREE_SPEECH"
+      ],
+      "descriptions": {
+        "archconservative": "Virtually no ethics restrictions exist on political officeholders.",
+        "conservative": "Elections are mostly unregulated, but basic ethics restrictions are in place.",
+        "moderate": "Moderate campaign finance reform is implemented.",
+        "liberal": "Election financing is transparent and well-regulated.",
+        "eliteliberal": "Election expenses are publicly funded, and voting is by ranked list."
+      },
+      "electionText": {
+        "liberal": "Fight Political Corruption",
+        "conservative": "Preserve Freedom in Electoral Finances"
+      },
+      "issuesTalk": {
+        "normal": "Political favors are bought and sold for campaign contributions, and the voting system enforces two party dominance.",
+        "stupid": "The politicians are just tools of the corporations!",
+        "liberal": "Some of these politicians rub me the wrong way.",
+        "rejection": "Unregulated campaigning is a matter of free speech."
+      }
+    },
+    "MILITARY": {
+      "name": "Military Spending",
+      "view": [
+        "MILITARY"
+      ],
+      "descriptions": {
+        "archconservative": "Out-of-control military spending funds several ongoing wars around the world.",
+        "conservative": "Massive investment is put into the military, which always seems to be at war.",
+        "moderate": "Military spending is growing each year to fund overseas military adventures.",
+        "liberal": "The military is not a major priority, and mostly does peacekeeping missions.",
+        "eliteliberal": "The military has been weakened significantly, as there is little need for it."
+      },
+      "electionText": {
+        "liberal": "Shrink the Military-Industrial Complex",
+        "conservative": "Support our Troops in Defending America"
+      },
+      "issuesTalk": {
+        "normal": "Take a breath and think about the world we live in, that we're spending hundreds of billions on new ways to kill people. This has to stop!",
+        "stupid": "Patriots are idiots! Give peace a chance!",
+        "liberal": "We still have a military.",
+        "rejection": "The military protects us and enables our way of life."
+      }
+    },
+    "PRISON": {
+      "name": "Prison Regulation",
+      "view": [
+        "PRISONS"
+      ],
+      "descriptions": {
+        "archconservative": "Prisoners are often subject to torture and slave labor.",
+        "conservative": "Prisoners suffer from horrible conditions and lack of basic rights.",
+        "moderate": "Prisoners receive basic rights and services, but reports of abuse are common.",
+        "liberal": "The prisons are regulated to protect prisoners' rights and safety.",
+        "eliteliberal": "The prisons are targeted at rehabilitation, rather than punishment."
+      },
+      "electionText": {
+        "liberal": "Expand Prisoners' Rights",
+        "conservative": "Enhance Prison Security"
+      },
+      "issuesTalk": {
+        "normal": "The prison system doesn't help criminals by providing rehabilitation, so when they get released, they mostly become criminals again.",
+        "stupid": "Prisoners don't have freedom!",
+        "liberal": "Prisons still exist.",
+        "rejection": "Criminals deserve what they get in prison."
+      }
+    },
+    "TORTURE": {
+      "name": "Human Rights",
+      "view": [
+        "TORTURE"
+      ],
+      "descriptions": {
+        "archconservative": "Military and intelligence interrogators regularly engage in torture.",
+        "conservative": "The line between standard interrogation and torture is severely blurred.",
+        "moderate": "Torture allegations still occasionally crop up, despite an official ban.",
+        "liberal": "The government strongly enforces a ban on torture.",
+        "eliteliberal": "The nation is a respected international leader on Moral Interrogation Practices."
+      },
+      "electionText": {
+        "liberal": "Protect Human Rights from Torture",
+        "conservative": "Enhance Interrogations to Fight Terrorism"
+      },
+      "issuesTalk": {
+        "normal": "In the name of the war on terror, we've sacrificed our soul by letting the government torture and abuse human beings on our behalf.",
+        "stupid": "Torture is bad!",
+        "liberal": "Some conservatives support torture.",
+        "rejection": "The terrorists would do worse to us."
+      }
+    }
+  },
+  "crimes": {
+    "TREASON": {
+      "name": "Treason",
+      "severity": 100,
+      "degree": "TREASON",
+      "deathSentence": true,
+      "lifeSentence": 1,
+      "sentence": [
+        120,
+        360
+      ]
+    },
+    "TERRORISM": {
+      "name": "Terrorism",
+      "severity": 100,
+      "degree": "TREASON",
+      "sentence": [
+        60,
+        240
+      ]
+    },
+    "MURDER": {
+      "name": "Murder",
+      "severity": 20,
+      "degree": "FELONY",
+      "deathSentence": true,
+      "lifeSentence": 4,
+      "sentence": [
+        120,
+        360
+      ]
+    },
+    "KIDNAPPING": {
+      "name": "Kidnapping",
+      "severity": 20,
+      "degree": "FELONY",
+      "sentence": [
+        36,
+        54
+      ]
+    },
+    "BANK_ROBBERY": {
+      "name": "Bank Robbery",
+      "severity": 20,
+      "degree": "FELONY",
+      "sentence": [
+        30,
+        90
+      ]
+    },
+    "ARSON": {
+      "name": "Arson",
+      "severity": 50,
+      "degree": "FELONY",
+      "sentence": [
+        12,
+        24
+      ]
+    },
+    "SPEECH": {
+      "name": "Harmful Speech",
+      "severity": 0,
+      "degree": "TREASON",
+      "courtName": "Sedition",
+      "sentence": [
+        4,
+        6
+      ],
+      "condition": "LAW:FREE_SPEECH:=:-2"
+    },
+    "BROWNIES": {
+      "variants": [
+        {
+          "name": "Drug Dealing",
+          "severity": 50,
+          "degree": "FELONY",
+          "condition": "LAW:DRUGS:=:-2",
+          "sentence": [
+            3,
+            360
+          ]
+        },
+        {
+          "name": "Drug Dealing",
+          "severity": 20,
+          "degree": "FELONY",
+          "condition": "LAW:DRUGS:=:-1",
+          "sentence": [
+            3,
+            120
+          ]
+        },
+        {
+          "name": "Drug Dealing",
+          "severity": 10,
+          "degree": "FELONY",
+          "condition": "LAW:DRUGS:=:0",
+          "sentence": [
+            3,
+            14
+          ]
+        },
+        {
+          "name": "Drug Dealing",
+          "severity": 0,
+          "degree": "MISDEMEANOR",
+          "condition": "LAW:DRUGS:>:0",
+          "courtName": "Selling Drugs Without a Permit",
+          "sentence": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "ESCAPE": {
+      "name": "Escaping Prison",
+      "severity": 50,
+      "degree": "FELONY",
+      "sentence": [
+        3,
+        18
+      ]
+    },
+    "HELP_ESCAPE": {
+      "name": "Releasing Prisoners",
+      "severity": 50,
+      "degree": "FELONY",
+      "courtName": "Aiding a Prison Escape",
+      "sentence": [
+        30,
+        90
+      ]
+    },
+    "JURY": {
+      "name": "Jury Tampering",
+      "severity": 0,
+      "degree": "FELONY",
+      "sentence": [
+        30,
+        90
+      ]
+    },
+    "RACKETEERING": {
+      "name": "Racketeering",
+      "severity": 50,
+      "degree": "FELONY",
+      "sentence": [
+        12,
+        112
+      ]
+    },
+    "EXTORTION": {
+      "name": "Extortion",
+      "severity": 20,
+      "degree": "FELONY",
+      "sentence": [
+        6,
+        6
+      ]
+    },
+    "ARMED_ASSAULT": {
+      "name": "Armed Assault",
+      "severity": 0,
+      "degree": "FELONY",
+      "courtName": "Felony Assault",
+      "sentence": [
+        12,
+        12
+      ]
+    },
+    "CAR_THEFT": {
+      "name": "Grand Theft Auto",
+      "severity": 0,
+      "degree": "FELONY",
+      "sentence": [
+        6,
+        12
+      ]
+    },
+    "CCFRAUD": {
+      "name": "Credit Card Fraud",
+      "severity": 20,
+      "degree": "MISDEMEANOR",
+      "sentence": [
+        6,
+        30
+      ]
+    },
+    "ASSAULT": {
+      "name": "Assault",
+      "severity": 0,
+      "degree": "MISDEMEANOR",
+      "courtName": "Misdemeanor Assault",
+      "sentence": [
+        3,
+        3
+      ]
+    },
+    "THEFT": {
+      "name": "Theft",
+      "severity": 0,
+      "degree": "MISDEMEANOR",
+      "courtName": "Petty Larceny",
+      "sentence": [
+        1,
+        4
+      ]
+    },
+    "PROSTITUTION": {
+      "name": "Prostitution",
+      "severity": 0,
+      "degree": "MISDEMEANOR",
+      "sentence": [
+        1,
+        6
+      ]
+    },
+    "HIRE_ILLEGAL": {
+      "condition": "LAW:IMMIGRATION:<:2",
+      "variants": [
+        {
+          "name": "Hiring Illegal Aliens",
+          "severity": 10,
+          "degree": "MISDEMEANOR",
+          "condition": "LAW:IMMIGRATION:<:1",
+          "sentence": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Hiring Undocumented Immigrants",
+          "severity": 10,
+          "degree": "MISDEMEANOR",
+          "condition": "LAW:IMMIGRATION:=:1",
+          "sentence": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "COMMERCE": {
+      "name": "Electronic Sabotage",
+      "severity": 20,
+      "degree": "MISDEMEANOR",
+      "courtName": "Interference with Interstate Commerce",
+      "sentence": [
+        1,
+        13
+      ]
+    },
+    "INFORMATION": {
+      "name": "Hacking",
+      "severity": 50,
+      "degree": "MISDEMEANOR",
+      "courtName": "Unlawful Access of an Information System",
+      "sentence": [
+        1,
+        13
+      ]
+    },
+    "BURIAL": {
+      "name": "Unlawful Burial",
+      "severity": 0,
+      "degree": "MISDEMEANOR",
+      "sentence": [
+        3,
+        14
+      ]
+    },
+    "BREAKING": {
+      "name": "Breaking and Entering",
+      "severity": 0,
+      "degree": "MISDEMEANOR",
+      "sentence": [
+        1,
+        1
+      ]
+    },
+    "FLAG_BURNING": {
+      "condition": "LAW:FLAG_BURNING:<=:0",
+      "variants": [
+        {
+          "name": "Flag Burning",
+          "severity": 0,
+          "degree": "MISDEMEANOR",
+          "condition": "LAW:FLAG_BURNING:=:0",
+          "sentence": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Flag Burning",
+          "severity": 0,
+          "degree": "MISDEMEANOR",
+          "condition": "LAW:FLAG_BURNING:=:-1",
+          "sentence": [
+            36,
+            36
+          ]
+        },
+        {
+          "name": "Flag Murder",
+          "severity": 20,
+          "degree": "FELONY",
+          "condition": "LAW:FLAG_BURNING:=:-2",
+          "deathSentence": true,
+          "lifeSentence": 2,
+          "sentence": [
+            120,
+            360
+          ]
+        }
+      ]
+    },
+    "VANDALISM": {
+      "name": "Vandalism",
+      "severity": 0,
+      "degree": "MISDEMEANOR",
+      "sentence": [
+        0,
+        1
+      ]
+    },
+    "RESIST": {
+      "name": "Resisting Arrest",
+      "severity": 0,
+      "degree": "MISDEMEANOR",
+      "sentence": [
+        1,
+        1
+      ]
+    },
+    "DISTURBANCE": {
+      "name": "Disturbing the Peace",
+      "severity": 0,
+      "degree": "MISDEMEANOR",
+      "sentence": [
+        0,
+        1
+      ]
+    },
+    "NUDITY": {
+      "name": "Public Nudity",
+      "severity": 0,
+      "degree": "MISDEMEANOR",
+      "courtName": "Indecent Exposure",
+      "sentence": [
+        0,
+        1
+      ]
+    },
+    "LOITERING": {
+      "name": "Loitering",
+      "severity": 0,
+      "degree": "MISDEMEANOR",
+      "sentence": [
+        0,
+        0
+      ]
+    }
+  },
+  "views": {
+    "GAY": {
+      "name": "Gay Rights",
+      "issueText": [
+        {
+          "text": "Favor equal rights for homosexuals"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "protecting gay rights."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "protecting the traditional family."
+        }
+      ],
+      "protest": {
+        "text": "disrupted a traditional wedding at a church!",
+        "law": "GAY"
+      },
+      "recruitProp": "a documentary on the gay rights struggle",
+      "broadcastText": "discusses homosexual rights."
+    },
+    "DEATH_PENALTY": {
+      "name": "Capital Punishment",
+      "issueText": [
+        {
+          "text": "Oppose the death penalty"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "the unjust death penalty."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "restoring the death penalty.",
+          "condition": "LAW:DEATH_PENALTY:=:2"
+        },
+        {
+          "text": "expanding the death penalty.",
+          "condition": "LAW:DEATH_PENALTY:<:2"
+        }
+      ],
+      "protest": {
+        "text": "distributed fliers graphically illustrating executions!",
+        "law": "DEATH_PENALTY"
+      },
+      "recruitProp": "a research paper on abuses of the death penalty",
+      "broadcastText": "examines the death penalty."
+    },
+    "TAXES": {
+      "name": "Taxes",
+      "issueText": [
+        {
+          "text": "Against cutting taxes"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "the oppressive tax structure."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "the excessive tax burden."
+        }
+      ],
+      "recruitProp": "an economic paper on the flaws of trickle-down",
+      "broadcastText": "discusses the tax code."
+    },
+    "NUCLEAR_POWER": {
+      "name": "Nuclear Power",
+      "issueText": [
+        {
+          "text": "Terrified of nuclear power"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "the dangers of nuclear power."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "legalizing nuclear power.",
+          "condition": "LAW:NUCLEAR_POWER:=:2"
+        },
+        {
+          "text": "threats to nuclear power.",
+          "condition": "LAW:NUCLEAR_POWER:<:2"
+        }
+      ],
+      "protest": {
+        "text": "dressed up and pretended to be radioactive mutants!",
+        "singleText": "dressed up and pretended to be a radioactive mutant!",
+        "law": "NUCLEAR_POWER"
+      },
+      "recruitProp": "a video tour of the Chernobyl dead zone",
+      "broadcastText": "runs down nuclear power."
+    },
+    "ANIMAL_RESEARCH": {
+      "name": "Animal Research",
+      "issueText": [
+        {
+          "text": "Deplore animal research"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "brutal animal research practices."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "excessive regulation of animal research."
+        }
+      ],
+      "protest": {
+        "text": "run around splashing paint on fur coats!"
+      },
+      "recruitProp": "a documentary on animal research",
+      "broadcastText": "discusses the horrors of animal research."
+    },
+    "POLICE": {
+      "name": "Police Regulation",
+      "issueText": [
+        {
+          "text": "Critical of the police"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "preventing police brutality."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "expanding police powers."
+        }
+      ],
+      "protest": {
+        "text": "gone downtown and reenacted a police beating!",
+        "law": "POLICE"
+      },
+      "recruitProp": "a hand-recorded video of police brutality",
+      "broadcastText": "goes over cases of police brutality."
+    },
+    "TORTURE": {
+      "name": "Human Rights",
+      "issueText": [
+        {
+          "text": "Want stronger measures to prevent torture"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "ending the use of torture."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "enhancing interrogations."
+        }
+      ],
+      "protest": {
+        "text": "distributed fliers graphically illustrating CIA torture!"
+      },
+      "recruitProp": "a government inquiry into military interrogations",
+      "broadcastText": "discusses prisoner abuse and torture."
+    },
+    "INTELLIGENCE": {
+      "name": "Privacy Rights",
+      "issueText": [
+        {
+          "text": "Think the intelligence community invades privacy"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "civil liberties and personal privacy."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "national security and intelligence."
+        }
+      ],
+      "recruitProp": "a documentary on privacy rights",
+      "broadcastText": "debates privacy law."
+    },
+    "FREE_SPEECH": {
+      "name": "Freedom of Speech",
+      "issueText": [
+        {
+          "text": "Believe in unfettered free speech"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "protecting free speech."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "ending hate speech."
+        }
+      ],
+      "recruitProp": "a collection of banned books",
+      "broadcastText": "talks about free speech."
+    },
+    "GENETICS": {
+      "name": "Genetically Altered Food",
+      "issueText": [
+        {
+          "text": "Abhor genetically altered food products"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "the dangers of genetic engineering."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "excessive regulation of genetic research."
+        }
+      ],
+      "recruitProp": "a video about genetic engineering accidents",
+      "broadcastText": "discusses the implications of genetic research."
+    },
+    "JUSTICES": {
+      "name": "Appointment of Liberal Justices",
+      "issueText": [
+        {
+          "text": "For the appointment of Liberal justices"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "appointing proper Liberal justices."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "appointing proper Conservative justices."
+        }
+      ],
+      "recruitProp": "a Liberal policy paper inquiring into judicial decisions",
+      "broadcastText": "talks about the record of a Conservative judge."
+    },
+    "GUN_CONTROL": {
+      "name": "Gun Control",
+      "issueText": [
+        {
+          "text": "Concerned about gun violence"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "gun violence."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "protecting the Second Amendment."
+        }
+      ],
+      "recruitProp": "a book profiling school shootings",
+      "broadcastText": "talks about gun control."
+    },
+    "SWEATSHOPS": {
+      "name": "Labor Rights",
+      "issueText": [
+        {
+          "text": "Would boycott companies that use sweatshops"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "threats to labor rights."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "corrupt union thugs."
+        }
+      ],
+      "protest": {
+        "text": "set up a mock sweatshop in the middle of the mall!"
+      },
+      "recruitProp": "a hand-recorded video of unregulated sweatshops",
+      "broadcastText": "brings details about sweatshops to light."
+    },
+    "POLLUTION": {
+      "name": "Environmental Regulation",
+      "issueText": [
+        {
+          "text": "Think industry should lower pollution"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "threats to the environment."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "excessive regulation of industry."
+        }
+      ],
+      "protest": {
+        "text": "squirted business people with fake polluted water!",
+        "law": "POLLUTION"
+      },
+      "recruitProp": "a leaked government paper on environmental conditions",
+      "broadcastText": "does a show on industrial pollution."
+    },
+    "CORPORATE_CULTURE": {
+      "name": "Corporate Regulation",
+      "issueText": [
+        {
+          "text": "Disgusted by corporate malfeasance"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "corporate corruption."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "excessive regulation of corporations."
+        }
+      ],
+      "protest": {
+        "text": "burned a corporate symbol and denounced capitalism!"
+      },
+      "recruitProp": "a documentary on life under corporate culture",
+      "broadcastText": "jokes about corporate culture."
+    },
+    "CEO_SALARY": {
+      "name": "CEO Salaries",
+      "issueText": [
+        {
+          "text": "Believe CEO salaries are too great"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "severe income inequality."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "rewarding job creators."
+        }
+      ],
+      "recruitProp": "a Liberal think-tank survey of top CEO salaries",
+      "broadcastText": "gives examples of CEO excesses."
+    },
+    "WOMEN": {
+      "name": "Women's Rights",
+      "issueText": [
+        {
+          "text": "Favor doing more for gender equality"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "women's equality."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "women."
+        }
+      ],
+      "protest": {
+        "text": "posted horrifying dead abortion doctor pictures downtown!",
+        "law": "ABORTION"
+      },
+      "recruitProp": "a documentary on the women's rights struggle",
+      "broadcastText": "discusses abortion."
+    },
+    "CIVIL_RIGHTS": {
+      "name": "Civil Rights",
+      "issueText": [
+        {
+          "text": "Feel more work is needed for racial equality"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "civil rights."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "troublemaking minorities."
+        }
+      ],
+      "recruitProp": "a documentary on the civil rights struggle",
+      "broadcastText": "debates affirmative action."
+    },
+    "DRUGS": {
+      "name": "Drug Laws",
+      "issueText": [
+        {
+          "text": "Support keeping marijuana legal",
+          "condition": "LAW:DRUGS:>=:1"
+        },
+        {
+          "text": "Believe in legalizing marijuana",
+          "condition": "LAW:DRUGS:<:1"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "protecting legal drugs.",
+          "condition": "LAW:DRUGS:=:2"
+        },
+        {
+          "text": "oppressive drug laws.",
+          "condition": "LAW:DRUGS:<:2"
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "drug abuse."
+        }
+      ],
+      "recruitProp": "a collection of studies on the health effects of marijuana",
+      "broadcastText": "has a frank talk about drugs."
+    },
+    "IMMIGRATION": {
+      "name": "Immigration Laws",
+      "issueText": [
+        {
+          "text": "Condemn unnecessary immigration regulations",
+          "condition": "LAW:IMMIGRATION:>=:1"
+        },
+        {
+          "text": "Want amnesty for illegal immigrants",
+          "condition": "LAW:IMMIGRATION:<:1"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "immigrant rights."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "uncontrolled immigration.",
+          "condition": "LAW:IMMIGRATION:>=:1"
+        },
+        {
+          "text": "illegal immigration.",
+          "condition": "LAW:IMMIGRATION:<:1"
+        }
+      ],
+      "recruitProp": "a reality TV episode on the lives of immigrants",
+      "broadcastText": "examines the issue of immigration."
+    },
+    "MILITARY": {
+      "name": "Military Spending",
+      "issueText": [
+        {
+          "text": "Oppose incresed military spending"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "military overspending."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "defending the nation."
+        }
+      ],
+      "recruitProp": "a book on the history of military atrocities",
+      "broadcastText": "talks about militarism in modern culture."
+    },
+    "PRISONS": {
+      "name": "Prison Regulation",
+      "issueText": [
+        {
+          "text": "Want to end prisoner abuse and torture"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "ending prisioner abuse."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "putting prisoners in line."
+        }
+      ],
+      "recruitProp": "a documentary on the prisoners' suffering",
+      "broadcastText": "discusses the prison system's flaws."
+    },
+    "AM_RADIO": {
+      "name": "Dislike AM Radio",
+      "issueText": [
+        {
+          "text": "Do not like AM Radio"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "Conservative media bias."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "Liberal media bias."
+        }
+      ],
+      "recruitProp": "a collection of Conservative radio host rants",
+      "broadcastText": "discusses AM radio shows."
+    },
+    "CABLE_NEWS": {
+      "name": "Dislike Cable News",
+      "issueText": [
+        {
+          "text": "Have a negative opinion of cable news"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "Conservative media bias."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "Liberal media bias."
+        }
+      ],
+      "recruitProp": "a collection of leaked Conservative cable news memos",
+      "broadcastText": "talks about Cable News."
+    },
+    "LIBERALCRIMESQUAD": {
+      "name": "Respect LCS Power",
+      "issueText": [
+        {
+          "text": "Respect the power of the Liberal Crime Squad"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": ""
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": ""
+        }
+      ],
+      "broadcastText": "lets people know about the Liberal Crime Squad."
+    },
+    "LIBERALCRIMESQUADPOS": {
+      "name": "Like LCS",
+      "issueText": [
+        {
+          "text": "Hold the Liberal Crime Squad in high regard"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": ""
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": ""
+        }
+      ],
+      "broadcastText": "extols the virtues of the Liberal Crime Squad."
+    },
+    "CONSERVATIVECRIMESQUAD": {
+      "name": "Dislike CCS",
+      "issueText": [
+        {
+          "text": "Hold the Conservative Crime Squad in contempt"
+        }
+      ],
+      "liberalText": [
+        {
+          "text": "the CCS terrorists."
+        }
+      ],
+      "conservativeText": [
+        {
+          "text": "the Conservative Crime Squad."
+        }
+      ],
+      "broadcastText": "demonizes the Conservative Crime Squad."
+    }
+  },
+  "executionMethods": {
+    "cruelAndUnusual": [
+      "beheading",
+      "drawing and quartering",
+      "disemboweling",
+      "one thousand cuts",
+      "feeding the lions",
+      "repeated gladiatorial death matches",
+      "burning",
+      "crucifixion",
+      "head-squishing",
+      "piranha tank swimming exhibition",
+      "forced sucking of Ronald Reagan's ass",
+      "covering with peanut butter and letting rats eat",
+      "burying up to the neck in a fire ant nest",
+      "running truck over the head",
+      "drowning in a sewage digester vat",
+      "chipper-shredder",
+      "use in lab research",
+      "blood draining",
+      "chemical weapons test",
+      "sale to a furniture maker",
+      "sale to a CEO as a personal pleasure toy",
+      "sale to foreign slave traders",
+      "exposure to degenerate Unity ports of Bay 12 Curses games"
+    ],
+    "standard": [
+      "lethal injection",
+      "hanging",
+      "firing squad",
+      "electrocution"
+    ],
+    "supposedlyPainless": [
+      "lethal injection"
+    ]
+  }
+}
