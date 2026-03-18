@@ -2,7 +2,7 @@ import { beforeEach, describe, expect, it } from "vitest";
 import { GameRNG } from "@/engine/core/random";
 import { EntityRegistry } from "@/engine/ecs/entity";
 import { createCreature } from "@/engine/factories/creatureFactory";
-import { Alignment, EntityType, Skill } from "@/engine/types/enums";
+import { Alignment, Attribute, EntityType, Skill } from "@/engine/types/enums";
 
 describe("CreatureFactory", () => {
   let registry: EntityRegistry;
@@ -106,5 +106,56 @@ describe("CreatureFactory", () => {
     const base = judge.getComponent<any>("CreatureBase");
     // Judge should have LAW skill > 0
     expect(base.skills[Skill.LAW]).toBeGreaterThan(0);
+  });
+
+  describe("founder overrides", () => {
+    it("should use provided attributes instead of random distribution", () => {
+      const founder = createCreature("FOUNDER", registry, rng, {
+        attributes: {
+          HEART: 8,
+          WISDOM: 2,
+          HEALTH: 5,
+          STRENGTH: 4,
+          AGILITY: 5,
+          INTELLIGENCE: 6,
+          CHARISMA: 10,
+        },
+      });
+      const base = founder.getComponent<any>("CreatureBase");
+      expect(base.attributes[Attribute.HEART]).toBe(8);
+      expect(base.attributes[Attribute.WISDOM]).toBe(2);
+      expect(base.attributes[Attribute.HEALTH]).toBe(5);
+      expect(base.attributes[Attribute.STRENGTH]).toBe(4);
+      expect(base.attributes[Attribute.AGILITY]).toBe(5);
+      expect(base.attributes[Attribute.INTELLIGENCE]).toBe(6);
+      expect(base.attributes[Attribute.CHARISMA]).toBe(10);
+    });
+
+    it("should use provided skills override", () => {
+      const founder = createCreature("FOUNDER", registry, rng, {
+        skills: { PERSUASION: 4 },
+      });
+      const base = founder.getComponent<any>("CreatureBase");
+      expect(base.skills[Skill.PERSUASION]).toBe(4);
+      // Definition skills should NOT be applied — only overrides used
+      expect(base.skills[Skill.STREET_SENSE]).toBe(0);
+    });
+
+    it("should use provided juice override", () => {
+      const founder = createCreature("FOUNDER", registry, rng, {
+        juice: 10,
+      });
+      const base = founder.getComponent<any>("CreatureBase");
+      expect(base.juice).toBe(10);
+    });
+
+    it("should use provided gender override", () => {
+      const founder = createCreature("FOUNDER", registry, rng, {
+        gender: "FEMALE",
+      });
+      const info = founder.getComponent<any>("CreatureInfo");
+      expect(info.genderLiberal).toBe("FEMALE");
+      expect(info.genderConservative).toBe("FEMALE");
+    });
   });
 });

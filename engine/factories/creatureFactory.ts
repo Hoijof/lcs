@@ -13,6 +13,10 @@ export interface CreatureOverrides {
   givenName?: string;
   surname?: string;
   alignment?: Alignment;
+  gender?: string;
+  attributes?: Record<string, number>;
+  skills?: Record<string, number>;
+  juice?: number;
 }
 
 // Map string alignment names to enum values
@@ -57,65 +61,85 @@ export function createCreature(
   // --- CreatureBase ---
   const base = createCreatureBase();
 
-  // Set minimum attributes from definition
-  const attrMaxes: Partial<Record<Attribute, number>> = {};
-  for (const [attrName, range] of Object.entries(def.attributes)) {
-    const attr = ATTRIBUTE_MAP[attrName];
-    if (attr === undefined) continue;
-    const [min, max] = range;
-    base.attributes[attr] = min;
-    attrMaxes[attr] = max;
-  }
-
-  // Distribute remaining attribute points
-  const totalPoints =
-    typeof def.attributePoints === "number"
-      ? def.attributePoints
-      : rng.random(def.attributePoints[1] - def.attributePoints[0] + 1) +
-        def.attributePoints[0];
-
-  const currentTotal = Object.values(base.attributes).reduce(
-    (s, v) => s + v,
-    0,
-  );
-  let remaining = totalPoints - currentTotal;
-  const attrKeys = Object.values(Attribute).filter(
-    (v) => typeof v === "number",
-  ) as Attribute[];
-
-  // Alignment bias: liberals favor HEART, conservatives favor WISDOM
+  // Alignment used for attribute bias
   const alignment =
     overrides?.alignment ?? ALIGNMENT_MAP[def.alignment] ?? Alignment.MODERATE;
 
-  while (remaining > 0) {
-    // Pick random attribute, with bias
-    let attr: Attribute;
-    if (alignment > 0 && rng.random(3) === 0) {
-      attr = Attribute.HEART;
-    } else if (alignment < 0 && rng.random(3) === 0) {
-      attr = Attribute.WISDOM;
-    } else {
-      attr = attrKeys[rng.random(attrKeys.length)];
+  if (overrides?.attributes) {
+    // Use provided attributes directly — bypass random distribution
+    for (const [attrName, value] of Object.entries(overrides.attributes)) {
+      const attr = ATTRIBUTE_MAP[attrName];
+      if (attr === undefined) continue;
+      base.attributes[attr] = value;
+    }
+  } else {
+    // Set minimum attributes from definition
+    const attrMaxes: Partial<Record<Attribute, number>> = {};
+    for (const [attrName, range] of Object.entries(def.attributes)) {
+      const attr = ATTRIBUTE_MAP[attrName];
+      if (attr === undefined) continue;
+      const [min, max] = range;
+      base.attributes[attr] = min;
+      attrMaxes[attr] = max;
     }
 
-    const max = attrMaxes[attr] ?? 10;
-    if (base.attributes[attr] < max) {
-      base.attributes[attr]++;
-      remaining--;
+    // Distribute remaining attribute points
+    const totalPoints =
+      typeof def.attributePoints === "number"
+        ? def.attributePoints
+        : rng.random(def.attributePoints[1] - def.attributePoints[0] + 1) +
+          def.attributePoints[0];
+
+    const currentTotal = Object.values(base.attributes).reduce(
+      (s, v) => s + v,
+      0,
+    );
+    let remaining = totalPoints - currentTotal;
+    const attrKeys = Object.values(Attribute).filter(
+      (v) => typeof v === "number",
+    ) as Attribute[];
+
+    while (remaining > 0) {
+      // Pick random attribute, with bias
+      let attr: Attribute;
+      if (alignment > 0 && rng.random(3) === 0) {
+        attr = Attribute.HEART;
+      } else if (alignment < 0 && rng.random(3) === 0) {
+        attr = Attribute.WISDOM;
+      } else {
+        attr = attrKeys[rng.random(attrKeys.length)];
+      }
+
+      const max = attrMaxes[attr] ?? 10;
+      if (base.attributes[attr] < max) {
+        base.attributes[attr]++;
+        remaining--;
+      }
     }
   }
 
-  // Set skills from definition
-  for (const [skillName, value] of Object.entries(def.skills)) {
-    const skill = SKILL_MAP[skillName];
-    if (skill === undefined) continue;
-    if (typeof value === "number") {
+  if (overrides?.skills) {
+    // Use provided skills directly — bypass definition skills
+    for (const [skillName, value] of Object.entries(overrides.skills)) {
+      const skill = SKILL_MAP[skillName];
+      if (skill === undefined) continue;
       base.skills[skill] = value;
+    }
+  } else {
+    // Set skills from definition
+    for (const [skillName, value] of Object.entries(def.skills)) {
+      const skill = SKILL_MAP[skillName];
+      if (skill === undefined) continue;
+      if (typeof value === "number") {
+        base.skills[skill] = value;
+      }
     }
   }
 
   // Set juice
-  if (def.juice) {
+  if (overrides?.juice !== undefined) {
+    base.juice = overrides.juice;
+  } else if (def.juice) {
     const [jMin, jMax] = def.juice;
     base.juice = jMin + rng.random(jMax - jMin + 1);
   }
@@ -139,8 +163,8 @@ export function createCreature(
     typeName: def.typeName,
     encounterName,
     alignment,
-    genderLiberal: def.gender,
-    genderConservative: def.gender,
+    genderLiberal: overrides?.gender ?? def.gender,
+    genderConservative: overrides?.gender ?? def.gender,
     flags: new Set(def.flags),
     workLocation: null,
   };
