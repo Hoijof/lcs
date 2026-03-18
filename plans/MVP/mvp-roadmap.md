@@ -13,7 +13,7 @@
 | ID | Milestone | Status | Complexity | Dependencies |
 |----|-----------|--------|------------|--------------|
 | P1 | Project Foundation & Engine Core | DONE | HIGH | — |
-| P2 | Data Layer & JSON Definitions | TODO | HIGH | P1 |
+| P2 | Data Layer & JSON Definitions | DONE | HIGH | P1 |
 | P3 | Character Creation (Founder Questions) | TODO | MEDIUM | P1, P2 |
 | P4 | Base Mode UI (Main Hub) | TODO | HIGH | P1, P2, P3 |
 | P5 | Site Mode & Tile Map (Phaser) | TODO | VERY HIGH | P1, P2, P4 |
@@ -63,17 +63,20 @@
 
 ### P2 — Data Layer & JSON Definitions
 
-**Goal:** Convert XML schemas to JSON, build a data loading system, and implement the three factories (World, Creature, Item) for a minimal subset of game content.
+**Goal:** Convert all 13 XML data files from the original Unity game to JSON via automated conversion script, build a data loading system, and implement the three factories (World, Creature, Item) for the full game content set.
 
 **Scope:**
-- JSON schema design for: creatures (5-10 types), items (10-15 types), locations (3-5 types), attacks, laws, body parts
-- GameData loader (replaces Unity's XML parsing)
-- CreatureFactory — generate player character + basic NPCs (COP, THUG, WORKER, JUDGE, GANGMEMBER)
-- ItemFactory — basic weapons (KNIFE, REVOLVER_38, CROWBAR), basic armor (CLOTHES, CHEAPSUIT, TRENCHCOAT)
-- WorldFactory — single city, 5 districts, 3-5 locations
-- NameList.json — name generation
+- Automated XML→JSON conversion script (`scripts/convert-xml.ts`) reading from `LCS_Unity/Assets/StreamingAssets/XML/`
+- All 13 JSON data files: creatures (115), items (139), attacks (38), locations (39), laws, bodies, names, nation, news, base, locationGen, portraits, mapSpecials
+- GameData loader with typed accessors (replaces Unity's XML parsing)
+- CreatureFactory — generate any creature from definition (attributes, equipment, name, body)
+- ItemFactory — generate any item from definition (weapons, armor, clips, vehicles, loot)
+- WorldFactory — single city, 5 districts, all locations, government, public opinion
+- Condition parser for data-driven conditional content
+- Data-driven body creation (replacing hardcoded `createHumanBody()`)
+- NameList.json — full name generation from original XML
 
-**Complexity:** HIGH — data-heavy, must match original game mechanics exactly.
+**Complexity:** HIGH — data-heavy, automated conversion mitigates manual error risk.
 
 ---
 
@@ -279,3 +282,19 @@ P1 (Foundation)
 - Dependencies added: vitest, jsdom, zustand
 - Game doc says "30 skills" but actually lists 31 (13+8+10) — test adjusted to 31
 - Next: P2 Data Layer (JSON definitions, factories)
+
+### 2026-03-18 — P2 Data Layer Complete
+- 10 tasks completed, 152 tests passing across 17 test files (97 new)
+- Automated XML→JSON conversion script (`scripts/convert-xml.ts`) converts all 13 original XML data files
+- Converted: 114 creatures, 138 items, 37 attacks, 38 locations, 22 laws, 30 crimes, 17 organs, 11 body parts, 5 species, 51 states, 620+ male/female names, 876+ surnames
+- GameData loader with typed accessors for all data types
+- Condition parser for `LAW:ISSUE:OP:VALUE` strings with AND/OR combinators
+- Name generator with 7 gender modes (MALE, FEMALE, NEUTRAL, RANDOM, MALE_BIAS, FEMALE_BIAS, WHITEMALEPATRIARCH)
+- Data-driven body creation supporting all 5 species (HUMAN, DOG, TANK, MONSTER, HUMAN_MUTANT)
+- Item factory creates weapon/armor/clip/vehicle/loot entities from definitions
+- Creature factory creates fully hydrated creatures (attributes, skills, equipment, names, body, age)
+- World factory creates nation/city/districts/locations with Government, PublicOpinion, LCS state
+- Dependencies added: fast-xml-parser
+- Plan counts were off by 1 vs actual XML (comments in XML counted as entries by grep)
+- Interface updates: added CrimeDef, extended AttackDef/LawDef/OrganDef/BodyPartDef/SpeciesDef/ArmorDef, changed CreatureInfo.flags to Set<string>, added NO_DESTROY to OrganFlag
+- Next: P3 Character Creation (Founder Questions)

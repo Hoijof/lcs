@@ -1,8 +1,8 @@
-import { describe, it, expect, beforeEach } from "vitest";
-import { createCreature } from "@/engine/factories/creatureFactory";
-import { EntityRegistry } from "@/engine/ecs/entity";
+import { beforeEach, describe, expect, it } from "vitest";
 import { GameRNG } from "@/engine/core/random";
-import { Alignment, Attribute, EntityType, Skill } from "@/engine/types/enums";
+import { EntityRegistry } from "@/engine/ecs/entity";
+import { createCreature } from "@/engine/factories/creatureFactory";
+import { Alignment, EntityType, Skill } from "@/engine/types/enums";
 
 describe("CreatureFactory", () => {
   let registry: EntityRegistry;

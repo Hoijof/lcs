@@ -1,10 +1,20 @@
+import type { GameRNG } from "@/engine/core/random";
 import { GameData } from "@/engine/data/gameData";
 import type { Entity, EntityRegistry } from "@/engine/ecs/entity";
 import { EntityType } from "@/engine/types/enums";
-import type { GameRNG } from "@/engine/core/random";
-import type { Weapon, Armor, Clip, Loot, Vehicle } from "@/engine/types/interfaces";
+import type {
+  Armor,
+  Clip,
+  Loot,
+  Vehicle,
+  Weapon,
+} from "@/engine/types/interfaces";
 
-export function createItem(defId: string, registry: EntityRegistry, rng?: GameRNG): Entity {
+export function createItem(
+  defId: string,
+  registry: EntityRegistry,
+  rng?: GameRNG,
+): Entity {
   const def = GameData.getItemDef(defId);
   if (!def) throw new Error(`Unknown item definition: ${defId}`);
 

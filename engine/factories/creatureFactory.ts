@@ -1,22 +1,13 @@
+import { createBody } from "@/engine/components/body";
+import { createCreatureBase } from "@/engine/components/creatureBase";
+import type { GameRNG } from "@/engine/core/random";
 import { GameData } from "@/engine/data/gameData";
 import type { Entity, EntityRegistry } from "@/engine/ecs/entity";
-import {
-  Alignment,
-  Attribute,
-  EntityType,
-  Skill,
-} from "@/engine/types/enums";
-import type { GameRNG } from "@/engine/core/random";
-import { createCreatureBase } from "@/engine/components/creatureBase";
-import { createBody } from "@/engine/components/body";
-import { generateName } from "@/engine/factories/nameGenerator";
 import { createItem } from "@/engine/factories/itemFactory";
-import type {
-  CreatureInfo,
-  Inventory,
-  Age,
-} from "@/engine/types/interfaces";
+import { generateName } from "@/engine/factories/nameGenerator";
 import { STARTYEAR } from "@/engine/types/constants";
+import { Alignment, Attribute, EntityType, Skill } from "@/engine/types/enums";
+import type { Age, CreatureInfo, Inventory } from "@/engine/types/interfaces";
 
 export interface CreatureOverrides {
   givenName?: string;
@@ -162,8 +153,7 @@ export function createCreature(
 
   // --- Age ---
   const ageRange = getAgeRange(def.age);
-  const currentAge =
-    ageRange[0] + rng.random(ageRange[1] - ageRange[0] + 1);
+  const currentAge = ageRange[0] + rng.random(ageRange[1] - ageRange[0] + 1);
   const age: Age = {
     birthDate: {
       year: STARTYEAR - currentAge,
@@ -188,8 +178,7 @@ export function createCreature(
   // Equip weapon from definition (pick first valid based on conditions)
   if (def.weapons.length > 0) {
     // Simple: pick first weapon without a condition, or the first one period
-    const weaponDef =
-      def.weapons.find((w) => !w.condition) ?? def.weapons[0];
+    const weaponDef = def.weapons.find((w) => !w.condition) ?? def.weapons[0];
     if (weaponDef.type && weaponDef.type !== "WEAPON_NONE") {
       try {
         const weaponEntity = createItem(weaponDef.type, registry);

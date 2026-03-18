@@ -1,6 +1,6 @@
-import { describe, it, expect } from "vitest";
-import { generateName } from "@/engine/factories/nameGenerator";
+import { describe, expect, it } from "vitest";
 import { GameRNG } from "@/engine/core/random";
+import { generateName } from "@/engine/factories/nameGenerator";
 
 describe("Name Generator", () => {
   it("generates male names", () => {
@@ -46,6 +46,8 @@ describe("Name Generator", () => {
     const name1 = generateName("MALE", new GameRNG(1));
     const name2 = generateName("MALE", new GameRNG(999));
     // Could theoretically collide but astronomically unlikely with large name lists
-    expect(name1.givenName !== name2.givenName || name1.surname !== name2.surname).toBe(true);
+    expect(
+      name1.givenName !== name2.givenName || name1.surname !== name2.surname,
+    ).toBe(true);
   });
 });

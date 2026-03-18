@@ -1,5 +1,5 @@
-import { GameData } from "@/engine/data/gameData";
 import type { GameRNG } from "@/engine/core/random";
+import { GameData } from "@/engine/data/gameData";
 
 export interface GeneratedName {
   givenName: string;
@@ -25,16 +25,18 @@ export function generateName(gender: string, rng: GameRNG): GeneratedName {
       break;
     case "MALE_BIAS":
       // 2/3 male, 1/3 female
-      firstNameList = rng.random(3) < 2 ? names.firstNamesMale : names.firstNamesFemale;
+      firstNameList =
+        rng.random(3) < 2 ? names.firstNamesMale : names.firstNamesFemale;
       break;
     case "FEMALE_BIAS":
       // 2/3 female, 1/3 male
-      firstNameList = rng.random(3) < 2 ? names.firstNamesFemale : names.firstNamesMale;
+      firstNameList =
+        rng.random(3) < 2 ? names.firstNamesFemale : names.firstNamesMale;
       break;
-    case "RANDOM":
     default:
       // 50/50 male/female
-      firstNameList = rng.random(2) === 0 ? names.firstNamesMale : names.firstNamesFemale;
+      firstNameList =
+        rng.random(2) === 0 ? names.firstNamesMale : names.firstNamesFemale;
       break;
   }
 

@@ -1,13 +1,13 @@
-import { describe, it, expect } from "vitest";
+import { describe, expect, it } from "vitest";
 import { evaluateCondition } from "@/engine/data/conditionParser";
-import { LawType, Alignment } from "@/engine/types/enums";
+import { Alignment } from "@/engine/types/enums";
 
 describe("Condition Parser", () => {
   const laws: Record<string, number> = {
-    GUN_CONTROL: Alignment.MODERATE,       // 0
-    FREE_SPEECH: Alignment.LIBERAL,        // 1
+    GUN_CONTROL: Alignment.MODERATE, // 0
+    FREE_SPEECH: Alignment.LIBERAL, // 1
     DEATH_PENALTY: Alignment.CONSERVATIVE, // -1
-    POLICE: Alignment.ARCHCONSERVATIVE,    // -2
+    POLICE: Alignment.ARCHCONSERVATIVE, // -2
   };
 
   it("returns true for empty/null/undefined conditions", () => {
@@ -42,13 +42,21 @@ describe("Condition Parser", () => {
   });
 
   it("handles AND conditions (&)", () => {
-    expect(evaluateCondition("LAW:GUN_CONTROL:=:0&LAW:FREE_SPEECH:>:0", laws)).toBe(true);
-    expect(evaluateCondition("LAW:GUN_CONTROL:=:1&LAW:FREE_SPEECH:>:0", laws)).toBe(false);
+    expect(
+      evaluateCondition("LAW:GUN_CONTROL:=:0&LAW:FREE_SPEECH:>:0", laws),
+    ).toBe(true);
+    expect(
+      evaluateCondition("LAW:GUN_CONTROL:=:1&LAW:FREE_SPEECH:>:0", laws),
+    ).toBe(false);
   });
 
   it("handles OR conditions (|)", () => {
-    expect(evaluateCondition("LAW:GUN_CONTROL:=:1|LAW:FREE_SPEECH:>:0", laws)).toBe(true);
-    expect(evaluateCondition("LAW:GUN_CONTROL:=:1|LAW:FREE_SPEECH:>:1", laws)).toBe(false);
+    expect(
+      evaluateCondition("LAW:GUN_CONTROL:=:1|LAW:FREE_SPEECH:>:0", laws),
+    ).toBe(true);
+    expect(
+      evaluateCondition("LAW:GUN_CONTROL:=:1|LAW:FREE_SPEECH:>:1", laws),
+    ).toBe(false);
   });
 
   it("handles negative values", () => {

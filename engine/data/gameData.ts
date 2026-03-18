@@ -1,27 +1,27 @@
-import type {
-  CreatureDef,
-  ItemDef,
-  AttackDef,
-  LocationDef,
-  LawDef,
-  CrimeDef,
-  OrganDef,
-  BodyPartDef,
-  SpeciesDef,
-} from "@/engine/types/interfaces";
+import attacksData from "@/data/attacks.json";
+import baseData from "@/data/base.json";
+import bodiesData from "@/data/bodies.json";
 import creaturesData from "@/data/creatures.json";
 import itemsData from "@/data/items.json";
-import attacksData from "@/data/attacks.json";
-import locationsData from "@/data/locations.json";
 import lawsData from "@/data/laws.json";
-import bodiesData from "@/data/bodies.json";
+import locationGenData from "@/data/locationGen.json";
+import locationsData from "@/data/locations.json";
+import mapSpecialsData from "@/data/mapSpecials.json";
 import namesData from "@/data/names.json";
 import nationData from "@/data/nation.json";
 import newsData from "@/data/news.json";
-import baseData from "@/data/base.json";
-import locationGenData from "@/data/locationGen.json";
 import portraitsData from "@/data/portraits.json";
-import mapSpecialsData from "@/data/mapSpecials.json";
+import type {
+  AttackDef,
+  BodyPartDef,
+  CreatureDef,
+  CrimeDef,
+  ItemDef,
+  LawDef,
+  LocationDef,
+  OrganDef,
+  SpeciesDef,
+} from "@/engine/types/interfaces";
 
 const creatures = creaturesData as Record<string, CreatureDef>;
 const items = itemsData as Record<string, ItemDef>;

@@ -12,12 +12,16 @@ export function evaluateCondition(
 
   // Handle OR (|) — any sub-condition true → true
   if (condition.includes("|")) {
-    return condition.split("|").some((sub) => evaluateCondition(sub.trim(), laws));
+    return condition
+      .split("|")
+      .some((sub) => evaluateCondition(sub.trim(), laws));
   }
 
   // Handle AND (&) — all sub-conditions true → true
   if (condition.includes("&")) {
-    return condition.split("&").every((sub) => evaluateCondition(sub.trim(), laws));
+    return condition
+      .split("&")
+      .every((sub) => evaluateCondition(sub.trim(), laws));
   }
 
   // Single condition: TYPE:SUBTYPE:OPERATOR:VALUE
@@ -32,12 +36,18 @@ export function evaluateCondition(
     if (lawValue === undefined) return true; // Unknown law → pass through
 
     switch (operator) {
-      case "=": return lawValue === value;
-      case "<": return lawValue < value;
-      case ">": return lawValue > value;
-      case "<=": return lawValue <= value;
-      case ">=": return lawValue >= value;
-      default: return true;
+      case "=":
+        return lawValue === value;
+      case "<":
+        return lawValue < value;
+      case ">":
+        return lawValue > value;
+      case "<=":
+        return lawValue <= value;
+      case ">=":
+        return lawValue >= value;
+      default:
+        return true;
     }
   }
 

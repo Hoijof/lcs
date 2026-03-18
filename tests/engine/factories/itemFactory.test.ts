@@ -1,6 +1,6 @@
-import { describe, it, expect, beforeEach } from "vitest";
-import { createItem } from "@/engine/factories/itemFactory";
+import { beforeEach, describe, expect, it } from "vitest";
 import { EntityRegistry } from "@/engine/ecs/entity";
+import { createItem } from "@/engine/factories/itemFactory";
 import { EntityType } from "@/engine/types/enums";
 
 describe("ItemFactory", () => {

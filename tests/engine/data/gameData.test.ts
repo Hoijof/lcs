@@ -1,10 +1,10 @@
-import { describe, it, expect } from "vitest";
+import { describe, expect, it } from "vitest";
 import { GameData } from "@/engine/data/gameData";
 
 describe("GameData", () => {
   it("loads creature definitions", () => {
     expect(GameData.getCreatureDef("COP")).toBeDefined();
-    expect(GameData.getCreatureDef("COP")!.typeName).toBe("Police Officer");
+    expect(GameData.getCreatureDef("COP")?.typeName).toBe("Police Officer");
   });
 
   it("loads item definitions", () => {
@@ -14,7 +14,7 @@ describe("GameData", () => {
 
   it("loads attack definitions", () => {
     expect(GameData.getAttackDef("UNARMED")).toBeDefined();
-    expect(GameData.getAttackDef("UNARMED")!.skill).toBe("MARTIAL_ARTS");
+    expect(GameData.getAttackDef("UNARMED")?.skill).toBe("MARTIAL_ARTS");
   });
 
   it("loads location definitions", () => {
@@ -23,7 +23,7 @@ describe("GameData", () => {
 
   it("loads law definitions", () => {
     expect(GameData.getLawDef("POLICE")).toBeDefined();
-    expect(GameData.getLawDef("POLICE")!.view).toBeDefined();
+    expect(GameData.getLawDef("POLICE")?.view).toBeDefined();
   });
 
   it("loads body definitions", () => {
