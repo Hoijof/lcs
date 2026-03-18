@@ -23,10 +23,10 @@ import type {
   SpeciesDef,
 } from "@/engine/types/interfaces";
 
-const creatures = creaturesData as Record<string, CreatureDef>;
-const items = itemsData as Record<string, ItemDef>;
-const attacks = attacksData as Record<string, AttackDef>;
-const locations = locationsData as Record<string, LocationDef>;
+const creatures = creaturesData as unknown as Record<string, CreatureDef>;
+const items = itemsData as unknown as Record<string, ItemDef>;
+const attacks = attacksData as unknown as Record<string, AttackDef>;
+const locations = locationsData as unknown as Record<string, LocationDef>;
 
 export const GameData = {
   // Creature

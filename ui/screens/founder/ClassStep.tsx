@@ -2,18 +2,17 @@
 
 import { useState } from "react";
 
-interface Attributes {
-  HEART: number;
-  WISDOM: number;
-  HEALTH: number;
-  STRENGTH: number;
-  AGILITY: number;
-  INTELLIGENCE: number;
-  CHARISMA: number;
-}
+type AttrName =
+  | "HEART"
+  | "WISDOM"
+  | "HEALTH"
+  | "STRENGTH"
+  | "AGILITY"
+  | "INTELLIGENCE"
+  | "CHARISMA";
 
 interface ClassStepData {
-  attributes: Attributes;
+  attributes: Record<string, number>;
   skill: string;
   skillLevel: number;
 }
@@ -23,7 +22,7 @@ interface ClassStepProps {
   onBack: () => void;
 }
 
-const ATTR_NAMES: (keyof Attributes)[] = [
+const ATTR_NAMES: (AttrName)[] = [
   "HEART",
   "WISDOM",
   "HEALTH",
@@ -41,7 +40,7 @@ const DEFAULT_ATTR = 1;
 
 interface ClassPreset {
   label: string;
-  attributes: Attributes;
+  attributes: Record<string, number>;
   skill: string;
   skillLevel: number;
 }
@@ -49,43 +48,91 @@ interface ClassPreset {
 const PRESETS: ClassPreset[] = [
   {
     label: "Activist",
-    attributes: { HEART: 8, WISDOM: 2, HEALTH: 5, STRENGTH: 4, AGILITY: 5, INTELLIGENCE: 6, CHARISMA: 10 },
+    attributes: {
+      HEART: 8,
+      WISDOM: 2,
+      HEALTH: 5,
+      STRENGTH: 4,
+      AGILITY: 5,
+      INTELLIGENCE: 6,
+      CHARISMA: 10,
+    },
     skill: "PERSUASION",
     skillLevel: 4,
   },
   {
     label: "Politician",
-    attributes: { HEART: 4, WISDOM: 6, HEALTH: 4, STRENGTH: 3, AGILITY: 3, INTELLIGENCE: 8, CHARISMA: 12 },
+    attributes: {
+      HEART: 4,
+      WISDOM: 6,
+      HEALTH: 4,
+      STRENGTH: 3,
+      AGILITY: 3,
+      INTELLIGENCE: 8,
+      CHARISMA: 12,
+    },
     skill: "LAW",
     skillLevel: 4,
   },
   {
     label: "Gang Member",
-    attributes: { HEART: 6, WISDOM: 3, HEALTH: 7, STRENGTH: 8, AGILITY: 7, INTELLIGENCE: 4, CHARISMA: 5 },
+    attributes: {
+      HEART: 6,
+      WISDOM: 3,
+      HEALTH: 7,
+      STRENGTH: 8,
+      AGILITY: 7,
+      INTELLIGENCE: 4,
+      CHARISMA: 5,
+    },
     skill: "STREET_SENSE",
     skillLevel: 4,
   },
   {
     label: "Student",
-    attributes: { HEART: 7, WISDOM: 3, HEALTH: 4, STRENGTH: 3, AGILITY: 4, INTELLIGENCE: 10, CHARISMA: 9 },
+    attributes: {
+      HEART: 7,
+      WISDOM: 3,
+      HEALTH: 4,
+      STRENGTH: 3,
+      AGILITY: 4,
+      INTELLIGENCE: 10,
+      CHARISMA: 9,
+    },
     skill: "WRITING",
     skillLevel: 4,
   },
   {
     label: "Musician",
-    attributes: { HEART: 8, WISDOM: 2, HEALTH: 4, STRENGTH: 3, AGILITY: 5, INTELLIGENCE: 5, CHARISMA: 13 },
+    attributes: {
+      HEART: 8,
+      WISDOM: 2,
+      HEALTH: 4,
+      STRENGTH: 3,
+      AGILITY: 5,
+      INTELLIGENCE: 5,
+      CHARISMA: 13,
+    },
     skill: "MUSIC",
     skillLevel: 6,
   },
   {
     label: "Hacker",
-    attributes: { HEART: 5, WISDOM: 4, HEALTH: 4, STRENGTH: 3, AGILITY: 4, INTELLIGENCE: 12, CHARISMA: 8 },
+    attributes: {
+      HEART: 5,
+      WISDOM: 4,
+      HEALTH: 4,
+      STRENGTH: 3,
+      AGILITY: 4,
+      INTELLIGENCE: 12,
+      CHARISMA: 8,
+    },
     skill: "COMPUTERS",
     skillLevel: 6,
   },
 ];
 
-function makeDefaultAttrs(): Attributes {
+function makeDefaultAttrs(): Record<string, number> {
   return {
     HEART: DEFAULT_ATTR,
     WISDOM: DEFAULT_ATTR,
@@ -99,20 +146,24 @@ function makeDefaultAttrs(): Attributes {
 
 export function ClassStep({ onNext, onBack }: ClassStepProps) {
   const [customMode, setCustomMode] = useState(false);
-  const [attrs, setAttrs] = useState<Attributes>(makeDefaultAttrs);
+  const [attrs, setAttrs] = useState<Record<string, number>>(makeDefaultAttrs);
 
   const spent = ATTR_NAMES.reduce((sum, k) => sum + attrs[k], 0);
   const remaining = TOTAL_POINTS - spent;
 
   function handlePreset(preset: ClassPreset) {
-    onNext({ attributes: preset.attributes, skill: preset.skill, skillLevel: preset.skillLevel });
+    onNext({
+      attributes: preset.attributes,
+      skill: preset.skill,
+      skillLevel: preset.skillLevel,
+    });
   }
 
   function handleCustom() {
     setCustomMode(true);
   }
 
-  function increment(attr: keyof Attributes) {
+  function increment(attr: AttrName) {
     setAttrs((prev) => {
       if (prev[attr] >= MAX_ATTR) return prev;
       if (remaining <= 0) return prev;
@@ -120,7 +171,7 @@ export function ClassStep({ onNext, onBack }: ClassStepProps) {
     });
   }
 
-  function decrement(attr: keyof Attributes) {
+  function decrement(attr: AttrName) {
     setAttrs((prev) => {
       if (prev[attr] <= MIN_ATTR) return prev;
       return { ...prev, [attr]: prev[attr] - 1 };
@@ -141,7 +192,9 @@ export function ClassStep({ onNext, onBack }: ClassStepProps) {
         <div className="flex flex-col gap-3">
           {ATTR_NAMES.map((attr) => (
             <div key={attr} className="flex items-center gap-4">
-              <span className="text-green-400 font-mono w-16">{attr.charAt(0) + attr.slice(1).toLowerCase()}</span>
+              <span className="text-green-400 font-mono w-16">
+                {attr.charAt(0) + attr.slice(1).toLowerCase()}
+              </span>
               <button
                 type="button"
                 data-testid={`attr-${attr}-minus`}
@@ -151,7 +204,10 @@ export function ClassStep({ onNext, onBack }: ClassStepProps) {
               >
                 -
               </button>
-              <span data-testid={`attr-${attr}-value`} className="text-white font-mono w-4 text-center">
+              <span
+                data-testid={`attr-${attr}-value`}
+                className="text-white font-mono w-4 text-center"
+              >
                 {attrs[attr]}
               </span>
               <button

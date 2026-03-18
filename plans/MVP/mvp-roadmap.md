@@ -14,7 +14,7 @@
 |----|-----------|--------|------------|--------------|
 | P1 | Project Foundation & Engine Core | DONE | HIGH | — |
 | P2 | Data Layer & JSON Definitions | DONE | HIGH | P1 |
-| P3 | Character Creation (Founder Questions) | TODO | MEDIUM | P1, P2 |
+| P3 | Character Creation (Founder Questions) | DONE | MEDIUM | P1, P2 |
 | P4 | Base Mode UI (Main Hub) | TODO | HIGH | P1, P2, P3 |
 | P5 | Site Mode & Tile Map (Phaser) | TODO | VERY HIGH | P1, P2, P4 |
 | P6 | Basic Combat System | TODO | HIGH | P5 |
@@ -298,3 +298,18 @@ P1 (Foundation)
 - Plan counts were off by 1 vs actual XML (comments in XML counted as entries by grep)
 - Interface updates: added CrimeDef, extended AttackDef/LawDef/OrganDef/BodyPartDef/SpeciesDef/ArmorDef, changed CreatureInfo.flags to Set<string>, added NO_DESTROY to OrganFlag
 - Next: P3 Character Creation (Founder Questions)
+
+### 2026-03-19 — P3 Character Creation Complete
+- 12 tasks completed, 198 tests passing across 26 test files (42 new tests)
+- Implemented: CreatureOverrides extension (attributes/skills/gender/juice), founderFactory with initializeGame(), TitleScreen, 5-step wizard (Name/Gender/Class/Difficulty/Slogan), FounderQuestions container, GameShell screen router, /game page
+- Character class presets: Activist, Politician, Gang Member, Student, Musician, Hacker (all sum to 40 attribute points)
+- Custom mode: point-buy with min 1 / max 15 per attribute, 40 total
+- Uses FOUNDER creature definition (empty attrs/skills, typeName "Revolutionary")
+- Game initialization: WorldFactory + CreatureFactory + Liberal component + starting squad + $200
+- React Testing Library added with vitest jsdom setup; vitest config updated for .tsx test files
+- Next.js 16 quirk: `ssr: false` requires Client Component — game page uses `"use client"` + `next/dynamic`
+- Build fix: excluded LCS_Unity/ from tsconfig, added `as unknown` cast for JSON data imports
+- Build fix: ClassStep used strict `Attributes` interface incompatible with `Record<string, number>` — replaced with `AttrName` union + Record
+- Screen routing: local React state in GameShell (not Zustand) — simpler, avoids SSR hydration issues
+- GenderStep test fix: `/male/i` regex matches "Female" substring — used `/^male$/i` exact match
+- Next: P4 Base Mode UI (Main Hub)
