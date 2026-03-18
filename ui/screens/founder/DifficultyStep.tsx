@@ -21,7 +21,8 @@ const DIFFICULTY_OPTIONS = [
   {
     label: "No CCS",
     flag: GameFlag.NO_CCS,
-    description: "Play without the Conservative Crime Squad as a rival faction.",
+    description:
+      "Play without the Conservative Crime Squad as a rival faction.",
   },
 ];
 

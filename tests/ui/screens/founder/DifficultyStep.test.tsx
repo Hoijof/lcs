@@ -7,7 +7,9 @@ describe("DifficultyStep", () => {
   it("should render three difficulty options", () => {
     render(<DifficultyStep onNext={() => {}} onBack={() => {}} />);
     expect(screen.getByRole("button", { name: /normal/i })).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: /nightmare/i })).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: /nightmare/i }),
+    ).toBeInTheDocument();
     expect(screen.getByRole("button", { name: /no ccs/i })).toBeInTheDocument();
   });
 

@@ -94,3 +94,4 @@ This process is heavily optimized for collaboration with AI agents and Large Lan
     - Once a milestone is complete, add a summary of what was done to the Phase Roadmap's **Memory Log**.
     - Close the current chat session entirely.
     - Start a fresh session, feeding the AI *only* the updated Phase Roadmap and the next Design Document/Implementation Plan. This guarantees a clean, focused context window for the next task.
+- **Be explicit** Ask the user for library usage, icon usage, desing style / references and materialize that in your AGENTS.md or CLAUDE.md files.

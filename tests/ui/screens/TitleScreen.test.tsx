@@ -10,7 +10,9 @@ describe("TitleScreen", () => {
 
   it("should have New Game button", () => {
     render(<TitleScreen onNewGame={() => {}} />);
-    expect(screen.getByRole("button", { name: /new game/i })).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: /new game/i }),
+    ).toBeInTheDocument();
   });
 
   it("should call onNewGame when button clicked", () => {

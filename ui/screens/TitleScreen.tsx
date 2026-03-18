@@ -10,9 +10,7 @@ export function TitleScreen({ onNewGame }: TitleScreenProps) {
       <h1 className="text-4xl font-bold mb-2 text-white">
         Liberal Crime Squad
       </h1>
-      <p className="text-sm mb-12 text-green-600">
-        A Political Strategy Game
-      </p>
+      <p className="text-sm mb-12 text-green-600">A Political Strategy Game</p>
       <div className="flex flex-col gap-4">
         <button
           type="button"

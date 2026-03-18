@@ -12,8 +12,12 @@ describe("NameStep", () => {
   it("should call onNext with names when submitted", () => {
     const onNext = vi.fn();
     render(<NameStep onNext={onNext} onBack={() => {}} />);
-    fireEvent.change(screen.getByLabelText(/first name/i), { target: { value: "Max" } });
-    fireEvent.change(screen.getByLabelText(/last name/i), { target: { value: "Power" } });
+    fireEvent.change(screen.getByLabelText(/first name/i), {
+      target: { value: "Max" },
+    });
+    fireEvent.change(screen.getByLabelText(/last name/i), {
+      target: { value: "Power" },
+    });
     fireEvent.click(screen.getByRole("button", { name: /next/i }));
     expect(onNext).toHaveBeenCalledWith({ givenName: "Max", surname: "Power" });
   });
@@ -26,7 +30,13 @@ describe("NameStep", () => {
   });
 
   it("should pre-fill with initial values if provided", () => {
-    render(<NameStep onNext={() => {}} onBack={() => {}} initial={{ givenName: "Max", surname: "Power" }} />);
+    render(
+      <NameStep
+        onNext={() => {}}
+        onBack={() => {}}
+        initial={{ givenName: "Max", surname: "Power" }}
+      />,
+    );
     expect(screen.getByLabelText(/first name/i)).toHaveValue("Max");
     expect(screen.getByLabelText(/last name/i)).toHaveValue("Power");
   });

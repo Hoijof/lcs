@@ -6,7 +6,12 @@ import {
 import { EntityRegistry } from "@/engine/ecs/entity";
 import { GameRNG } from "@/engine/core/random";
 import { GameFlag } from "@/engine/types/enums";
-import type { CreatureInfo, Liberal, LCSState, Squad } from "@/engine/types/interfaces";
+import type {
+  CreatureInfo,
+  Liberal,
+  LCSState,
+  Squad,
+} from "@/engine/types/interfaces";
 
 describe("initializeGame", () => {
   let config: FounderConfig;
@@ -17,8 +22,13 @@ describe("initializeGame", () => {
       surname: "Power",
       gender: "MALE",
       classAttributes: {
-        HEART: 8, WISDOM: 2, HEALTH: 5, STRENGTH: 4,
-        AGILITY: 5, INTELLIGENCE: 6, CHARISMA: 10,
+        HEART: 8,
+        WISDOM: 2,
+        HEALTH: 5,
+        STRENGTH: 4,
+        AGILITY: 5,
+        INTELLIGENCE: 6,
+        CHARISMA: 10,
       },
       classSkill: "PERSUASION",
       classSkillLevel: 4,

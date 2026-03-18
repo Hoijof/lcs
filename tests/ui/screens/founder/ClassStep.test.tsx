@@ -5,11 +5,21 @@ import { ClassStep } from "@/ui/screens/founder/ClassStep";
 describe("ClassStep", () => {
   it("should render all class preset buttons", () => {
     render(<ClassStep onNext={() => {}} onBack={() => {}} />);
-    expect(screen.getByRole("button", { name: /activist/i })).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: /politician/i })).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: /gang member/i })).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: /student/i })).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: /musician/i })).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: /activist/i }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: /politician/i }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: /gang member/i }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: /student/i }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: /musician/i }),
+    ).toBeInTheDocument();
     expect(screen.getByRole("button", { name: /hacker/i })).toBeInTheDocument();
     expect(screen.getByRole("button", { name: /custom/i })).toBeInTheDocument();
   });
@@ -19,7 +29,15 @@ describe("ClassStep", () => {
     render(<ClassStep onNext={onNext} onBack={() => {}} />);
     fireEvent.click(screen.getByRole("button", { name: /activist/i }));
     expect(onNext).toHaveBeenCalledWith({
-      attributes: { HEART: 8, WISDOM: 2, HEALTH: 5, STRENGTH: 4, AGILITY: 5, INTELLIGENCE: 6, CHARISMA: 10 },
+      attributes: {
+        HEART: 8,
+        WISDOM: 2,
+        HEALTH: 5,
+        STRENGTH: 4,
+        AGILITY: 5,
+        INTELLIGENCE: 6,
+        CHARISMA: 10,
+      },
       skill: "PERSUASION",
       skillLevel: 4,
     });

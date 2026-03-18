@@ -2,7 +2,10 @@
 
 import { useState } from "react";
 import { TitleScreen } from "@/ui/screens/TitleScreen";
-import { FounderQuestions, type FounderData } from "@/ui/screens/FounderQuestions";
+import {
+  FounderQuestions,
+  type FounderData,
+} from "@/ui/screens/FounderQuestions";
 import { initializeGame } from "@/engine/factories/founderFactory";
 import { resetGameStore } from "@/lib/store";
 
@@ -31,7 +34,12 @@ export function GameShell() {
   }
 
   if (currentScreen === "founder") {
-    return <FounderQuestions onComplete={handleFounderComplete} onCancel={handleCancel} />;
+    return (
+      <FounderQuestions
+        onComplete={handleFounderComplete}
+        onCancel={handleCancel}
+      />
+    );
   }
 
   // Base mode stub — replaced in P4

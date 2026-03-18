@@ -14,8 +14,12 @@ describe("FounderQuestions", () => {
     render(<FounderQuestions onComplete={onComplete} onCancel={() => {}} />);
 
     // Step 1: Name
-    fireEvent.change(screen.getByLabelText(/first name/i), { target: { value: "Max" } });
-    fireEvent.change(screen.getByLabelText(/last name/i), { target: { value: "Power" } });
+    fireEvent.change(screen.getByLabelText(/first name/i), {
+      target: { value: "Max" },
+    });
+    fireEvent.change(screen.getByLabelText(/last name/i), {
+      target: { value: "Power" },
+    });
     fireEvent.click(screen.getByRole("button", { name: /next/i }));
 
     // Step 2: Gender — use exact match to avoid Male/Female conflict
@@ -36,8 +40,13 @@ describe("FounderQuestions", () => {
       surname: "Power",
       gender: "MALE",
       classAttributes: {
-        HEART: 8, WISDOM: 2, HEALTH: 5, STRENGTH: 4,
-        AGILITY: 5, INTELLIGENCE: 6, CHARISMA: 10,
+        HEART: 8,
+        WISDOM: 2,
+        HEALTH: 5,
+        STRENGTH: 4,
+        AGILITY: 5,
+        INTELLIGENCE: 6,
+        CHARISMA: 10,
       },
       classSkill: "PERSUASION",
       classSkillLevel: 4,
@@ -49,7 +58,9 @@ describe("FounderQuestions", () => {
   it("should go back from gender to name with preserved data", () => {
     render(<FounderQuestions onComplete={() => {}} onCancel={() => {}} />);
 
-    fireEvent.change(screen.getByLabelText(/first name/i), { target: { value: "Max" } });
+    fireEvent.change(screen.getByLabelText(/first name/i), {
+      target: { value: "Max" },
+    });
     fireEvent.click(screen.getByRole("button", { name: /next/i }));
 
     // Now on gender step — go back

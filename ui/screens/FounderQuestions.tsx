@@ -28,7 +28,10 @@ type Step = "name" | "gender" | "class" | "difficulty" | "slogan";
 
 const STEP_ORDER: Step[] = ["name", "gender", "class", "difficulty", "slogan"];
 
-export function FounderQuestions({ onComplete, onCancel }: FounderQuestionsProps) {
+export function FounderQuestions({
+  onComplete,
+  onCancel,
+}: FounderQuestionsProps) {
   const [stepIndex, setStepIndex] = useState(0);
   const [data, setData] = useState<Partial<FounderData>>({});
 
@@ -63,7 +66,11 @@ export function FounderQuestions({ onComplete, onCancel }: FounderQuestionsProps
           <NameStep
             onNext={(d) => advance(d)}
             onBack={goBack}
-            initial={data.givenName ? { givenName: data.givenName, surname: data.surname ?? "" } : undefined}
+            initial={
+              data.givenName
+                ? { givenName: data.givenName, surname: data.surname ?? "" }
+                : undefined
+            }
           />
         )}
         {currentStep === "gender" && (
@@ -71,7 +78,13 @@ export function FounderQuestions({ onComplete, onCancel }: FounderQuestionsProps
         )}
         {currentStep === "class" && (
           <ClassStep
-            onNext={(d) => advance({ classAttributes: d.attributes, classSkill: d.skill, classSkillLevel: d.skillLevel })}
+            onNext={(d) =>
+              advance({
+                classAttributes: d.attributes,
+                classSkill: d.skill,
+                classSkillLevel: d.skillLevel,
+              })
+            }
             onBack={goBack}
           />
         )}

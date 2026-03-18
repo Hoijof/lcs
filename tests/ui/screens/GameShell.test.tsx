@@ -6,7 +6,9 @@ describe("GameShell", () => {
   it("should start on title screen", () => {
     render(<GameShell />);
     expect(screen.getByText("Liberal Crime Squad")).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: /new game/i })).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: /new game/i }),
+    ).toBeInTheDocument();
   });
 
   it("should navigate to founder questions on New Game", () => {
@@ -27,8 +29,12 @@ describe("GameShell", () => {
     fireEvent.click(screen.getByRole("button", { name: /new game/i }));
 
     // Complete wizard
-    fireEvent.change(screen.getByLabelText(/first name/i), { target: { value: "Max" } });
-    fireEvent.change(screen.getByLabelText(/last name/i), { target: { value: "Power" } });
+    fireEvent.change(screen.getByLabelText(/first name/i), {
+      target: { value: "Max" },
+    });
+    fireEvent.change(screen.getByLabelText(/last name/i), {
+      target: { value: "Power" },
+    });
     fireEvent.click(screen.getByRole("button", { name: /next/i }));
     fireEvent.click(screen.getByRole("button", { name: /^male$/i }));
     fireEvent.click(screen.getByRole("button", { name: /activist/i }));

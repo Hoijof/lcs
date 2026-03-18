@@ -6,8 +6,12 @@ describe("GenderStep", () => {
   it("should render three gender options", () => {
     render(<GenderStep onNext={() => {}} onBack={() => {}} />);
     expect(screen.getByRole("button", { name: /^male$/i })).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: /^female$/i })).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: /non-binary/i })).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: /^female$/i }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: /non-binary/i }),
+    ).toBeInTheDocument();
   });
 
   it("should call onNext with selected gender", () => {

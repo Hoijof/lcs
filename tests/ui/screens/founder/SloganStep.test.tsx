@@ -11,7 +11,9 @@ describe("SloganStep", () => {
   it("should call onNext with slogan when submitted", () => {
     const onNext = vi.fn();
     render(<SloganStep onNext={onNext} onBack={() => {}} />);
-    fireEvent.change(screen.getByLabelText(/slogan/i), { target: { value: "Power to the people!" } });
+    fireEvent.change(screen.getByLabelText(/slogan/i), {
+      target: { value: "Power to the people!" },
+    });
     fireEvent.click(screen.getByRole("button", { name: /start game/i }));
     expect(onNext).toHaveBeenCalledWith({ slogan: "Power to the people!" });
   });
@@ -19,7 +21,9 @@ describe("SloganStep", () => {
   it("should use default slogan if empty", () => {
     const onNext = vi.fn();
     render(<SloganStep onNext={onNext} onBack={() => {}} />);
-    fireEvent.change(screen.getByLabelText(/slogan/i), { target: { value: "" } });
+    fireEvent.change(screen.getByLabelText(/slogan/i), {
+      target: { value: "" },
+    });
     fireEvent.click(screen.getByRole("button", { name: /start game/i }));
     expect(onNext).toHaveBeenCalledWith({ slogan: "We need a slogan!" });
   });
