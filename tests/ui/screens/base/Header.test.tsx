@@ -3,7 +3,11 @@ import { render, screen } from "@testing-library/react";
 import { Header } from "@/ui/screens/base/Header";
 
 describe("Header", () => {
-  const props = { slogan: "We need a slogan!", money: 200, dateString: "January 1, 2017" };
+  const props = {
+    slogan: "We need a slogan!",
+    money: 200,
+    dateString: "January 1, 2017",
+  };
 
   it("should display organization name", () => {
     render(<Header {...props} />);

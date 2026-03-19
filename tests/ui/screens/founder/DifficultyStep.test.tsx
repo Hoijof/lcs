@@ -4,33 +4,45 @@ import { DifficultyStep } from "@/ui/screens/founder/DifficultyStep";
 import { GameFlag } from "@/engine/types/enums";
 
 describe("DifficultyStep", () => {
-  it("should render three difficulty options", () => {
+  it("should render difficulty options with checkboxes", () => {
     render(<DifficultyStep onNext={() => {}} onBack={() => {}} />);
-    expect(screen.getByRole("button", { name: /normal/i })).toBeInTheDocument();
-    expect(
-      screen.getByRole("button", { name: /nightmare/i }),
-    ).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: /no ccs/i })).toBeInTheDocument();
+    expect(screen.getByText(/advanced gameplay options/i)).toBeInTheDocument();
+    expect(screen.getByText(/classic mode/i)).toBeInTheDocument();
+    expect(screen.getByText(/nightmare mode/i)).toBeInTheDocument();
+    expect(screen.getByText(/marathon mode/i)).toBeInTheDocument();
   });
 
-  it("should call onNext with NORMAL flag", () => {
+  it("should toggle checkbox on click", () => {
+    render(<DifficultyStep onNext={() => {}} onBack={() => {}} />);
+    const classicOption = screen
+      .getByText(/classic mode/i)
+      .closest(".answer-option")!;
+    expect(classicOption.textContent).toContain("[ ]");
+    fireEvent.click(classicOption);
+    expect(classicOption.textContent).toContain("[X]");
+    fireEvent.click(classicOption);
+    expect(classicOption.textContent).toContain("[ ]");
+  });
+
+  it("should call onNext with NORMAL flag by default on any key", () => {
     const onNext = vi.fn();
     render(<DifficultyStep onNext={onNext} onBack={() => {}} />);
-    fireEvent.click(screen.getByRole("button", { name: /normal/i }));
+    fireEvent.keyDown(document, { key: "Enter" });
     expect(onNext).toHaveBeenCalledWith({ difficulty: GameFlag.NORMAL });
   });
 
-  it("should call onNext with NIGHTMARE flag", () => {
+  it("should call onNext with NIGHTMARE when nightmare checked", () => {
     const onNext = vi.fn();
     render(<DifficultyStep onNext={onNext} onBack={() => {}} />);
-    fireEvent.click(screen.getByRole("button", { name: /nightmare/i }));
+    fireEvent.keyDown(document, { key: "c" }); // Toggle nightmare
+    fireEvent.keyDown(document, { key: "Enter" });
     expect(onNext).toHaveBeenCalledWith({ difficulty: GameFlag.NIGHTMARE });
   });
 
-  it("should call onBack when back button clicked", () => {
+  it("should call onBack when Escape pressed", () => {
     const onBack = vi.fn();
     render(<DifficultyStep onNext={() => {}} onBack={onBack} />);
-    fireEvent.click(screen.getByRole("button", { name: /back/i }));
+    fireEvent.keyDown(document, { key: "Escape" });
     expect(onBack).toHaveBeenCalledOnce();
   });
 });

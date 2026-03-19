@@ -1,32 +1,51 @@
 "use client";
 
+import { useEffect } from "react";
+
 interface TitleScreenProps {
   onNewGame: () => void;
 }
 
 export function TitleScreen({ onNewGame }: TitleScreenProps) {
+  useEffect(() => {
+    function handleKeyDown(e: KeyboardEvent) {
+      if (e.key === "Escape") {
+        return;
+      }
+      onNewGame();
+    }
+    document.addEventListener("keydown", handleKeyDown);
+    return () => document.removeEventListener("keydown", handleKeyDown);
+  }, [onNewGame]);
+
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-black text-green-400 font-mono">
-      <h1 className="text-4xl font-bold mb-2 text-white">
-        Liberal Crime Squad
-      </h1>
-      <p className="text-sm mb-12 text-green-600">A Political Strategy Game</p>
-      <div className="flex flex-col gap-4">
-        <button
-          type="button"
-          onClick={onNewGame}
-          className="px-8 py-3 border border-green-400 text-green-400 hover:bg-green-400 hover:text-black transition-colors font-mono text-lg"
-        >
-          New Game
-        </button>
-        <button
-          type="button"
-          disabled
-          className="px-8 py-3 border border-gray-700 text-gray-700 font-mono text-lg cursor-not-allowed"
-        >
-          Load Game
-        </button>
+    <div
+      className="game-screen"
+      style={{ cursor: "pointer" }}
+      onClick={onNewGame}
+    >
+      <br />
+      <div>Liberal Crime Squad</div>
+      <div>Inspired by the 1983 version of Oubliette</div>
+      <br />
+      <br />
+      <br />
+      <br />
+      <br />
+      <div>v3.9 Copyright (C) 2002-4, Tarn Adams</div>
+      <div>A Bay 12 Games Production</div>
+      <div>www.bay12games.com</div>
+      <br />
+      <div>v4.07.0 Maintained by the Open Source Community</div>
+      <div>sourceforge.net/projects/lcsgame</div>
+      <br />
+      <div>Web Remake - Liberal Crime Squad</div>
+      <br />
+      <div>
+        Press ESC now to quit. Quitting later causes your progress to be saved.
       </div>
+      <br />
+      <div>Press any other key to pursue your Liberal Agenda!</div>
     </div>
   );
 }

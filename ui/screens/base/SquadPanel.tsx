@@ -25,7 +25,11 @@ interface SquadPanelProps {
   onMemberClick: (guid: number) => void;
 }
 
-export function SquadPanel({ squadName, members, onMemberClick }: SquadPanelProps) {
+export function SquadPanel({
+  squadName,
+  members,
+  onMemberClick,
+}: SquadPanelProps) {
   return (
     <div className="flex flex-col gap-2 border border-green-400 p-3 font-mono">
       <h2 className="text-green-400 font-bold">{squadName}</h2>
@@ -37,7 +41,9 @@ export function SquadPanel({ squadName, members, onMemberClick }: SquadPanelProp
             onClick={() => onMemberClick(member.guid)}
           >
             <span className="text-white">{member.name}</span>
-            <span className="text-green-400 text-sm">{getActivityLabel(member.activity)}</span>
+            <span className="text-green-400 text-sm">
+              {getActivityLabel(member.activity)}
+            </span>
           </li>
         ))}
       </ul>

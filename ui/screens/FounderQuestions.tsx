@@ -57,44 +57,39 @@ export function FounderQuestions({
   }
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-black text-green-400 font-mono">
-      <div className="w-full max-w-lg px-6">
-        <p className="text-xs text-gray-600 mb-6">
-          Step {stepIndex + 1} of {STEP_ORDER.length}
-        </p>
-        {currentStep === "name" && (
-          <NameStep
-            onNext={(d) => advance(d)}
-            onBack={goBack}
-            initial={
-              data.givenName
-                ? { givenName: data.givenName, surname: data.surname ?? "" }
-                : undefined
-            }
-          />
-        )}
-        {currentStep === "gender" && (
-          <GenderStep onNext={(d) => advance(d)} onBack={goBack} />
-        )}
-        {currentStep === "class" && (
-          <ClassStep
-            onNext={(d) =>
-              advance({
-                classAttributes: d.attributes,
-                classSkill: d.skill,
-                classSkillLevel: d.skillLevel,
-              })
-            }
-            onBack={goBack}
-          />
-        )}
-        {currentStep === "difficulty" && (
-          <DifficultyStep onNext={(d) => advance(d)} onBack={goBack} />
-        )}
-        {currentStep === "slogan" && (
-          <SloganStep onNext={(d) => advance(d)} onBack={goBack} />
-        )}
-      </div>
+    <div className="game-screen" style={{ textAlign: "left" }}>
+      {currentStep === "name" && (
+        <NameStep
+          onNext={(d) => advance(d)}
+          onBack={goBack}
+          initial={
+            data.givenName
+              ? { givenName: data.givenName, surname: data.surname ?? "" }
+              : undefined
+          }
+        />
+      )}
+      {currentStep === "gender" && (
+        <GenderStep onNext={(d) => advance(d)} onBack={goBack} />
+      )}
+      {currentStep === "class" && (
+        <ClassStep
+          onNext={(d) =>
+            advance({
+              classAttributes: d.attributes,
+              classSkill: d.skill,
+              classSkillLevel: d.skillLevel,
+            })
+          }
+          onBack={goBack}
+        />
+      )}
+      {currentStep === "difficulty" && (
+        <DifficultyStep onNext={(d) => advance(d)} onBack={goBack} />
+      )}
+      {currentStep === "slogan" && (
+        <SloganStep onNext={(d) => advance(d)} onBack={goBack} />
+      )}
     </div>
   );
 }

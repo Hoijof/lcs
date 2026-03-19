@@ -11,10 +11,23 @@ let testStore: ReturnType<typeof createGameStore>;
 function setupTestStore() {
   testStore = createGameStore(42);
   const result = initializeGame({
-    givenName: "Max", surname: "Power", gender: "MALE",
-    classAttributes: { HEART: 8, WISDOM: 2, HEALTH: 5, STRENGTH: 4, AGILITY: 5, INTELLIGENCE: 6, CHARISMA: 10 },
-    classSkill: "PERSUASION", classSkillLevel: 4,
-    difficulty: GameFlag.NORMAL, slogan: "Test slogan", seed: 42,
+    givenName: "Max",
+    surname: "Power",
+    gender: "MALE",
+    classAttributes: {
+      HEART: 8,
+      WISDOM: 2,
+      HEALTH: 5,
+      STRENGTH: 4,
+      AGILITY: 5,
+      INTELLIGENCE: 6,
+      CHARISMA: 10,
+    },
+    classSkill: "PERSUASION",
+    classSkillLevel: 4,
+    difficulty: GameFlag.NORMAL,
+    slogan: "Test slogan",
+    seed: 42,
   });
   testStore.getState().initGame(result);
   vi.spyOn(storeModule, "getGameStore").mockReturnValue(testStore);

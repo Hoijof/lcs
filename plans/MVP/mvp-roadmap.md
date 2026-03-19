@@ -15,7 +15,7 @@
 | P1 | Project Foundation & Engine Core | DONE | HIGH | — |
 | P2 | Data Layer & JSON Definitions | DONE | HIGH | P1 |
 | P3 | Character Creation (Founder Questions) | DONE | MEDIUM | P1, P2 |
-| P4 | Base Mode UI (Main Hub) | TODO | HIGH | P1, P2, P3 |
+| P4 | Base Mode UI (Main Hub) | DONE | HIGH | P1, P2, P3 |
 | P5 | Site Mode & Tile Map (Phaser) | TODO | VERY HIGH | P1, P2, P4 |
 | P6 | Basic Combat System | TODO | HIGH | P5 |
 | P7 | Day Cycle & Activity Processing | TODO | HIGH | P4 |
@@ -313,3 +313,16 @@ P1 (Foundation)
 - Screen routing: local React state in GameShell (not Zustand) — simpler, avoids SSR hydration issues
 - GenderStep test fix: `/male/i` regex matches "Female" substring — used `/^male$/i` exact match
 - Next: P4 Base Mode UI (Main Hub)
+
+### 2026-03-19 — P4 Base Mode UI Complete
+- 10 tasks completed, 237 tests passing across 34 test files (39 new tests)
+- Implemented: store extension (initGame, setMemberActivity, tick counter), game selectors (7 selectors), BaseMode container, Header, SquadPanel, MenuBar, StatusBar, ActivityModal, MenuOption, GameShell store integration
+- Key architecture: `tick` counter in Zustand solves reactivity with mutable ECS components — any ECS mutation increments tick via store action, selectors re-evaluate
+- Store holds GUIDs (worldGuid, founderGuid) not entity refs — selectors use registry.getByGuid() to access entities
+- `initGame(result)` bridges P3's founderFactory output into the Zustand store (replaces registry, rng, sets GUIDs)
+- Selector memoization: selectSquadMembers uses tick-keyed cache to prevent infinite re-render loops from object reference changes
+- Store spy fix: lib/store.ts uses self-import pattern so vi.spyOn can intercept getGameStore() calls from useGameStore
+- MVP activities: NONE (Lay Low), COMMUNITY_SERVICE, DONATIONS — assignment via modal, effects deferred to P7
+- Keyboard handler: W (wait/advance day), A (activate/assign activity), T (travel stub)
+- Stub buttons: Equipment, Base Mgmt, Agenda, Save — show "coming soon" in status bar
+- Next: P5 Site Mode & Tile Map (Phaser)

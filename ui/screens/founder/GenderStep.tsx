@@ -1,39 +1,67 @@
 "use client";
 
+import { useState, useEffect, useCallback } from "react";
+
 interface GenderStepProps {
   onNext: (data: { gender: string }) => void;
   onBack: () => void;
 }
 
 const GENDERS = [
-  { label: "Male", value: "MALE" },
-  { label: "Female", value: "FEMALE" },
-  { label: "Non-binary", value: "NEUTRAL" },
+  { label: "Male", value: "MALE", color: "#41fafa" },
+  { label: "Female", value: "FEMALE", color: "magenta" },
+  { label: "It's Complicated", value: "NEUTRAL", color: "yellow" },
 ] as const;
 
 export function GenderStep({ onNext, onBack }: GenderStepProps) {
+  const [genderIndex, setGenderIndex] = useState(0);
+
+  const cycleGender = useCallback(() => {
+    setGenderIndex((i) => (i + 1) % GENDERS.length);
+  }, []);
+
+  const handleSubmit = useCallback(() => {
+    onNext({ gender: GENDERS[genderIndex].value });
+  }, [genderIndex, onNext]);
+
+  useEffect(() => {
+    function handleKeyDown(e: KeyboardEvent) {
+      switch (e.key.toLowerCase()) {
+        case "c":
+          cycleGender();
+          break;
+        case "escape":
+          onBack();
+          break;
+        default:
+          handleSubmit();
+          break;
+      }
+    }
+    document.addEventListener("keydown", handleKeyDown);
+    return () => document.removeEventListener("keydown", handleKeyDown);
+  }, [cycleGender, handleSubmit, onBack]);
+
+  const current = GENDERS[genderIndex];
+
   return (
-    <div className="flex flex-col gap-6">
-      <h2 className="text-xl text-white">What is your gender?</h2>
-      <div className="flex flex-col gap-3">
-        {GENDERS.map(({ label, value }) => (
-          <button
-            key={value}
-            type="button"
-            onClick={() => onNext({ gender: value })}
-            className="px-6 py-3 border border-green-400 text-green-400 hover:bg-green-400 hover:text-black transition-colors font-mono text-left"
-          >
-            {label}
-          </button>
-        ))}
+    <div>
+      <div style={{ textAlign: "center", marginBottom: "16px" }}>
+        The Founder of the Liberal Crime Squad
       </div>
-      <button
-        type="button"
-        onClick={onBack}
-        className="px-6 py-2 border border-gray-600 text-gray-400 hover:text-white hover:border-white transition-colors font-mono self-start"
-      >
-        Back
-      </button>
+      <br />
+      <div className="answer-option" onClick={cycleGender}>
+        {"SEX: "}
+        <span style={{ color: current.color }}>{current.label}</span>
+        <span className="option-gray">
+          (Press C to change your sex at birth)
+        </span>
+      </div>
+      <br />
+      <br />
+      <div style={{ textAlign: "center", color: "gray" }}>
+        Press any other key to continue...
+      </div>
     </div>
   );
 }

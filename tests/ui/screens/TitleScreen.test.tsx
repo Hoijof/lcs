@@ -8,17 +8,33 @@ describe("TitleScreen", () => {
     expect(screen.getByText("Liberal Crime Squad")).toBeInTheDocument();
   });
 
-  it("should have New Game button", () => {
+  it("should display press any key prompt", () => {
     render(<TitleScreen onNewGame={() => {}} />);
     expect(
-      screen.getByRole("button", { name: /new game/i }),
+      screen.getByText(/press any other key to pursue your liberal agenda/i),
     ).toBeInTheDocument();
   });
 
-  it("should call onNewGame when button clicked", () => {
+  it("should call onNewGame when clicked", () => {
     const onNewGame = vi.fn();
     render(<TitleScreen onNewGame={onNewGame} />);
-    fireEvent.click(screen.getByRole("button", { name: /new game/i }));
+    fireEvent.click(
+      screen.getByText("Liberal Crime Squad").closest(".game-screen")!,
+    );
     expect(onNewGame).toHaveBeenCalledOnce();
+  });
+
+  it("should call onNewGame on keypress", () => {
+    const onNewGame = vi.fn();
+    render(<TitleScreen onNewGame={onNewGame} />);
+    fireEvent.keyDown(document, { key: "a" });
+    expect(onNewGame).toHaveBeenCalledOnce();
+  });
+
+  it("should not call onNewGame on Escape", () => {
+    const onNewGame = vi.fn();
+    render(<TitleScreen onNewGame={onNewGame} />);
+    fireEvent.keyDown(document, { key: "Escape" });
+    expect(onNewGame).not.toHaveBeenCalled();
   });
 });

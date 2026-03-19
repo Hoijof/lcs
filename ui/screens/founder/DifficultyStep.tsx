@@ -1,5 +1,6 @@
 "use client";
 
+import { useState, useEffect, useCallback } from "react";
 import { GameFlag } from "@/engine/types/enums";
 
 interface DifficultyStepProps {
@@ -9,48 +10,89 @@ interface DifficultyStepProps {
 
 const DIFFICULTY_OPTIONS = [
   {
-    label: "Normal",
+    key: "a",
+    label: "Classic Mode: No Conservative Crime Squad.",
     flag: GameFlag.NORMAL,
-    description: "The standard Liberal Crime Squad experience.",
   },
   {
-    label: "Nightmare",
+    key: "b",
+    label:
+      "We Didn't Start The Fire: The CCS starts active and extremely strong.",
+    flag: GameFlag.NORMAL,
+  },
+  {
+    key: "c",
+    label:
+      "Nightmare Mode: Liberalism is forgotten. Is it too late to fight back?",
     flag: GameFlag.NIGHTMARE,
-    description: "Harder opposition, fewer resources. For veterans only.",
   },
   {
-    label: "No CCS",
+    key: "d",
+    label: "Extended Endgame: Prevent Liberals from passing term limits.",
+    flag: GameFlag.NORMAL,
+  },
+  {
+    key: "e",
+    label: "Marathon Mode: Prevent Liberals from purging the Supreme Court.",
     flag: GameFlag.NO_CCS,
-    description:
-      "Play without the Conservative Crime Squad as a rival faction.",
   },
 ];
 
 export function DifficultyStep({ onNext, onBack }: DifficultyStepProps) {
+  const [checked, setChecked] = useState<Record<string, boolean>>({
+    a: false,
+    b: false,
+    c: false,
+    d: false,
+    e: false,
+  });
+
+  const toggleOption = useCallback((key: string) => {
+    setChecked((prev) => ({ ...prev, [key]: !prev[key] }));
+  }, []);
+
+  const handleContinue = useCallback(() => {
+    let flag = GameFlag.NORMAL;
+    if (checked.c) flag = GameFlag.NIGHTMARE;
+    else if (checked.a) flag = GameFlag.NO_CCS;
+    onNext({ difficulty: flag });
+  }, [checked, onNext]);
+
+  useEffect(() => {
+    function handleKeyDown(e: KeyboardEvent) {
+      const key = e.key.toLowerCase();
+      if (key in checked) {
+        toggleOption(key);
+      } else if (key === "escape") {
+        onBack();
+      } else {
+        handleContinue();
+      }
+    }
+    document.addEventListener("keydown", handleKeyDown);
+    return () => document.removeEventListener("keydown", handleKeyDown);
+  }, [checked, toggleOption, handleContinue, onBack]);
+
   return (
-    <div className="flex flex-col gap-6">
-      <h2 className="text-xl text-white">Choose Difficulty</h2>
-      <div className="flex flex-col gap-3">
-        {DIFFICULTY_OPTIONS.map((opt) => (
-          <button
-            key={opt.label}
-            type="button"
-            onClick={() => onNext({ difficulty: opt.flag })}
-            className="px-6 py-3 border border-green-400 text-green-400 hover:bg-green-400 hover:text-black transition-colors font-mono text-left flex flex-col gap-1"
-          >
-            <span className="font-bold">{opt.label}</span>
-            <span className="text-sm opacity-80">{opt.description}</span>
-          </button>
-        ))}
+    <div>
+      <div style={{ textAlign: "center", marginBottom: "16px" }}>
+        New Game of Liberal Crime Squad: Advanced Gameplay Options
       </div>
-      <div className="flex gap-3">
-        <button
-          type="button"
-          onClick={onBack}
-          className="px-6 py-2 border border-gray-600 text-gray-400 hover:text-white hover:border-white transition-colors font-mono"
+      <br />
+      {DIFFICULTY_OPTIONS.map((opt) => (
+        <div
+          key={opt.key}
+          className="answer-option"
+          onClick={() => toggleOption(opt.key)}
         >
-          Back
-        </button>
+          {checked[opt.key] ? "[X]" : "[ ]"} {opt.key.toUpperCase()} -{" "}
+          {opt.label}
+        </div>
+      ))}
+      <br />
+      <br />
+      <div style={{ textAlign: "center", color: "gray" }}>
+        Press any other key to continue...
       </div>
     </div>
   );

@@ -20,12 +20,17 @@ interface ActivityModalProps {
   onClose: () => void;
 }
 
-export function ActivityModal({ memberName, currentActivity, onSelect, onClose }: ActivityModalProps) {
+export function ActivityModal({
+  memberName,
+  currentActivity,
+  onSelect,
+  onClose,
+}: ActivityModalProps) {
   return (
     <div className="fixed inset-0 flex items-center justify-center bg-black/80 z-50">
       <div className="border border-green-400 bg-black p-6 font-mono flex flex-col gap-4 min-w-64">
         <h2 className="text-green-400 text-lg font-bold">{memberName}</h2>
-        <p className="text-gray-400 text-sm">Select Activity</p>
+        <p className="text-gray-400 text-sm">Assign activity</p>
         <div className="flex flex-col gap-2">
           {MVP_ACTIVITIES.map(({ activity, label }) => {
             const isActive = activity === currentActivity;

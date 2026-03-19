@@ -21,7 +21,9 @@ describe("GameShell", () => {
 
   it("should navigate to founder questions on click", () => {
     render(<GameShell />);
-    fireEvent.click(screen.getByText("Liberal Crime Squad").closest(".game-screen")!);
+    fireEvent.click(
+      screen.getByText("Liberal Crime Squad").closest(".game-screen")!,
+    );
     expect(
       screen.getByText(/the founder of the liberal crime squad/i),
     ).toBeInTheDocument();

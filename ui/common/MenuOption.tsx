@@ -7,7 +7,12 @@ interface MenuOptionProps {
   disabled?: boolean;
 }
 
-export function MenuOption({ hotkey, label, onClick, disabled }: MenuOptionProps) {
+export function MenuOption({
+  hotkey,
+  label,
+  onClick,
+  disabled,
+}: MenuOptionProps) {
   return (
     <button
       type="button"

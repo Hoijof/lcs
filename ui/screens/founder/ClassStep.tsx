@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect, useCallback } from "react";
 
 type AttrName =
   | "HEART"
@@ -22,7 +22,7 @@ interface ClassStepProps {
   onBack: () => void;
 }
 
-const ATTR_NAMES: (AttrName)[] = [
+const ATTR_NAMES: AttrName[] = [
   "HEART",
   "WISDOM",
   "HEALTH",
@@ -35,11 +35,11 @@ const ATTR_NAMES: (AttrName)[] = [
 const TOTAL_POINTS = 40;
 const MIN_ATTR = 1;
 const MAX_ATTR = 15;
-const ATTR_COUNT = 7;
 const DEFAULT_ATTR = 1;
 
 interface ClassPreset {
   label: string;
+  key: string;
   attributes: Record<string, number>;
   skill: string;
   skillLevel: number;
@@ -48,6 +48,7 @@ interface ClassPreset {
 const PRESETS: ClassPreset[] = [
   {
     label: "Activist",
+    key: "a",
     attributes: {
       HEART: 8,
       WISDOM: 2,
@@ -62,6 +63,7 @@ const PRESETS: ClassPreset[] = [
   },
   {
     label: "Politician",
+    key: "b",
     attributes: {
       HEART: 4,
       WISDOM: 6,
@@ -76,6 +78,7 @@ const PRESETS: ClassPreset[] = [
   },
   {
     label: "Gang Member",
+    key: "c",
     attributes: {
       HEART: 6,
       WISDOM: 3,
@@ -90,6 +93,7 @@ const PRESETS: ClassPreset[] = [
   },
   {
     label: "Student",
+    key: "d",
     attributes: {
       HEART: 7,
       WISDOM: 3,
@@ -104,6 +108,7 @@ const PRESETS: ClassPreset[] = [
   },
   {
     label: "Musician",
+    key: "e",
     attributes: {
       HEART: 8,
       WISDOM: 2,
@@ -118,6 +123,7 @@ const PRESETS: ClassPreset[] = [
   },
   {
     label: "Hacker",
+    key: "f",
     attributes: {
       HEART: 5,
       WISDOM: 4,
@@ -147,132 +153,194 @@ function makeDefaultAttrs(): Record<string, number> {
 export function ClassStep({ onNext, onBack }: ClassStepProps) {
   const [customMode, setCustomMode] = useState(false);
   const [attrs, setAttrs] = useState<Record<string, number>>(makeDefaultAttrs);
+  const [selectedAttr, setSelectedAttr] = useState(0);
 
   const spent = ATTR_NAMES.reduce((sum, k) => sum + attrs[k], 0);
   const remaining = TOTAL_POINTS - spent;
 
-  function handlePreset(preset: ClassPreset) {
-    onNext({
-      attributes: preset.attributes,
-      skill: preset.skill,
-      skillLevel: preset.skillLevel,
-    });
-  }
+  const handlePreset = useCallback(
+    (preset: ClassPreset) => {
+      onNext({
+        attributes: preset.attributes,
+        skill: preset.skill,
+        skillLevel: preset.skillLevel,
+      });
+    },
+    [onNext],
+  );
 
-  function handleCustom() {
-    setCustomMode(true);
-  }
-
-  function increment(attr: AttrName) {
-    setAttrs((prev) => {
-      if (prev[attr] >= MAX_ATTR) return prev;
-      if (remaining <= 0) return prev;
-      return { ...prev, [attr]: prev[attr] + 1 };
-    });
-  }
-
-  function decrement(attr: AttrName) {
-    setAttrs((prev) => {
-      if (prev[attr] <= MIN_ATTR) return prev;
-      return { ...prev, [attr]: prev[attr] - 1 };
-    });
-  }
-
-  function handleConfirm() {
+  const handleConfirm = useCallback(() => {
+    if (remaining !== 0) return;
     onNext({ attributes: attrs, skill: "", skillLevel: 0 });
-  }
+  }, [attrs, remaining, onNext]);
+
+  useEffect(() => {
+    if (customMode) return;
+    function handleKeyDown(e: KeyboardEvent) {
+      const key = e.key.toLowerCase();
+      const preset = PRESETS.find((p) => p.key === key);
+      if (preset) {
+        handlePreset(preset);
+      } else if (key === "g") {
+        setCustomMode(true);
+      } else if (key === "escape") {
+        onBack();
+      }
+    }
+    document.addEventListener("keydown", handleKeyDown);
+    return () => document.removeEventListener("keydown", handleKeyDown);
+  }, [customMode, handlePreset, onBack]);
+
+  useEffect(() => {
+    if (!customMode) return;
+    function handleKeyDown(e: KeyboardEvent) {
+      switch (e.key) {
+        case "ArrowUp":
+          setSelectedAttr((i) => Math.max(0, i - 1));
+          break;
+        case "ArrowDown":
+          setSelectedAttr((i) => Math.min(ATTR_NAMES.length - 1, i + 1));
+          break;
+        case "ArrowRight":
+        case "+":
+          setAttrs((prev) => {
+            const attr = ATTR_NAMES[selectedAttr];
+            if (prev[attr] >= MAX_ATTR || remaining <= 0) return prev;
+            return { ...prev, [attr]: prev[attr] + 1 };
+          });
+          break;
+        case "ArrowLeft":
+        case "-":
+          setAttrs((prev) => {
+            const attr = ATTR_NAMES[selectedAttr];
+            if (prev[attr] <= MIN_ATTR) return prev;
+            return { ...prev, [attr]: prev[attr] - 1 };
+          });
+          break;
+        case "Enter":
+          handleConfirm();
+          break;
+        case "Escape":
+          onBack();
+          break;
+      }
+    }
+    document.addEventListener("keydown", handleKeyDown);
+    return () => document.removeEventListener("keydown", handleKeyDown);
+  }, [customMode, selectedAttr, remaining, handleConfirm, onBack]);
 
   if (customMode) {
     return (
-      <div className="flex flex-col gap-6">
-        <h2 className="text-xl text-white">Customize Your Attributes</h2>
-        <p className="text-green-400 font-mono">
-          Points remaining: {remaining}
-        </p>
-        <div className="flex flex-col gap-3">
-          {ATTR_NAMES.map((attr) => (
-            <div key={attr} className="flex items-center gap-4">
-              <span className="text-green-400 font-mono w-16">
-                {attr.charAt(0) + attr.slice(1).toLowerCase()}
-              </span>
-              <button
-                type="button"
-                data-testid={`attr-${attr}-minus`}
-                onClick={() => decrement(attr)}
-                disabled={attrs[attr] <= MIN_ATTR}
-                className="px-2 py-1 border border-green-400 text-green-400 hover:bg-green-400 hover:text-black transition-colors font-mono disabled:opacity-30 disabled:cursor-not-allowed"
-              >
-                -
-              </button>
-              <span
-                data-testid={`attr-${attr}-value`}
-                className="text-white font-mono w-4 text-center"
-              >
-                {attrs[attr]}
-              </span>
-              <button
-                type="button"
-                data-testid={`attr-${attr}-plus`}
-                onClick={() => increment(attr)}
-                disabled={attrs[attr] >= MAX_ATTR || remaining <= 0}
-                className="px-2 py-1 border border-green-400 text-green-400 hover:bg-green-400 hover:text-black transition-colors font-mono disabled:opacity-30 disabled:cursor-not-allowed"
-              >
-                +
-              </button>
-            </div>
-          ))}
+      <div>
+        <div style={{ textAlign: "center", marginBottom: "16px" }}>
+          Customize Your Attributes
         </div>
-        <div className="flex gap-3">
-          <button
-            type="button"
-            onClick={onBack}
-            className="px-6 py-2 border border-gray-600 text-gray-400 hover:text-white hover:border-white transition-colors font-mono"
+        <br />
+        <div style={{ textAlign: "center", marginBottom: "8px" }}>
+          Points remaining: {remaining}
+        </div>
+        <br />
+        {ATTR_NAMES.map((attr, i) => (
+          <div
+            key={attr}
+            className="answer-option"
+            style={{
+              backgroundColor: i === selectedAttr ? "#222" : "transparent",
+              padding: "2px 8px",
+            }}
+            onClick={() => setSelectedAttr(i)}
           >
-            Back
-          </button>
-          <button
-            type="button"
-            onClick={handleConfirm}
-            disabled={remaining !== 0}
-            className="px-6 py-2 border border-green-400 text-green-400 hover:bg-green-400 hover:text-black transition-colors font-mono disabled:opacity-30 disabled:cursor-not-allowed"
-          >
-            Confirm
-          </button>
+            <span style={{ display: "inline-block", width: "140px" }}>
+              {attr.charAt(0) + attr.slice(1).toLowerCase()}
+            </span>
+            <span
+              style={{ cursor: "pointer", marginRight: "8px" }}
+              onClick={(e) => {
+                e.stopPropagation();
+                setAttrs((prev) => {
+                  if (prev[attr] <= MIN_ATTR) return prev;
+                  return { ...prev, [attr]: prev[attr] - 1 };
+                });
+              }}
+            >
+              {"[-]"}
+            </span>
+            <span
+              data-testid={`attr-${attr}-value`}
+              style={{
+                display: "inline-block",
+                width: "24px",
+                textAlign: "center",
+              }}
+            >
+              {attrs[attr]}
+            </span>
+            <span
+              style={{ cursor: "pointer", marginLeft: "8px" }}
+              onClick={(e) => {
+                e.stopPropagation();
+                setAttrs((prev) => {
+                  if (prev[attr] >= MAX_ATTR || remaining <= 0) return prev;
+                  return { ...prev, [attr]: prev[attr] + 1 };
+                });
+              }}
+            >
+              {"[+]"}
+            </span>
+          </div>
+        ))}
+        <br />
+        <div
+          style={{
+            textAlign: "center",
+            color: remaining === 0 ? "white" : "gray",
+          }}
+        >
+          {remaining === 0 ? (
+            <span
+              className="answer-option"
+              onClick={handleConfirm}
+              style={{ textAlign: "center" }}
+            >
+              Press ENTER to confirm
+            </span>
+          ) : (
+            "Allocate all points to continue"
+          )}
         </div>
       </div>
     );
   }
 
   return (
-    <div className="flex flex-col gap-6">
-      <h2 className="text-xl text-white">Choose Your Background</h2>
-      <div className="flex flex-col gap-3">
-        {PRESETS.map((preset) => (
-          <button
-            key={preset.label}
-            type="button"
-            onClick={() => handlePreset(preset)}
-            className="px-6 py-2 border border-green-400 text-green-400 hover:bg-green-400 hover:text-black transition-colors font-mono text-left"
-          >
-            {preset.label}
-          </button>
-        ))}
-        <button
-          type="button"
-          onClick={handleCustom}
-          className="px-6 py-2 border border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-black transition-colors font-mono text-left"
-        >
-          Custom
-        </button>
+    <div>
+      <div style={{ textAlign: "center", marginBottom: "16px" }}>
+        Choose Your Background
       </div>
-      <div className="flex gap-3">
-        <button
-          type="button"
-          onClick={onBack}
-          className="px-6 py-2 border border-gray-600 text-gray-400 hover:text-white hover:border-white transition-colors font-mono"
+      <br />
+      {PRESETS.map((preset) => (
+        <div
+          key={preset.label}
+          className="answer-option"
+          onClick={() => handlePreset(preset)}
         >
-          Back
-        </button>
+          {`${preset.key.toUpperCase()} - ${preset.label}`}
+          <span className="option-gray">
+            {`(${preset.skill.replace("_", " ").toLowerCase()})`}
+          </span>
+        </div>
+      ))}
+      <br />
+      <div
+        className="answer-option"
+        onClick={() => setCustomMode(true)}
+        style={{ color: "yellow" }}
+      >
+        G - Custom (allocate your own attributes)
+      </div>
+      <br />
+      <div style={{ textAlign: "center", color: "gray" }}>
+        Press ESC to go back
       </div>
     </div>
   );

@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #000000;
+  --foreground: #ffffff;
 }
 
 @theme inline {
@@ -10,17 +10,64 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-lcs-cyan: #41fafa;
+  --color-lcs-magenta: magenta;
+  --color-lcs-yellow: yellow;
+  --color-lcs-lime: lime;
+  --color-lcs-red: red;
+  --color-lcs-gray: gray;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: fixedsys, "Courier New", Courier, monospace;
+  margin: 0;
+}
+
+/* Game screen container - matches original 600x330 centered box */
+.game-screen {
+  width: 600px;
+  min-height: 330px;
+  padding: 10px;
+  text-align: center;
+  background-color: black;
+  color: white;
+  font-family: fixedsys, "Courier New", Courier, monospace;
+  margin: 40px auto 0;
+  user-select: none;
+  cursor: context-menu;
+}
+
+/* Text-based answer options */
+.answer-option {
+  cursor: pointer;
+  text-align: left;
+  padding: 2px 0;
+}
+
+.answer-option:hover {
+  background-color: #222;
+}
+
+/* Gray helper text on right side */
+.option-gray {
+  color: gray;
+  float: right;
+}
+
+/* Input fields styled for the game */
+.game-input {
+  background-color: black;
+  color: white;
+  border: none;
+  border-bottom: 1px solid gray;
+  font-family: fixedsys, "Courier New", Courier, monospace;
+  font-size: inherit;
+  outline: none;
+  padding: 2px 4px;
+}
+
+.game-input:focus {
+  border-bottom-color: white;
 }
