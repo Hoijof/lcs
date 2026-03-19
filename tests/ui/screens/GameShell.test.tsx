@@ -7,42 +7,52 @@ describe("GameShell", () => {
     render(<GameShell />);
     expect(screen.getByText("Liberal Crime Squad")).toBeInTheDocument();
     expect(
-      screen.getByRole("button", { name: /new game/i }),
+      screen.getByText(/press any other key to pursue your liberal agenda/i),
     ).toBeInTheDocument();
   });
 
-  it("should navigate to founder questions on New Game", () => {
+  it("should navigate to founder questions on keypress", () => {
     render(<GameShell />);
-    fireEvent.click(screen.getByRole("button", { name: /new game/i }));
-    expect(screen.getByText(/what is your name/i)).toBeInTheDocument();
+    fireEvent.keyDown(document, { key: "Enter" });
+    expect(
+      screen.getByText(/the founder of the liberal crime squad/i),
+    ).toBeInTheDocument();
   });
 
-  it("should return to title on back from first wizard step", () => {
+  it("should navigate to founder questions on click", () => {
     render(<GameShell />);
-    fireEvent.click(screen.getByRole("button", { name: /new game/i }));
-    fireEvent.click(screen.getByRole("button", { name: /back/i }));
+    fireEvent.click(screen.getByText("Liberal Crime Squad").closest(".game-screen")!);
+    expect(
+      screen.getByText(/the founder of the liberal crime squad/i),
+    ).toBeInTheDocument();
+  });
+
+  it("should return to title on Escape from first wizard step", () => {
+    render(<GameShell />);
+    fireEvent.keyDown(document, { key: "Enter" });
+    fireEvent.keyDown(document, { key: "Escape" });
     expect(screen.getByText("Liberal Crime Squad")).toBeInTheDocument();
   });
 
   it("should transition to base mode after completing wizard", async () => {
     render(<GameShell />);
-    fireEvent.click(screen.getByRole("button", { name: /new game/i }));
+    fireEvent.keyDown(document, { key: "Enter" });
 
-    // Complete wizard
-    fireEvent.change(screen.getByLabelText(/first name/i), {
-      target: { value: "Max" },
-    });
-    fireEvent.change(screen.getByLabelText(/last name/i), {
-      target: { value: "Power" },
-    });
-    fireEvent.click(screen.getByRole("button", { name: /next/i }));
-    fireEvent.click(screen.getByRole("button", { name: /^male$/i }));
-    fireEvent.click(screen.getByRole("button", { name: /activist/i }));
-    fireEvent.click(screen.getByRole("button", { name: /normal/i }));
-    fireEvent.click(screen.getByRole("button", { name: /start game/i }));
+    // Step 1: Name - continue with defaults
+    fireEvent.keyDown(document, { key: "Enter" });
+    // Step 2: Gender - continue with Male
+    fireEvent.keyDown(document, { key: "Enter" });
+    // Step 3: Class - Activist
+    fireEvent.keyDown(document, { key: "a" });
+    // Step 4: Difficulty - continue with defaults
+    fireEvent.keyDown(document, { key: "Enter" });
+    // Step 5: Slogan - submit
+    const input = screen.getByDisplayValue("We need a slogan!");
+    fireEvent.submit(input.closest("form")!);
 
     await waitFor(() => {
-      expect(screen.getByText(/base mode/i)).toBeInTheDocument();
+      expect(screen.getByText("$200")).toBeInTheDocument();
+      expect(screen.getByText("Wait")).toBeInTheDocument();
     });
   });
 });

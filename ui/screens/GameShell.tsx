@@ -6,6 +6,7 @@ import {
   FounderQuestions,
   type FounderData,
 } from "@/ui/screens/FounderQuestions";
+import { BaseMode } from "@/ui/screens/BaseMode";
 import { initializeGame } from "@/engine/factories/founderFactory";
 import { resetGameStore } from "@/lib/store";
 
@@ -21,7 +22,7 @@ export function GameShell() {
   function handleFounderComplete(data: FounderData) {
     const result = initializeGame({ ...data, seed: Date.now() });
     const store = resetGameStore(result.seed);
-    store.getState().setGameFlag(result.gameFlag);
+    store.getState().initGame(result);
     setCurrentScreen("base");
   }
 
@@ -42,11 +43,5 @@ export function GameShell() {
     );
   }
 
-  // Base mode stub — replaced in P4
-  return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-black text-green-400 font-mono">
-      <h1 className="text-2xl text-white mb-4">Base Mode</h1>
-      <p className="text-green-600">Full implementation coming in P4.</p>
-    </div>
-  );
+  return <BaseMode />;
 }
