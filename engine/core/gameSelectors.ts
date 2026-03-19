@@ -56,11 +56,24 @@ export function selectActiveSquad(state: GameState): Squad | null {
   return squad ?? null;
 }
 
+// Cache keyed by (squad object ref, tick) to return stable SquadMemberView[].
+// This prevents infinite re-render loops in React when the selector is used with
+// useSyncExternalStore — new object references on every call would break shallow equality.
+const _squadMembersCache = new WeakMap<
+  object,
+  { tick: number; result: SquadMemberView[] }
+>();
+
 export function selectSquadMembers(state: GameState): SquadMemberView[] {
   const squad = selectActiveSquad(state);
   if (!squad) return [];
 
-  return squad.members.flatMap((guid) => {
+  const cached = _squadMembersCache.get(squad);
+  if (cached && cached.tick === state.tick) {
+    return cached.result;
+  }
+
+  const result = squad.members.flatMap((guid) => {
     const entity = state.registry.getByGuid(guid);
     if (!entity) return [];
 
@@ -84,6 +97,9 @@ export function selectSquadMembers(state: GameState): SquadMemberView[] {
       },
     ];
   });
+
+  _squadMembersCache.set(squad, { tick: state.tick, result });
+  return result;
 }
 
 export function selectDateString(state: GameState): string {
